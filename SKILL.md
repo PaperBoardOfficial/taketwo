@@ -1,6 +1,45 @@
 ---
 name: taketwo
 description: Make polished 9:16 AI video ads and reusable variants from a brief or reference ad, such as UGC, talking-head, product and explainer ads for TikTok, Reels, Shorts and Meta, with AI video generation, ElevenLabs voices and FFmpeg editing under the coding agent's creative direction. Use when the user chooses Taketwo.
+metadata:
+  openclaw:
+    homepage: https://github.com/PaperBoardOfficial/taketwo
+    requires:
+      bins:
+        - python3
+        - ffmpeg
+        - ffprobe
+    envVars:
+      - name: KIE_API_KEY
+        required: false
+        description: Kie.ai key for image, video and lip-sync generation
+      - name: ELEVENLABS_API_KEY
+        required: false
+        description: ElevenLabs key for voices, speech, sound effects, music and Scribe
+      - name: WHISPER_API_KEY
+        required: false
+        description: OpenAI key for Whisper transcription
+      - name: OPENAI_API_KEY
+        required: false
+        description: Legacy fallback for WHISPER_API_KEY
+      - name: SCRAPECREATORS_API_KEY
+        required: false
+        description: ScrapeCreators key for Meta Ad Library downloads
+      - name: UPLOAD_SUPABASE_URL
+        required: false
+        description: Supabase project URL for uploading reference files to providers
+      - name: UPLOAD_SUPABASE_KEY
+        required: false
+        description: Supabase key for those uploads
+      - name: UPLOAD_BUCKET
+        required: false
+        description: Supabase Storage bucket for those uploads
+      - name: YT_COOKIES_FILE
+        required: false
+        description: Optional cookies file for YouTube downloads
+      - name: EMOJI_DIR
+        required: false
+        description: Optional folder of emoji PNGs for stickers
 ---
 
 # Taketwo
