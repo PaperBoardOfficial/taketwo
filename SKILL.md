@@ -1,6 +1,6 @@
 ---
 name: taketwo
-description: Make polished 9:16 video ads and reusable variants from a brief or reference, using selective skills, inspected footage and a coding agent's creative direction. Use when the user chooses Taketwo.
+description: Make polished 9:16 AI video ads and reusable variants from a brief or reference ad, such as UGC, talking-head, product and explainer ads for TikTok, Reels, Shorts and Meta, with AI video generation, ElevenLabs voices and FFmpeg editing under the coding agent's creative direction. Use when the user chooses Taketwo.
 ---
 
 # Taketwo
