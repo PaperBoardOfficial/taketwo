@@ -121,8 +121,16 @@ folder so every Claude Code session can use it:
 ln -s "$PWD" ~/.claude/skills/taketwo
 ```
 
+Or install a copy with the [skills CLI](https://skills.sh), which works for Claude
+Code, Codex and other agents:
+
+```bash
+npx skills add PaperBoardOfficial/taketwo
+```
+
 Restart any open session so it picks up the new skill. Codex reads
 [AGENTS.md](AGENTS.md) in this folder, which points it to [SKILL.md](SKILL.md).
+A copied install still needs Python and ffmpeg; run `bin/taketwo doctor` inside it.
 
 ## How it works
 
