@@ -1,0 +1,214 @@
+{
+  "id": "2103500130066518199",
+  "date": "2026-09-25",
+  "profile_date": "2026-09-25T15:01:26.000Z",
+  "title": "this is how i make AI videos people think are real.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2103500130066518199",
+      "source": "https://x.com/abxxai/status/2103500130066518199",
+      "createdAt": "Fri Sep 25 15:01:26 +0000 2026",
+      "text": "this is how i make AI videos people think are real..\n\nClaude Opus 5.5 wrote the scenes. Seedance 2.5 on PromptWise made them real\n\nThis is the part most people hide, so here’s the full breakdown👇 https://t.co/k4RPPojXqy",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/k4RPPojXqy",
+        "expandedUrl": "https://x.com/abxxai/status/2103500130066518199/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2103500083383951360/img/FwngCubEcb-Dmq4o.jpg",
+        "displayUrl": "pic.x.com/k4RPPojXqy",
+        "indices": [
+          196,
+          219
+        ],
+        "alt": null,
+        "width": 3840,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 21133,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103500083383951360/vid/avc1/1920x1080/pNSwOwNTtti1TTmY.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103500083383951360/vid/avc1/1280x720/kwlmpWu7ID0AD_QD.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103500083383951360/vid/avc1/640x360/YCcS3LJM9uXLKbsh.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103500083383951360/vid/avc1/480x270/7cce3juIgAtQMaNz.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103500083383951360/pl/dmKEcLbE0e0edP6i.m3u8?tag=16&v=092",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "875b1e53b86c1467b3485a8e7b09f251dfc57652631e9c0591a3e50517fe536d"
+    },
+    {
+      "id": "2103500142204887334",
+      "source": "https://x.com/abxxai/status/2103500142204887334",
+      "createdAt": "Fri Sep 25 15:01:29 +0000 2026",
+      "text": "1/ the trick with Opus 5.5\n\ndon't ask it for \"a realistic video\"\n\ntell it WHERE the camera sits, WHO holds it and WHAT happens every second\n\n\"phone on a mini tripod in an empty pool\" autofocus hunting when she walks up, and a real swing when she grabs the phone\n\nthat's the whole secret.. direct it like a real shoot",
+      "photos": [],
+      "video": {},
+      "sha256": "edc7a9ea9d8fd3f32b1ea13781fad794500f0a0a42b65d4af5a15e454e50ee87"
+    },
+    {
+      "id": "2103500154016084064",
+      "source": "https://x.com/abxxai/status/2103500154016084064",
+      "createdAt": "Fri Sep 25 15:01:32 +0000 2026",
+      "text": "the tool behind this video is  @trypromptwise\n\nno waiting in queues, the concurrency is real UNLIMITED\nthe pricing is solid\nand the UX is so clean you'll figure it out in minutes\n\ngo and check it out 👇\nhttps://t.co/rys13dEQFc",
+      "photos": [],
+      "video": {},
+      "sha256": "7c7fc775c1f2d5cf3f65815308f76942b6414a30c0ec263eb01127efe1dfc7d9"
+    },
+    {
+      "id": "2103500173276221648",
+      "source": "https://x.com/abxxai/status/2103500173276221648",
+      "createdAt": "Fri Sep 25 15:01:37 +0000 2026",
+      "text": "2/ the character sheet, GPT Image 2.5 on PromptWise\n\nthis is what keeps her face locked in every frame.\nattach your perfect selfie and use this prompt\n\nPrompt:\n\nCharacter reference sheet on a clean white background, 16:9, photoreal, same lighting and grade across all panels. Identity from the attached selfie: a young woman with messy shoulder-length copper-auburn curls with sun-lightened ends and loose flyaways, tortoiseshell sunglasses pushed up in her hair, green-hazel eyes, dense natural freckles across her nose and cheeks, flushed sun-warmed cheeks, full natural lips with sheer peachy gloss, fair sun-kissed skin. Preserve her exact likeness in every panel: same bone structure, same freckle pattern, same curl pattern.\n\nWardrobe: faded charcoal vintage rock band tee with distressed red lettering and a faded print, knotted at the waist; light-wash high-waisted denim; thin silver chain with a small round coin pendant; turquoise and silver rings on her left hand.\n\nLayout: top row, three full-body views in a relaxed A-pose (front, three-quarter, back) with labels. Bottom row, four face close-ups labeled \"Soft Smirk\", \"Mid-Laugh\", \"Excited Disbelief\", \"Breathless Grin\". Small inset detail panels: freckles and skin texture on the cheek, curl texture and flyaways, rings on her hand, pendant on the chain.\n\nReal skin at peak realism: visible pores, real freckles with natural density variation, sun sheen on nose and cheekbones, peach fuzz, fine baby hairs, individual lashes, natural lip texture, natural asymmetry. No retouching, no smoothing, no beauty filter. Soft, even, bright daylight, neutral colour, sharp focus.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HTEiQpZaEAEKCAw.jpg",
+          "url": "https://t.co/are05OqiZY",
+          "displayUrl": "pic.x.com/are05OqiZY",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2103500173276221648/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 675,
+          "largeWidth": 2048,
+          "largeHeight": 1152
+        }
+      ],
+      "video": {},
+      "sha256": "397343a88f6ca871af7cd58c5efb2967bd593a27c03d25858f2b9bf4a085c163"
+    },
+    {
+      "id": "2103500193543176409",
+      "source": "https://x.com/abxxai/status/2103500193543176409",
+      "createdAt": "Fri Sep 25 15:01:41 +0000 2026",
+      "text": "3/ 1st Frame Image:\n\nAttach both location sheet and the character sheet and use this prompt\n\nPrompt:\nHorizontal 3:2 handheld selfie, phone front camera around 26mm, held slightly above eye level and angled down, one bare arm sweeping out of the lower-right corner toward the lens. A young woman with messy shoulder-length copper-red curls, green eyes, light natural freckles across her nose and cheeks, and fair sun-kissed skin leans against the hood of a faded powder-blue 1970s convertible, filling the right half of the frame in close-medium framing, her other hand resting on the chrome edge of the windshield at frame left, stacked silver and turquoise rings on her fingers. Vintage washed-out band t-shirt knotted at the waist, high-waisted light denim, tortoiseshell sunglasses pushed up into her hair, a thin silver chain. Dry wind lifts a few curls across her cheek and catches at her lips. She gazes down past the camera with a soft pout, lips slightly parted, sheer peachy-pink gloss, flushed sun-warmed cheeks and nose. Behind her: a retro roadside motel with a tall weathered arrow-shaped MOTEL sign, a row of mint-green doors, an empty cracked swimming pool behind a chain-link fence, Joshua trees, sun-bleached asphalt with fading yellow lines, flat desert and soft purple-brown mountains under a pale hazy sky. Look: bright sunny candid phone snapshot, slightly overexposed milky haze, soft warm faded colour, gentle lifted blacks, low contrast, bright overhead sun with soft diffused glow on the highlights, very light fine grain only, clean sharp image, crisp focus on her face and eyes, no scratches, no dust, no light leaks, no heavy vignette, no damaged-photo effects. Real skin at peak realism: visible pores, natural sun sheen and a dewy glow across forehead, cheekbones and nose bridge, real freckles, fine baby hairs, individual lashes, natural lip texture under the gloss, natural asymmetry, no smoothing, no plastic retouching, no beauty filter. Candid amateur holiday capture, looks like a real photo taken on a phone today.Intensity light: keep the face glow subtle, only the forehead and nose catch the bloom, grain very fine.Edit the attached image. Keep the exact same person, face, identity, pose, outfit, hair, framing, background and composition. Do not change any facial features, body shape or scene content. Only change the color grade, lighting feel and film texture.\n\nLOOK: Early 2000s overexposed analog film snapshot, like a Kodak Portra 400 or Fuji Superia disposable camera shot one stop overexposed on a bright day. Nostalgic, dreamy, candid, real.\n\nLIGHT ON FACE: Soft blown-out highlight glow across the forehead, nose bridge, cheekbones and chin, as if bright sun or a weak on-camera flash is washing the face. Highlights clip gently into creamy white with a soft bloom, not harsh. Skin looks luminous, dewy and slightly washed out, with natural texture, visible pores and faint freckles still readable under the glow. Gentle halation glow bleeding around the brightest edges of hair and skin.\n\nCOLOR GRADE: Low contrast, lifted milky blacks, no deep shadows. Warm creamy whites leaning pale yellow. Skin tones warm peach. Faded, slightly desaturated overall. Shadows carry a faint cool green-cyan tint. Blues in sky and sea turn soft, dusty and muted. Slight overall haze like light leaking into the lens.\n\nFILM TEXTURE: Fine organic film grain across the whole frame, stronger in the midtones. Slight softness and mild lens blur, not tack sharp. Very subtle chromatic fringing on high-contrast edges. Faint light vignette in the corners. A few tiny dust specks. Mild analog imperfection, like a scanned print.\n\nAVOID: HDR, crisp digital sharpness, beauty-filter skin smoothing, plastic skin, heavy orange-teal cinematic grade, strong vignette, added text, watermarks, new objects, changed face.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HTEiRzlacAAQ5Au.jpg",
+          "url": "https://t.co/3LZDbKe6Rh",
+          "displayUrl": "pic.x.com/3LZDbKe6Rh",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2103500193543176409/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 898,
+          "largeWidth": 2048,
+          "largeHeight": 1532
+        }
+      ],
+      "video": {},
+      "sha256": "8c6c9431c73e8b4d86dfb3701ef18b984eaa78cd6eade3942d17666935233e5b"
+    },
+    {
+      "id": "2103500219380011149",
+      "source": "https://x.com/abxxai/status/2103500219380011149",
+      "createdAt": "Fri Sep 25 15:01:48 +0000 2026",
+      "text": "4/ 2nd frame image:\n\nAttach both location sheet and the character sheet\n\nPhotoreal still, 16:9, bright candid phone video frame. A phone on a mini tripod stands on the cracked floor of the empty sky-blue motel pool from <<<image_1>>>, at chest height, facing the deep end. The woman from <<<image_2>>> stands one step in front of the lens in a medium close-up, framed from the waist up, leaning slightly toward the camera with the Soft Smirk, her left hand reaching toward the silver boombox that sits on the shallow-end concrete steps at screen-left. Behind her: the peeling blue pool wall, the chrome ladder, the chain-link fence, the arrow-shaped MOTEL sign, Joshua trees, pale hazy sky. Harsh bright midday sun, milky haze, warm faded colour, low contrast, very light grain, crisp focus, peak real skin texture with pores and freckles. She is the only person. No phone or tripod visible.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HTEiTPfaIAApYKS.jpg",
+          "url": "https://t.co/7CKQmuZeQG",
+          "displayUrl": "pic.x.com/7CKQmuZeQG",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2103500219380011149/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 899,
+          "largeWidth": 2048,
+          "largeHeight": 1534
+        }
+      ],
+      "video": {},
+      "sha256": "9c67cad66ac8d63b28391cd4c993e38047855eb82001009264d533da590536db"
+    },
+    {
+      "id": "2103500244092957115",
+      "source": "https://x.com/abxxai/status/2103500244092957115",
+      "createdAt": "Fri Sep 25 15:01:53 +0000 2026",
+      "text": "4/ the location sheet\n\npool wide, pool floor POV, boombox detail and the surroundings\n\nlock the set once and the video never invents a new motel\n\nPrompt:\n\nLocation reference sheet, 16:9, photoreal, 2x2 grid of four labeled plates, same harsh bright midday desert sun and warm faded grade in every panel. Location: an abandoned 1960s roadside motel in the Mojave desert, matching the attached selfie.\n\nPlate 1 \"POOL WIDE\": the empty kidney-shaped motel pool seen from the deep end looking toward the shallow steps. Faded sky-blue painted concrete walls with peeling paint, long hairline cracks across the floor, dried leaves and sand drifts in the corners, a rusty chrome ladder, a sloping floor from shallow to deep end. A small silver 1970s retro boombox sits on the pool edge by the steps.\n\nPlate 2 \"POOL FLOOR POV\": standing in the middle of the empty pool looking up at eye level. The pool walls rise to about shoulder height, and beyond the chain-link fence are the weathered arrow-shaped MOTEL sign, the row of mint-green motel doors, and Joshua trees against a pale hazy sky.\n\nPlate 3 \"BOOMBOX DETAIL\": a close-up of the silver boombox on the cracked pool coping, with chrome speaker grilles, sun glare, sand and dust on the buttons.\n\nPlate 4 \"SURROUNDINGS\": outside the fence, a faded powder-blue 1970s convertible parked on the sun-bleached asphalt, faded yellow lines, soft purple-brown mountains on the horizon.\n\nNo people. Look: bright sunny candid phone photo, slightly overexposed milky haze, soft warm faded colour, gentle lifted blacks, low contrast, very light fine grain, crisp clean detail.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HTEiUtuaMAAY_Cw.jpg",
+          "url": "https://t.co/pa4vIs59If",
+          "displayUrl": "pic.x.com/pa4vIs59If",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2103500244092957115/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 675,
+          "largeWidth": 2048,
+          "largeHeight": 1152
+        }
+      ],
+      "video": {},
+      "sha256": "22d52c254a316f686cd50218caa919643ebd8dc503e8da019b3a4dbd017ca11a"
+    },
+    {
+      "id": "2103500258185715824",
+      "source": "https://x.com/abxxai/status/2103500258185715824",
+      "createdAt": "Fri Sep 25 15:01:57 +0000 2026",
+      "text": "5/ Shoot 1 seedance 2.5 1080p\n\nuse character sheet, location sheet and the 1st frame image\n\nPrompt:\n\n=== REFERENCES ===\n\n<<<image_1>>> is the exact START FRAME and master reference for the woman, car, location, framing, light and grade. Frame one must match it pixel for pixel: handheld front-camera selfie, her right arm extended out of the lower-right corner holding the off-frame phone, her left hand resting on the chrome windshield frame of a faded powder-blue 1970s convertible at screen-left, turquoise and silver rings on her fingers. She leans against the car door, upper body angled toward the lens. Behind her: a weathered arrow-shaped MOTEL sign, a row of mint-green motel doors, Joshua trees, an empty cracked pool behind a chain-link fence, sun-bleached asphalt with faded yellow lines, soft purple-brown desert mountains, pale hazy sky, harsh bright midday sun.\n\nIDENTITY LOCK from <<<image_1>>>: messy shoulder-length copper-auburn curls with sun-lightened ends and loose flyaways, tortoiseshell sunglasses pushed up in her hair, green-hazel eyes, real freckles across nose and cheeks, flushed sun-warmed cheeks, full natural lips with sheer peachy gloss. Wardrobe: faded charcoal vintage band tee knotted at the waist, light-wash high-waisted denim. Jewelry: thin silver chain with a small round coin pendant, turquoise and silver rings. Identity, hair, jewelry and wardrobe never change or morph.\n\n=== CAMERA LOCK (MOST IMPORTANT) ===\n\nOne continuous 9-second front-facing smartphone selfie vlog, 1080p. Zero cuts, zero camera switches, zero time jumps. She is the only person in the video, from first frame to last.\n\nHer right arm at screen-right holds the off-frame phone at arm's length exactly like <<<image_1>>> and never gestures or drops. Her left hand at screen-left does all the gestures. The phone is never visible.\n\nCamera feels truly handheld: micro-shake, tiny arm corrections, gentle sway with her breathing and body, natural AF breathing and small exposure shifts. All framing changes come from her physically moving the phone arm closer or angling it, never from zoom.\n\n=== 0.0-3.0s: THE REVEAL LINE ===\n\nFrame one is identical to <<<image_1>>>. Half a second of stillness: calm, direct, slightly hooded gaze into the lens, lips softly parted, like she knows a secret. A small audible breath through the nose.\n\nThen she speaks, relaxed American English, slightly raspy, warm and intimate, vlog tone, like telling her followers something they will not believe:\n\n\"I'm not real. Opus 5.5 wrote every single thing about me...\"\n\n(pronounce \"Opus five point five\")\n\nOn \"I'm not real\": flat, deadpan delivery, one slow blink, the faintest smirk pulling at one corner of her mouth.\n\nOn \"Opus 5.5\": a tiny proud head tilt, eyebrows lifting, eyes brightening and widening a touch.\n\nOn \"every single thing about me\": her left hand leaves the windshield frame and does a slow open-palm gesture down her own body, eyes sparkling with disbelief at herself.\n\nDry desert wind lifts curls across her face and catches at her lips. The sun glints on the chrome and on her rings.\n\n=== 3.0-5.0s: THE LEAN-IN (BREATH BEAT) ===\n\nShe pulls the phone arm 20-25 cm closer, a physical arm move, never a zoom, until her face fills most of the frame: eyes, freckles, nose and lips in a tight close-up, the MOTEL sign and sky soft behind her hair. Her head tilts slightly, eyes locked on the lens, a small breathless laugh through the nose, as if she can hardly hold the next line in.\n\nAF hunts half a second, then snaps razor-sharp onto her eyes and freckles. Exposure nudges down as her face fills the frame, then settles. Her voice will sound closer and warmer from mic proximity.\n\n=== 5.0-8.5s: THE PAYOFF LINE (CLOSE-UP, EXTREME EMOTION) ===\n\nStill in close-up, she delivers, voice building from a confession to pure excitement:\n\n\"...the skin, the hair, even this laugh. Absolutely insane.\"\n\nOn \"the skin\": her left fingertips glide slowly across her freckled cheekbone and down her cheek. Peak skin detail: pores, freckles, sun sheen on nose and cheekbones, peach fuzz glowing in the sunlight.\n\nOn \"the hair\": she runs her fingers up through her curls and lets them fall. A gust separates individual strands and flyaways catch the backlight in a warm copper rim glow. She angles the phone slightly screen-right so her hair flies against the pale sky and Joshua trees.\n\nOn \"even this laugh\": a real laugh breaks through mid-sentence: eyes crinkle, cheeks rise, teeth show, head tips back slightly, shoulders shake. It is genuine and a little uncontrollable, the camera bobbing with her body.\n\nOn \"Absolutely insane\": Excited Disbelief. She shakes her head slowly while still laughing, mouths the words through her smile, and presses her lips together between words, eyes wide and glossy with delight.\n\nExact lip-sync with natural mouth shapes, tongue and teeth. Natural blinks, tiny eye drifts off lens and back, breath visible in her chest and shoulders.\n\n=== 8.5-9.0s: THE HOLD ===\n\nThe laugh settles into a playful \"I told you\" look: soft closed-mouth smile, head tilted, one brow raised, she bites her lower lip to hold back the smile. One slow blink. Wind moves a few strands across her cheek; she leaves them. End on her warm face mid-smile in close-up.\n\n=== LIGHT AND LOOK (MATCH <<<image_1>>>) ===\n\nBright sunny candid phone vlog. Harsh overhead desert sun with warm sunlight across her face, soft warm bounce from the pale asphalt filling the shadows under her chin and eyes, bright catchlights in her eyes, warm backlit rim glow on her curls and flyaways. Slightly overexposed milky haze, soft warm faded colour, gentle lifted blacks, low contrast, soft blooming highlights on the sky, chrome and bright skin. Very light fine grain only. Clean, sharp image with crisp focus on her eyes and face. No scratches, no dust, no light leaks, no heavy vignette, no damaged-film effects.\n\n=== REALISM (PEAK) ===\n\nReal skin at peak realism: visible pores, real freckles with natural density variation, sun sheen and dewy glow across forehead, cheekbones and nose bridge, slight sunburn flush, faint under-eye texture, fine baby hairs at the hairline, peach fuzz catching the sun, individual lashes, natural lip texture and fine lines under the gloss, natural asymmetry. No retouching, no smoothing, no beauty filter. Real hair physics with individual strands, flyaways and frizz. Tee fabric wrinkles and moves in the wind. Rings and pendant catch the light. Five fingers on every hand, correct anatomy.\n\n=== AUDIO ===\n\nPhone mic only. Her voice clear and natural, slightly raspy, getting closer, warmer and louder during the close-up, with small breaths before lines and a real laugh with natural breath breaks. Dry desert wind with light buffeting on the mic, faint creak of the motel sign, a distant highway hum. No music.\n\n=== NEGATIVES ===\n\nNo other people anywhere in frame, no second person, no passersby, no reflections of people. No cuts, jump cuts, camera switches, slow motion, speed ramps, digital zoom, gimbal smoothness or cinematic dolly. Phone never visible. No third hand. The phone arm never gestures or drops. No plastic skin, beauty filter, lip-sync drift, frozen face between lines, face, hand, jewelry or clothing morphing, duplicate fingers or anatomy errors. No on-screen text, captions, subtitles, date stamps, logos or watermarks. No lens flare. Look consistent from first to last frame.",
+      "photos": [],
+      "video": {},
+      "sha256": "7c206214a1d3366355a3f1af37f73d2120750b3f58210b846fcb95877ca57360"
+    },
+    {
+      "id": "2103500272157045096",
+      "source": "https://x.com/abxxai/status/2103500272157045096",
+      "createdAt": "Fri Sep 25 15:02:00 +0000 2026",
+      "text": "6/ Shoot 2 seedance 2.5 1080p\n\nuse character sheet, location sheet and the 2nd frame image\n\nPrompt:\n=== REFERENCES ===\n\n<<<image_1>>> is the exact START FRAME and master reference for framing, camera position, light and grade. Frame one must match it pixel for pixel: a phone on a mini tripod on the empty pool floor at her chest height, slightly low angle, wide phone lens around 24mm. She stands close to the lens, framed from the thighs up, leaning toward the camera, her left hand on the top buttons of the silver boombox on the curved shallow-end concrete steps at screen-left. Behind her: the peeling sky-blue pool wall with round wall lights, the chrome ladder, the chain-link fence, the weathered arrow-shaped MOTEL sign, Joshua trees, power poles, desert mountains, cracked blue pool floor with dry leaves, pale hazy sky, harsh bright midday sun.\n\n<<<image_2>>> is the IDENTITY LOCK for the woman. Same face and bone structure in every frame: messy shoulder-length copper-auburn curls with sun-lightened ends and flyaways, tortoiseshell sunglasses pushed up in her hair, green-hazel eyes, dense natural freckles, flushed cheeks, full natural lips. Faded charcoal vintage band tee with the same distressed red lettering and print, knotted at the waist; full-length light-wash baggy jeans; worn white canvas low-top sneakers. Silver chain with an engraved round coin pendant; oval turquoise ring and engraved silver band on her left hand. Expression range from the Soft Smirk, Mid-Laugh, Excited Disbelief and Breathless Grin panels. Identity, hair, tee print, jewelry and wardrobe never change or morph. Ignore the white background and labels.\n\n<<<image_3>>> is the LOCATION LOCK: the empty kidney-shaped motel pool, peeling blue walls, hairline cracks, round drain grate, dry leaves and sand drifts, chrome ladder, shallow-end steps, chain-link fence, MOTEL sign, mint-green doors, Joshua trees, desert mountains. The boombox is the exact one in BOOMBOX DETAIL: dusty chrome body, two round mesh speakers, cassette deck, FM/AM dial, piano-key buttons. Ignore the labels.\n\n=== CAMERA (TWO PHASES, ONE CONTINUOUS TAKE) ===\n\nOne continuous 12-second take, 1080p, 16:9. Zero cuts, zero time jumps. She is the only person in the video.\n\nPHASE 1 (0.0-8.0s), TRIPOD: The phone is fixed on the tripod exactly as in <<<image_1>>>. No pan, tilt, zoom or reframe. Only she moves inside the frame. A faint tripod micro-wobble on heavy bass hits and when she stomps near it.\n\nPHASE 2 (8.0-12.0s), IN HER HAND: She picks the phone up off the tripod. From that moment it becomes a real handheld front-camera selfie: the frame lifts, swings and settles with her hand, then stays close on her face with natural micro-shake, breathing sway and tiny arm corrections. The phone itself is never visible.\n\n=== 0.0-1.0s: INSTANT DROP ===\n\nFrame one is identical to <<<image_1>>>. Within 0.3s she flashes a quick Soft Smirk at the lens and presses the play key with a sharp mechanical clunk. The music hits immediately: a funky 1970s disco-soul groove at about 120 BPM, a punchy four-on-the-floor kick, a bouncing slap bass line, crisp open hi-hats, a wah-wah guitar and bright brass stabs, slightly tinny from the old speakers, with a slap echo off the concrete pool walls. On the first brass stab her eyes pop wide and she lets out a delighted little \"ha!\" (Excited Disbelief).\n\n=== 1.0-7.0s: THE DANCE (FULL BODY, ON THE BEAT) ===\n\nShe spins away from the boombox and struts backward to the beat into the middle of the pool near the drain, until her whole body is in frame head to sneakers, the pool wall, ladder and MOTEL sign behind her. Every move lands on the beat:\n\n1.0-2.0s: a hip-swinging backward strut, shoulders popping on each kick, a finger pointing straight at the camera with a cheeky grin.\n\n2.0-3.0s: the classic 70s disco point, her right arm shooting up diagonally to the sky and down across her body twice, hips bumping side to side.\n\n3.0-4.0s: a side step with a snap, step together, step, clap on the brass stab, a bounce in her knees.\n\n4.0-5.0s: a slow body roll from her chest down through her hips, then a big hair whip that sends her curls flying in a copper arc.\n\n5.0-6.0s: a quick full twirl in place, her curls and tee flaring out, landing facing the camera with a goofy tongue-out face and a wink (Mid-Laugh).\n\n6.0-7.0s: a shimmy with her hands in the air, laughing at herself, mouthing along to the brass hits.\n\nReal body physics throughout: weight shifting through her hips, knees and ankles, sneakers pivoting, sliding and gripping on the gritty concrete, momentum carrying through every turn, hair and tee lagging and settling after each move. Her curls bounce with real strand physics, flyaways glowing with copper backlight, sunglasses staying up in her hair. The pendant swings and flashes, the turquoise ring catches the sun. Her sneakers kick up little sand puffs and scatter dry leaves that glow in the sunlight. Slight natural motion blur on the fastest moves. AF tracks her and stays on her face.\n\n=== 7.0-8.0s: DANCE TO THE CAMERA ===\n\nStill grooving, she dances straight toward the camera with a bouncy two-step on the beat, growing larger in the fixed frame, laughing and breathing hard, shoulders still bouncing, until she is right at the lens.\n\n=== 8.0-9.0s: THE PICKUP ===\n\nShe reaches out with both hands and lifts the phone off the tripod. The frame swings up and tilts as she grabs it, a blur of sky, curls and pool wall for a split second, then she brings it in front of her face at arm's length and settles it, her right hand holding it, her left hand pushing her hair out of her face. Handheld from here. AF hunts half a second, then snaps razor-sharp onto her eyes. Exposure adjusts to her face and settles.\n\nShe is breathless and flushed, chest rising and falling, a few damp strands stuck to her forehead. She blows one curl off her face with a puff of breath, and the Breathless Grin breaks across her face.\n\n=== 9.0-11.2s: THE LINE (SOUL MOMENT, CLOSE-UP IN HER HAND) ===\n\nShe pulls the phone a little closer so her face fills the frame. The grin slowly softens. For one beat she just looks into the lens, catching her breath, and a quiet wonder comes over her face, like she is truly realizing it for the first time: her eyes soften and turn a little glossy in the sun, her inner brows lift gently, a small emotional swallow, a slow breath in through slightly parted lips.\n\nThen she speaks directly into the phone, slowly and clearly, every word fully pronounced and easy to hear, warm, slightly raspy, relaxed American English, with genuine feeling, not performed:\n\n\"Opus... 5.5... wrote this scene too.\"\n\n(pronounce \"Opus five point five\", a tiny natural pause after \"Opus\" and after \"5.5\")\n\nOn \"Opus\": the faintest smile starts at one corner of her mouth.\n\nOn \"5.5\": a proud little lift of her brows, eyes glossy and shining.\n\nOn \"wrote this scene\": she tilts the phone slightly so the pool, boombox and MOTEL sign behind her show for a moment, her eyes flicking to them and back, full of wonder.\n\nOn \"too\": a small, certain nod, eyes locked on the lens. The smile blooms slowly across her whole face: cheeks rising, eyes crinkling, a real happiness that reaches her eyes.\n\nMicro-expressions throughout: a slight tremble of breath, tiny muscle movements around the mouth and eyes, natural blinks, pupils reacting to the light, a nostril flare on the breath in. Exact lip-sync with natural mouth shapes, teeth and tongue for every word, with crisp consonants on \"Opus\", \"wrote\", \"scene\" and \"too\".\n\n=== 11.2-12.0s: THE HOLD ===\n\nA soft laugh through the nose, a slow playful wink, then she bites her lower lip to hold back the grin, eyes still shining. Wind moves a few strands across her cheek; she leaves them. End on her face in close-up, mid-smile, the groove still playing.\n\n=== LIGHT AND LOOK (MATCH <<<image_1>>>) ===\n\nBright sunny candid phone vlog. Harsh overhead desert sun. Strong bounce light off the pale blue pool floor and walls fills her face with a soft glow, with no harsh eye shadows. In the close-up: crisp catchlights in her eyes, visible green-hazel iris texture, warm sunlight on her cheekbones and nose, warm copper rim light through her curls. Sun sparkle on the chrome ladder and boombox. Slightly overexposed milky haze, soft warm faded colour, gentle lifted blacks, low contrast, soft blooming highlights. Very light fine grain only. Clean, sharp image with crisp focus on her eyes. No scratches, no dust overlay, no light leaks, no heavy vignette, no damaged-film effects.\n\n=== REALISM (PEAK) ===\n\nReal skin at peak realism, especially in the close-up, matching the Freckles & Skin Texture panel in <<<image_2>>>: visible pores on the nose and cheeks, dense freckles with natural density variation, sweaty dewy sheen after dancing across the forehead, nose bridge and cheekbones, flushed cheeks, damp baby hairs stuck at the hairline, peach fuzz glowing in the sun, individual lashes with slight moisture, a faint wet line along the lower lash line from emotion and sun, natural lip texture and fine lines, natural asymmetry. Visible breathing in her chest, shoulders and nostrils. No retouching, no smoothing, no beauty filter.\n\nReal hair physics matching the Curl Texture & Flyaways panel. Tee cotton wrinkles and fade, denim creases and whiskering. The turquoise stone, ring engraving and coin pendant stay sharp and consistent. Five fingers on every hand, correct anatomy, correct grip on the phone.\n\n=== AUDIO ===\n\nPhone mic. An original instrumental 1970s disco-soul groove, about 120 BPM, loud, slightly tinny and compressed from the old speakers, with a slap echo off the concrete pool walls; the mic lightly clips on the loudest brass stabs. The mechanical clunk of the play key. Sneaker scuffs, pivots and grit crunch on each step, a clap on the brass stab, her laughs and \"ha!\" echoing slightly while she dances. A handling rustle and a thump as she lifts the phone off the tripod. Once the phone is in her hand, her voice is close, clear and intimate, with heavy post-dance breathing, a quiet breath in and a small swallow before the line. The music ducks naturally lower in the mix during her line so every word is clearly audible, then swells back slightly on the hold. Faint dry desert wind. No vocals in the song.\n\n=== NEGATIVES ===\n\nNo other people anywhere in frame, no reflections of people. Phone and tripod never visible, even during the pickup. No camera movement before the pickup; no cuts, jump cuts, slow motion, speed ramps, gimbal smoothness, digital zoom or cinematic dolly. No text labels from the reference sheets, no white studio background. No water in the pool. No mumbled, rushed or slurred words, no lip-sync drift. No plastic skin, beauty filter, frozen or blank face, over-acted expressions, fake tears. No face, hand, jewelry, tee print or clothing morphing, duplicate fingers, extra limbs or anatomy errors. No on-screen text, captions, subtitles, logos or watermarks. No lens flare. Look consistent from first to last frame.",
+      "photos": [],
+      "video": {},
+      "sha256": "fdf5d8a52d56158f5fd426e6b263e00a44f3b0a6583630136c2876804ede3667"
+    },
+    {
+      "id": "2103500283980685365",
+      "source": "https://x.com/abxxai/status/2103500283980685365",
+      "createdAt": "Fri Sep 25 15:02:03 +0000 2026",
+      "text": "I hope you've found this thread helpful.\n\nFollow me @abxxai for more.\n\nLike &amp; Repost the post to help others:",
+      "photos": [],
+      "video": {},
+      "sha256": "729ce9c26a7f0b6da88154c3949f6125c148c7f83dfa81905d8526da8d3b4899"
+    }
+  ],
+  "raw_sha256": "cd935a073977805c2b0daf06784cd231a5d459ed1105b7e925ff1e6b7bd38284"
+}

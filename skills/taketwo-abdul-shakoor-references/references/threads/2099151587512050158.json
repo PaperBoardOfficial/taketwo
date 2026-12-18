@@ -1,0 +1,65 @@
+{
+  "id": "2099151587512050158",
+  "date": "2026-09-13",
+  "profile_date": "2026-09-13T15:01:53.000Z",
+  "title": "everyone is posting these AI character videos and nobody explains how they get this realistic.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2099151587512050158",
+      "source": "https://x.com/abxxai/status/2099151587512050158",
+      "createdAt": "Sun Sep 13 15:01:53 +0000 2026",
+      "text": "everyone is posting these AI character videos and nobody explains how they get this realistic..\n\nso here's my exact process, start to finish https://t.co/kIzUAG1AmB",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/kIzUAG1AmB",
+        "expandedUrl": "https://x.com/abxxai/status/2099151587512050158/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2099151545829031937/img/m1j75_BtgK6kJrgg.jpg",
+        "displayUrl": "pic.x.com/kIzUAG1AmB",
+        "indices": [
+          141,
+          164
+        ],
+        "alt": null,
+        "width": 1920,
+        "height": 1080,
+        "largeWidth": 1920,
+        "largeHeight": 1080,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 17056,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2099151545829031937/vid/avc1/1920x1080/g0ksQ8CEByLF-l93.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2099151545829031937/vid/avc1/1280x720/EbUuLkZXWPyK4OPz.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2099151545829031937/vid/avc1/640x360/0XHc5fJ66wZiyN6I.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2099151545829031937/vid/avc1/480x270/xU3QP_jJHKy2PsHp.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2099151545829031937/pl/p_6BK7YdRnSImaXf.m3u8?tag=16",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "09833846ffe11601afd0b5a1923f333c509479bc759d1f9c97414146f17a5a28"
+    }
+  ],
+  "raw_sha256": "fa40ba678c173970b46cc81c639af9d6d4b2291be51a75f76c122e01e6386499"
+}

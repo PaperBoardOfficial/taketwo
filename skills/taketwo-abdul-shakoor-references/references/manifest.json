@@ -1,0 +1,476 @@
+{
+  "captured": "2026-10-16",
+  "requested_window": [
+    "2026-08-09",
+    "2026-10-16"
+  ],
+  "source": "https://x.com/abxxai",
+  "reader": "https://twitter-thread.com/",
+  "candidate_threads": 52,
+  "posts": 236,
+  "prompt_bearing_threads": 43,
+  "workflow_only_threads": 3,
+  "no_prompt_recovered": 6,
+  "coverage": "Initial profile collection through October 9; October 16 refresh checked the public profile and a date-bounded Latest search back to October 9. Public candidates manually selected. Not guaranteed to include deleted posts, reply-only prompts, unindexed posts or private follow-ups.",
+  "review": "Structured collection survey and selected complete prompt/workflow reads; no controlled regeneration benchmark, not every output watched.",
+  "catalog": [
+    {
+      "id": "2087189194720657649",
+      "date": "2026-08-11",
+      "label": "POV fishing, preparation and meal",
+      "status": "Prompt/workflow example",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2087917539703886126",
+      "date": "2026-08-13",
+      "label": "Targeted wardrobe and object replacement",
+      "status": "Prompt/workflow example",
+      "posts": 3,
+      "note": ""
+    },
+    {
+      "id": "2088687795846210040",
+      "date": "2026-08-15",
+      "label": "Undetectable-video result teaser",
+      "status": "No prompt recovered",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2089310311396601892",
+      "date": "2026-08-17",
+      "label": "Finger-pinned effect with motion references",
+      "status": "Prompt/workflow example",
+      "posts": 6,
+      "note": ""
+    },
+    {
+      "id": "2089735868802363525",
+      "date": "2026-08-18",
+      "label": "Trend workflow teaser",
+      "status": "No prompt recovered",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2090060645089816653",
+      "date": "2026-08-19",
+      "label": "Agent-produced collage workflow commentary",
+      "status": "Workflow commentary only",
+      "posts": 2,
+      "note": ""
+    },
+    {
+      "id": "2090771536575902035",
+      "date": "2026-08-21",
+      "label": "Continuous Earth-to-space viewpoint",
+      "status": "Prompt/workflow example",
+      "posts": 3,
+      "note": ""
+    },
+    {
+      "id": "2091149756970230195",
+      "date": "2026-08-22",
+      "label": "Frozen-time city sequence",
+      "status": "Prompt/workflow example",
+      "posts": 2,
+      "note": ""
+    },
+    {
+      "id": "2091852337195405326",
+      "date": "2026-08-24",
+      "label": "Anime sequence, prompt offered in comments",
+      "status": "No prompt recovered",
+      "posts": 2,
+      "note": ""
+    },
+    {
+      "id": "2092203478378856509",
+      "date": "2026-08-25",
+      "label": "Knight, thrown camera and dragon",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": ""
+    },
+    {
+      "id": "2092317922970792142",
+      "date": "2026-08-25",
+      "label": "Cat motion-retargeting result",
+      "status": "No prompt recovered",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2092626541591347240",
+      "date": "2026-08-26",
+      "label": "Office on a cliff, credited workflow",
+      "status": "Prompt/workflow example",
+      "posts": 5,
+      "note": "Credits video/workflow to kaye.creatives; do not relabel it as independently invented by Abdul."
+    },
+    {
+      "id": "2092968802283852088",
+      "date": "2026-08-27",
+      "label": "Flat vector product motion ad",
+      "status": "Prompt/workflow example",
+      "posts": 2,
+      "note": "The restricted palette later adds yellow stars; a 0.8-second interval requests three half-second flashes. Reconcile these instructions and choose effects for the current brief rather than importing constant flashes."
+    },
+    {
+      "id": "2093343495889297776",
+      "date": "2026-08-28",
+      "label": "Selfie, second character and flash ending",
+      "status": "Prompt/workflow example",
+      "posts": 6,
+      "note": ""
+    },
+    {
+      "id": "2094819241916801165",
+      "date": "2026-09-01",
+      "label": "Two-person identity reuse and tennis sequence",
+      "status": "Prompt/workflow example",
+      "posts": 8,
+      "note": ""
+    },
+    {
+      "id": "2095179656802844727",
+      "date": "2026-09-02",
+      "label": "Skincare, handheld product interaction",
+      "status": "Prompt/workflow example",
+      "posts": 4,
+      "note": ""
+    },
+    {
+      "id": "2095548188765905094",
+      "date": "2026-09-03",
+      "label": "Street argument, eyelines and subtext",
+      "status": "Prompt/workflow example",
+      "posts": 5,
+      "note": "The environmental text, dense timing and widescreen format are scene-specific; they are not required for an interview."
+    },
+    {
+      "id": "2095899147710927215",
+      "date": "2026-09-04",
+      "label": "Selfie detail and camera choreography",
+      "status": "Prompt/workflow example",
+      "posts": 5,
+      "note": ""
+    },
+    {
+      "id": "2096272228199629036",
+      "date": "2026-09-05",
+      "label": "Two-character motion-driven scene replacement",
+      "status": "Prompt/workflow example",
+      "posts": 8,
+      "note": "Credits a separate creator's 3D motion source. Keep that attribution when adapting the mechanism."
+    },
+    {
+      "id": "2096989398005145678",
+      "date": "2026-09-07",
+      "label": "Five-character continuous scene",
+      "status": "Prompt/workflow example",
+      "posts": 5,
+      "note": ""
+    },
+    {
+      "id": "2097356202577739977",
+      "date": "2026-09-08",
+      "label": "Music-video performer replacement",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": ""
+    },
+    {
+      "id": "2097651231569399814",
+      "date": "2026-09-09",
+      "label": "Isometric country diorama image prompts",
+      "status": "Prompt/workflow example",
+      "posts": 3,
+      "note": ""
+    },
+    {
+      "id": "2097698694296686623",
+      "date": "2026-09-09",
+      "label": "Courtyard characters, staging and replacement",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": ""
+    },
+    {
+      "id": "2098061878085972119",
+      "date": "2026-09-10",
+      "label": "Two-character scene and first-frame workflow",
+      "status": "Prompt/workflow example",
+      "posts": 6,
+      "note": ""
+    },
+    {
+      "id": "2098426534025634085",
+      "date": "2026-09-11",
+      "label": "Bedroom skincare UGC and product reference",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": "Tired delivery and imperfect capture suit this bedtime UGC scene, not every presenter."
+    },
+    {
+      "id": "2098788790374695048",
+      "date": "2026-09-12",
+      "label": "Arcads still-to-video prompt workflow",
+      "status": "Prompt/workflow example",
+      "posts": 8,
+      "note": ""
+    },
+    {
+      "id": "2099151587512050158",
+      "date": "2026-09-13",
+      "label": "Character-process teaser",
+      "status": "No prompt recovered",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2099517538669564302",
+      "date": "2026-09-14",
+      "label": "High-energy flat vector product ad",
+      "status": "Prompt/workflow example",
+      "posts": 2,
+      "note": ""
+    },
+    {
+      "id": "2100239390266348014",
+      "date": "2026-09-16",
+      "label": "Ostrich animation, character and location sheets",
+      "status": "Prompt/workflow example",
+      "posts": 4,
+      "note": ""
+    },
+    {
+      "id": "2100600840373535136",
+      "date": "2026-09-17",
+      "label": "Fashion campaign reference workflow",
+      "status": "Prompt/workflow example",
+      "posts": 5,
+      "note": ""
+    },
+    {
+      "id": "2100964451243712830",
+      "date": "2026-09-18",
+      "label": "Imperfect phone capture workflow",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": ""
+    },
+    {
+      "id": "2101327032110223820",
+      "date": "2026-09-19",
+      "label": "Braided character, credited recreation workflow",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": "Credits the referenced video to kaye_creatives on Instagram."
+    },
+    {
+      "id": "2102048574234370322",
+      "date": "2026-09-21",
+      "label": "Ostrich and coconut, timed physical comedy",
+      "status": "Prompt/workflow example",
+      "posts": 5,
+      "note": "The unhurried narrator direction conflicts with eight-word speech windows of 1.1 and 0.7 seconds. Re-plan speech/action timing before reuse; the requested timing is not verified output behavior."
+    },
+    {
+      "id": "2102400759082205432",
+      "date": "2026-09-22",
+      "label": "Three-outfit try-on continuity",
+      "status": "Prompt/workflow example",
+      "posts": 10,
+      "note": ""
+    },
+    {
+      "id": "2102775755646337530",
+      "date": "2026-09-23",
+      "label": "Road trip, camera operator and multi-shot coverage",
+      "status": "Prompt/workflow example",
+      "posts": 8,
+      "note": "Published stages differ on car/door details and bracelet side; reconcile the actual selected references."
+    },
+    {
+      "id": "2103500130066518199",
+      "date": "2026-09-25",
+      "label": "Motel, tripod-to-handheld performance",
+      "status": "Prompt/workflow example",
+      "posts": 10,
+      "note": ""
+    },
+    {
+      "id": "2103861170625286334",
+      "date": "2026-09-26",
+      "label": "POV canyon jump and water physics",
+      "status": "Prompt/workflow example",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2104558006818296006",
+      "date": "2026-09-28",
+      "label": "Ostrich and predator comedy sequence",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": ""
+    },
+    {
+      "id": "2104638261604053136",
+      "date": "2026-09-28",
+      "label": "Code-generated launch-film creative brief",
+      "status": "Prompt/workflow example",
+      "posts": 3,
+      "note": ""
+    },
+    {
+      "id": "2104857368102306234",
+      "date": "2026-09-29",
+      "label": "Glasses concept demonstration",
+      "status": "No prompt recovered",
+      "posts": 2,
+      "note": ""
+    },
+    {
+      "id": "2104929801199043052",
+      "date": "2026-09-29",
+      "label": "Omni references and localization commentary",
+      "status": "Workflow commentary only",
+      "posts": 4,
+      "note": ""
+    },
+    {
+      "id": "2105645670682259817",
+      "date": "2026-10-01",
+      "label": "Dragon-riding gameplay sequence",
+      "status": "Prompt/workflow example",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2106036747260039561",
+      "date": "2026-10-02",
+      "label": "Boat, camera movement and speaker handoff",
+      "status": "Prompt/workflow example",
+      "posts": 8,
+      "note": ""
+    },
+    {
+      "id": "2106395076809416990",
+      "date": "2026-10-03",
+      "label": "Fish-mounted camera and sound transition",
+      "status": "Prompt/workflow example",
+      "posts": 2,
+      "note": ""
+    },
+    {
+      "id": "2107461888326214135",
+      "date": "2026-10-06",
+      "label": "Wedding pursuit and final-line payoff",
+      "status": "Prompt/workflow example",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2107801067937472843",
+      "date": "2026-10-07",
+      "label": "Coverage-for-editing commentary",
+      "status": "Workflow commentary only",
+      "posts": 1,
+      "note": ""
+    },
+    {
+      "id": "2107847831168196890",
+      "date": "2026-10-07",
+      "label": "Fashion try-on, garment and label references",
+      "status": "Prompt/workflow example",
+      "posts": 10,
+      "note": "The character-sheet post repeats its complete prompt three times; do not carry that repetition into an adaptation."
+    },
+    {
+      "id": "2108573274615816231",
+      "date": "2026-10-09",
+      "label": "Mustache character, location, first frame and dance swap",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": "The stylized eyes, mustache and intense stare are character choices, not natural-presenter defaults."
+    },
+    {
+      "id": "2108923765552009480",
+      "date": "2026-10-10",
+      "label": "Pizza kitchen, object-follow camera and two-chef choreography",
+      "status": "Prompt/workflow example",
+      "posts": 2,
+      "note": "Three-shot animation with continuous object-follow middle shot; no sheets recovered. Music-forward sound is specific to its dialogue-free format. See thread notes."
+    },
+    {
+      "id": "2109625040551755934",
+      "date": "2026-10-12",
+      "label": "Painting-to-dimensional-room camera journey and loop",
+      "status": "Prompt/workflow example",
+      "posts": 5,
+      "note": "Physical route through a painted room; requested crop and media metadata disagree, and image/video injury descriptions differ. Exact loop and geometry unverified; see thread notes."
+    },
+    {
+      "id": "2110709089710088537",
+      "date": "2026-10-15",
+      "label": "Last Supper, table-level macro route and rear orbit",
+      "status": "Prompt/workflow example",
+      "posts": 1,
+      "note": "Related painting-route adaptation with a rear orbit; no separate first-frame asset recovered. Spatial continuity and exact loop unverified; see thread notes."
+    },
+    {
+      "id": "2111105993384022253",
+      "date": "2026-10-16",
+      "label": "Beach selfie, physical phone moves and second-character interruption",
+      "status": "Prompt/workflow example",
+      "posts": 7,
+      "note": "Duplicated malformed first-frame text, conflicting clothing/eye colour, missing fourth reference and requested/media format mismatch. Read source notes before adaptation."
+    }
+  ],
+  "initial_capture": "2026-10-09",
+  "refresh": {
+    "captured": "2026-10-16",
+    "since_previous_capture": "2026-10-09",
+    "new_threads": [
+      "2108923765552009480",
+      "2109625040551755934",
+      "2110709089710088537",
+      "2111105993384022253"
+    ],
+    "new_posts": 15,
+    "new_prompt_posts": 8,
+    "method": "browser-harness profile, date-bounded Latest search and a prompt/workflow search cross-check, including the browser-loaded search response; public twitter-thread.com /api/unroll-thread JSON with root, enclosing author and post-count validation.",
+    "search_url": "https://x.com/search?q=from%3Aabxxai%20since%3A2026-10-09%20until%3A2026-10-17%20-filter%3Areplies&f=live",
+    "selection": "Added four new prompt-bearing video workflows. Generic CapCut commentary (2110065561770299643) was read but omitted: no concrete prompt, edit specification or reusable technical procedure. Unrelated platform announcements and promotional quote-posts also excluded.",
+    "review": "All 15 new post texts and available media metadata read. Eight posts contain generation prompts. Outputs not watched/listened through; no generation test. Historical threads were not refetched.",
+    "capture_timezone": "UTC",
+    "reviewed_not_added": [
+      {
+        "id": "2110065561770299643",
+        "reason": "Generic CapCut workflow list; no concrete prompt or editable procedure."
+      },
+      {
+        "id": "2110408065715683594",
+        "reason": "Fish voice endorsement with one short delivery example; no fuller casting or performance workflow."
+      },
+      {
+        "id": "2110363472538255722",
+        "reason": "Mirelo before/after sound showcase; no prompt or settings exposed."
+      },
+      {
+        "id": "2110825767169089920",
+        "reason": "Envato visual-edit examples and promotion; no exact prompts exposed."
+      },
+      {
+        "id": "2110764797881204839",
+        "reason": "Krea model announcement; no generation prompt exposed."
+      }
+    ],
+    "search_root_posts_screened": 23,
+    "search_response_pages": 2
+  }
+}

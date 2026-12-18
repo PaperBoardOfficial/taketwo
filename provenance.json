@@ -1,0 +1,120 @@
+{
+  "source": "earlier Taketwo checkout",
+  "captured": "2026-10-09",
+  "helpers_before_v2_adaptation": [
+    {
+      "source": "helpers/_common.py",
+      "sha256": "432dfe36e71a945faffcd15c42e9f2799b470c3b0f841caa956b5eb4f9a05da1"
+    },
+    {
+      "source": "helpers/artifacts.py",
+      "sha256": "df0fa93cb1efd1a475ad5b1bf4d8c4efb1926f20e318a231c1d4843b1f513d61"
+    },
+    {
+      "source": "helpers/audio_finish.py",
+      "sha256": "51a6bf9d5e7f7071c847a2f9eebfd39195bfdc9596459580031e2898528e9de3"
+    },
+    {
+      "source": "helpers/compose.py",
+      "sha256": "22dfe47a660fb1db28fe479e136c86706e442e9642b7149f2de2fc27bfc9575a"
+    },
+    {
+      "source": "helpers/cutpoints.py",
+      "sha256": "a37bebd1250be63c0b1bdb4738305e46252f5f0aac41cb69891f1a36b24b99dc"
+    },
+    {
+      "source": "helpers/fetch.py",
+      "sha256": "be7c9ae075d20c5f162e9c099873ffbd0e92da7711eeb7f222fb55a088a3b3dc"
+    },
+    {
+      "source": "helpers/measure.py",
+      "sha256": "5586ccf9e68a5c7a354ddc849d8c58200cdb0d7c2e3a18bc659e9ef76c81a474"
+    },
+    {
+      "source": "helpers/review.py",
+      "sha256": "7d30538a27234547f59ccd9148d31e3fa8ec0eba8659065b2c1cf0cf9729e666"
+    },
+    {
+      "source": "helpers/timeline_view.py",
+      "sha256": "01f4679dbb4ab6b48d81664d12cf33104423a7b724f31eb078c65d48851ce198"
+    },
+    {
+      "source": "helpers/transcribe.py",
+      "sha256": "d156b792f348580c1f371a1628229f137dfe373e21279f71498572b28c5f1630"
+    },
+    {
+      "source": "helpers/voice.py",
+      "sha256": "d777d49d7526300bba86fc0577d25a3057a7a4d5ae5807f69b71b93e28dfb24f"
+    },
+    {
+      "source": "helpers/chroma.py",
+      "sha256": "fd153a080b0e20a180f81ee5ab695e41945c0d7868613d1b9b8fdac10481fc23"
+    },
+    {
+      "source": "helpers/variants.py",
+      "sha256": "12899465ba33eca49670f4b1adb95da5456035886942125ec847edcc56116ed5"
+    },
+    {
+      "source": "helpers/script.py",
+      "sha256": "5f95bcfa24d76585cd9e759f0dcebf5dfa3d9c8e5a84bf276873072d19550b92"
+    },
+    {
+      "source": "helpers/moments.py",
+      "sha256": "c41d4801e8c160dad68b0ebba3e6b26c4e410207ac4e3b11aa5a2d1702ae9388"
+    }
+  ],
+  "reference_sources": [
+    "Abdul Shakoor public threads, 2026-08-09 through 2026-10-09",
+    "Filmera public template catalog, captured 2026-10-09"
+  ],
+  "limits": "Legacy projects, prompt corpora, brand defaults, model aliases and UI are not runtime dependencies. Source metadata may retain historical URLs.",
+  "v2_adaptations": [
+    "Exact provider requests and durable receipts replace video model aliases and creative prompt enforcement.",
+    "Custom compositor drawers are project-local; content cache includes their current code.",
+    "Selected dialogue projection/binding retained; automatic script splitting and legacy pace rules omitted.",
+    "Standalone budget/environment utilities; no v1 runtime dependency.",
+    "Only Abdul Shakoor and Filmera external reference collections; 431 reference files preserved byte-for-byte.",
+    "Seven scoped skills and one main entrypoint; old prompt router and project tree omitted."
+  ],
+  "tests_omitted_with_v1_modules": [
+    "legacy image-provider default routing",
+    "REPL namespace",
+    "legacy check CLI",
+    "legacy video.py poll wrapper (replaced by provider tests)",
+    "hardcoded price estimator (replaced by budget tests)",
+    "pipcut moving-screen special case"
+  ],
+  "validation": {
+    "date": "2026-10-09",
+    "pytest": {
+      "passed": 144,
+      "failed": 0,
+      "elapsed_seconds": 91.11
+    },
+    "skill_entrypoints_valid": 8,
+    "helper_cli_help_checks_passed": 15,
+    "local_navigational_links": "valid; image_N in raw public prompts are provider attachment tokens",
+    "reference_files_preserved_byte_for_byte": 431,
+    "live_provider_calls": 0,
+    "new_generation_spend": 0,
+    "creative_quality": "not benchmarked; no new ad generated in setup"
+  },
+  "pinterest_sourcing_validation": {
+    "date": "2026-10-10",
+    "official_api": "https://docs.scrapecreators.com/v1/pinterest/search/",
+    "pytest": {
+      "passed": 152,
+      "failed": 0,
+      "elapsed_seconds": 92.03
+    },
+    "live_search_pages": 1,
+    "pins_returned": 18,
+    "photos_downloaded": 6,
+    "download_errors": 0,
+    "scrapecreators_credits_charged": 1,
+    "repeat_search_and_download": "reused successfully with network disabled",
+    "image_video_generation_spend": 0,
+    "evidence": "local test project (not included)",
+    "review_limit": "Contact sheet inspected for delivery and labels; no presenter selected or generated, authenticity unverified."
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "captured": "2026-10-15",
+ "purpose": "Original ElevenLabs Voice Design prompts for real-sounding, untrained people (user rule: never stock/library voices)",
+ "sources": [
+  {"kind": "official-docs", "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-design", "status": "verbatim quotes and examples"},
+  {"kind": "official-docs", "url": "https://elevenlabs.io/docs/api-reference/text-to-voice/design", "status": "parameters"},
+  {"kind": "official-docs", "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices", "status": "tags and punctuation, used for delivery not design"},
+  {"kind": "official-repo", "url": "https://github.com/elevenlabs/examples/tree/72670296c0866c8bd3c5bc47c751ecb8a4901866/examples/text-to-voice/x-to-voice", "status": "LLM description generator, deleted from main 2026-03-31"},
+  {"kind": "official-repos", "url": "https://github.com/elevenlabs/skills", "status": "checked: no Voice Design prompting guidance"},
+  {"kind": "github", "url": "https://github.com/iamjohnnymac/perthpintprices/blob/main/scripts/sample-voices.mjs", "status": "3 everyday-man descriptions; license not checked"},
+  {"kind": "github", "url": "https://github.com/infiquetra/voice-forge/blob/main/docs/voice-design-guide.md", "status": "rules from audition failures; license not checked"},
+  {"kind": "github", "url": "https://github.com/corosolto/client/blob/main/tools/gerar-previews-vozes-miticos.mjs", "status": "iteration log with owner feedback; license not checked"},
+  {"kind": "github-search", "query": "voice_description / text-to-voice/design / eleven_ttv_v3 ...", "status": "498 hits, 351 files downloaded, 41 descriptions extracted, mostly generic narrator presets"},
+  {"kind": "reddit", "url": "https://www.reddit.com/r/ElevenLabs/", "window": "2026-06..2026-10 (sort new)", "status": "61 threads listed, 18 read; old.reddit needs login"},
+  {"kind": "x", "window": "2026-06..2026-10 (Latest)", "status": "about 120 posts plus 26 author histories; search rate-limited; no complete everyday-voice description found"}
+ ],
+ "limits": [
+  "Practitioner claims are not controlled tests.",
+  "Third-party prompt strings are quoted for reference with attribution; their licenses were not reviewed.",
+  "Nothing here was listened to by the agent; audition and ask the user."
+ ]
+}

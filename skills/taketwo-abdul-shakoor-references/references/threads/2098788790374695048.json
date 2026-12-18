@@ -1,0 +1,213 @@
+{
+  "id": "2098788790374695048",
+  "date": "2026-09-12",
+  "profile_date": "2026-09-12T15:00:15.000Z",
+  "title": "crazy...made this with image 2.5 and seedance 2.5 in Arcads by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2098788790374695048",
+      "source": "https://x.com/abxxai/status/2098788790374695048",
+      "createdAt": "Sat Sep 12 15:00:15 +0000 2026",
+      "text": "crazy...made this with image 2.5 and seedance 2.5 in Arcads\n\nThe workflow behind them is where the magic happens.\n\nfull breakdown, every prompt included 👇 https://t.co/McpBCKBSAX",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/McpBCKBSAX",
+        "expandedUrl": "https://x.com/abxxai/status/2098788790374695048/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2098788757042511872/img/qANHcgqfjuKjFIMV.jpg",
+        "displayUrl": "pic.x.com/McpBCKBSAX",
+        "indices": [
+          155,
+          178
+        ],
+        "alt": null,
+        "width": 1920,
+        "height": 1080,
+        "largeWidth": 1920,
+        "largeHeight": 1080,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 17056,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098788757042511872/vid/avc1/1920x1080/dG0K-pzasSdRIJ0U.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098788757042511872/vid/avc1/1280x720/LQNSWDe05_yudEGF.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098788757042511872/vid/avc1/640x360/a1u1Y9uFPkisSish.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098788757042511872/vid/avc1/480x270/CZG1_5ls3qqqE7HN.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2098788757042511872/pl/yLhg3P7aXsLdrFhr.m3u8?tag=16",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "286c67a115ce8cf92aa3fd24ab3bc1fff18065b5cdc072b9d2f8b068b42dd545"
+    },
+    {
+      "id": "2098788805746774098",
+      "source": "https://x.com/abxxai/status/2098788805746774098",
+      "createdAt": "Sat Sep 12 15:00:19 +0000 2026",
+      "text": "which variant to use for images in Arcads ai\n\nFlare is the fast default. creator content, social, high volume, rapid iteration.\n\nSunburst trades generation time for tighter control across edits. campaign creative, polished product work, and character sheets.\n\nsheets and start frames on Sunburst. everything else on Flare.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSBlTBfa8AA5QCN.png",
+          "url": "https://t.co/wRgRUx7dYl",
+          "displayUrl": "pic.x.com/wRgRUx7dYl",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098788805746774098/photo/1",
+          "alt": null,
+          "width": 542,
+          "height": 188,
+          "largeWidth": 542,
+          "largeHeight": 188
+        }
+      ],
+      "video": {},
+      "sha256": "be3e86064765c4e3f02f0f7afad7530eec8a7e53e8b17e6873e653423160a802"
+    },
+    {
+      "id": "2098788823677514052",
+      "source": "https://x.com/abxxai/status/2098788823677514052",
+      "createdAt": "Sat Sep 12 15:00:23 +0000 2026",
+      "text": "1/ the woman character sheet\n\nmade with GPT Image 2.5 in Arcads\n\nupload one clear photo of the face you want to lock, then run this prompt on it:\n\nuse Sunburst for this one, not Flare. sheets are where you want the extra precision, everything after this depends on the face being right.\n\nPrompt:\n\nCreate a photorealistic character reference sheet based on the woman in the image. Preserve her exact facial identity, structure, proportions and features.\n\nIdentity & realism:\nPreserve her exact face shape, eyes, nose, lips, smile lines, brows and hairline from the image\nSun-kissed tanned skin with a warm glow, visible pores, faint freckles across the nose and cheeks, natural oily sheen on the forehead, nose and cheekbones, slight redness, tiny natural imperfections, no over-smoothing\nLong light-brown hair with honey and sun-bleached golden tones, loose soft waves, slightly messy and humid from sea air, a few strands falling across her face, natural flyaways\nReal skin, real hair, no stylization, no CGI look, no illustration\n\nPose & styling:\nRelaxed neutral standing pose, arms loose at her sides, not the laughing pose from the image\nFully dressed at all times: black satin slip dress with thin spaghetti straps and a soft draped neckline, falling to mid-calf; a fine thin gold chain necklace with a tiny pendant; small gold huggie hoop earrings; bare hands, no rings\nExpression calm with a soft closed-mouth smile, except in the laugh panel\n\nLook (same in every panel):\nShot like a late 1990s 35mm point-and-shoot film camera with direct on-camera flash: slightly hot frontal flash on the skin, soft focus, heavy fine film grain, faded warm color with a slight magenta-green cast, lifted soft blacks, gentle halation on highlights\n\nBackground: plain warm off-white paper backdrop, flat and even, no environment, only a soft flash shadow directly behind her\n\nLayout:\nTitle at the top: \"LENA — CHARACTER SHEET\"\nTop row, evenly spaced: Full Body Front, Full Body Side, Full Body Back\nBottom row, evenly spaced: Front Face Close-up, Three-Quarter Face Close-up, Left Profile Close-up, Laugh Close-up (wide open laugh with teeth, eyes crinkled, exactly like the image), Hair Detail Close-up, Shoulder Close-up\n\nDesign details:\nEach frame enclosed in thin clean borders of consistent thickness\nAbove each frame a centered readable serif label naming the view\nLabels never overlap the images\n\nFinal quality: ultra-detailed real film photography, identical face, hair and outfit in every panel, consistent flash and color across all panels, clean symmetrical professional layout, no distortion, no missing details",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSBlT99aEAAsJOb.jpg",
+          "url": "https://t.co/WnovXSrHSY",
+          "displayUrl": "pic.x.com/WnovXSrHSY",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098788823677514052/photo/1",
+          "alt": null,
+          "width": 1145,
+          "height": 1200,
+          "largeWidth": 1225,
+          "largeHeight": 1284
+        }
+      ],
+      "video": {},
+      "sha256": "8c07ebb0a7a867cbc92e42ccaa202733165d39cb4cb7e66585469759953f7cc2"
+    },
+    {
+      "id": "2098788840609845752",
+      "source": "https://x.com/abxxai/status/2098788840609845752",
+      "createdAt": "Sat Sep 12 15:00:27 +0000 2026",
+      "text": "2/ the start frame\n\nthis is the part everyone skips and it's the reason their scenes drift.\n\nyou don't describe the scene to the video model. you build one image first and hand it over as frame zero.\n\nevery light, colour, grain and camera decision in the final video comes from this single image. get it right here and the video has nothing left to invent.\n\nPrompt:\n\nLate 1990s disposable-camera flash photograph of the woman from the reference sheet, same face and hair, sitting at a small outdoor trattoria table on a harbor at blue hour. Harsh direct on-camera flash lights her face and bare shoulders while the background falls into deep navy dusk with warm string lights and moored fishing boats. She wears a black slip dress and a thin gold chain, hair slightly wind-messy, mid-laugh, one hand holding a glass of lemonade, a half-eaten plate of pasta on a red checkered tablecloth in front of her. Slight overexposure on skin, hard flash shadow behind her head, soft focus, heavy grain, faded magenta-green color shift, an orange digital date stamp reading \"08 14 '98\" in the lower right corner. Palette 45% deep dusk navy, 35% flash-lit warm skin and white, 20% tablecloth red.She laughs and tilts her head back, then looks straight at the lens and raises her glass toward camera. String lights sway in the harbor breeze and boat masts rock behind her. Camera: handheld and close, with slightly clumsy framing, like a friend filming across the table. Hard flash-like light on her face against the dark dusk background. Sound: laughter, cutlery, soft harbor water, a distant accordion.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSBlU8ibEAAs9nz.jpg",
+          "url": "https://t.co/IP2lOTAnxq",
+          "displayUrl": "pic.x.com/IP2lOTAnxq",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098788840609845752/photo/1",
+          "alt": null,
+          "width": 960,
+          "height": 1200,
+          "largeWidth": 1122,
+          "largeHeight": 1402
+        }
+      ],
+      "video": {},
+      "sha256": "cbef3e9c313ee40c035fe094c282cc14bba023c8382a87c666ab2703416c7c3d"
+    },
+    {
+      "id": "2098788857110217104",
+      "source": "https://x.com/abxxai/status/2098788857110217104",
+      "createdAt": "Sat Sep 12 15:00:31 +0000 2026",
+      "text": "3/ the man character sheet\n\nsame process, separate run. never ask one generation for two people, the faces bleed.\n\nkeep both sheets in the same lighting. mismatched light is what makes two characters look pasted into one frame.\n\nPrompt:\n\nCreate a photorealistic character reference sheet of one man.\n\nIdentity & realism:\nNick, late 20s, fully clothed. Sun-tanned olive skin, short messy dark brown hair slightly wavy at the ends and falling onto his forehead, a few days of dark even stubble, warm brown eyes, thick dark brows, strong straight nose, an easy slightly crooked grin with laugh lines. Visible pores, faint sunburn across the nose and cheekbones, natural sheen on the forehead, small natural imperfections, no over-smoothing\nReal skin, real hair, no stylization, no CGI look, no illustration\n\nPose & styling:\nRelaxed neutral standing pose, arms loose at his sides\nFully dressed at all times: faded navy short-sleeve camp collar shirt in a creased cotton-linen weave, relaxed fit, top two buttons open; faded khaki chino trousers; worn brown leather belt; worn brown leather boat shoes; a simple steel wristwatch on a worn brown leather strap on his left wrist\nExpression calm and warm, except in the laugh panel\n\nLook (same in every panel):\nShot like a late 1990s 35mm point-and-shoot film camera with direct on-camera flash: slightly hot frontal flash on the skin, soft focus, heavy fine film grain, faded warm color with a slight magenta-green cast, lifted soft blacks, gentle halation on highlights\n\nBackground: plain warm off-white paper backdrop, flat and even, no environment, only a soft flash shadow directly behind him\n\nLayout:\nTitle at the top: \"NICK — CHARACTER SHEET\"\nTop row, evenly spaced: Full Body Front, Full Body Side, Full Body Back\nBottom row, evenly spaced: Front Face Close-up, Three-Quarter Face Close-up, Left Profile Close-up, Laugh Close-up (open laugh, head tipped slightly back), Hand and Watch Close-up, Shoulder Close-up\n\nDesign details:\nEach frame enclosed in thin clean borders of consistent thickness\nAbove each frame a centered readable serif label naming the view\nLabels never overlap the images\n\nFinal quality: ultra-detailed real film photography, identical face, hair and outfit in every panel, consistent flash and color across all panels, clean symmetrical professional layout, no distortion, no missing details",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSBlV7oagAEmvLA.jpg",
+          "url": "https://t.co/nnjAeLPfqY",
+          "displayUrl": "pic.x.com/nnjAeLPfqY",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098788857110217104/photo/1",
+          "alt": null,
+          "width": 1145,
+          "height": 1200,
+          "largeWidth": 1225,
+          "largeHeight": 1284
+        }
+      ],
+      "video": {},
+      "sha256": "ca38384d0324642b7321e1f559b8d4b66515c6abf4cae8b2096fdfb1374226fc"
+    },
+    {
+      "id": "2098788874013327541",
+      "source": "https://x.com/abxxai/status/2098788874013327541",
+      "createdAt": "Sat Sep 12 15:00:35 +0000 2026",
+      "text": "4/ the location plate\n\nmade with GPT Image 2.5 (Sunburst)\n\nthis is the part everyone skips. you don't describe the harbor to the video model, you build the actual table first and hand it over as frame zero.\n\nPrompt:\nCreate a photorealistic environment reference sheet of the location in the image, with no people anywhere in any panel.\n\nLocation: a small outdoor trattoria terrace at the water's edge of a pastel Italian fishing harbor village, a late summer evening in 1998.\n\nLighting lock, identical in every panel: deep blue hour dusk sky, warm bulb string lights hanging overhead, an old iron street lamp glowing amber, harbor lights reflecting in long gold streaks on dark calm water, the table area lit by a hard frontal on-camera flash while the background falls into blue dusk.\n\nPanels:\nTop, full width: Wide Establishing. The terrace seen from along the quay: a row of small tables with red and white checkered tablecloths and wooden cane chairs, a cream canvas umbrella printed with \"TRATTORIA\" in dark serif letters, warmly lit ochre, pink and terracotta houses stacked up the hill, moored white fishing boats and sailboat masts, a dark tree-covered hillside against the dusk sky.\nBottom left: Medium Table View. The corner table at the water's edge: red and white checkered cloth, a white plate of spaghetti in tomato sauce with a fork resting in it, a tumbler of cloudy lemonade with a lemon slice, a dark green glass bottle, two water glasses, a crumpled white napkin, two wooden cane chairs facing each other, the harbor and boats behind.\nBottom right: Close Detail. The tabletop up close: the checkered cotton weave, condensation on the lemonade glass, the lemon slice, sauce on the pasta, the fork, the flash glare on the plate rim.\n\nLook, same in every panel: late 1990s 35mm point-and-shoot flash photograph, heavy fine grain, soft focus, faded warm color with a slight magenta-green cast, lifted soft blacks, gentle halation on the string lights.\n\nLayout: title at the top \"HARBOR TRATTORIA — LOCATION PLATE\". Each panel in thin clean borders with a centered readable serif label above it. Labels never overlap the images.\n\nFinal quality: ultra-detailed real film photography, the same place, same objects and same light in every panel, no people, no distortion.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSBlW4cbUAEKCON.jpg",
+          "url": "https://t.co/TxUAG7D9Fe",
+          "displayUrl": "pic.x.com/TxUAG7D9Fe",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098788874013327541/photo/1",
+          "alt": null,
+          "width": 1097,
+          "height": 1200,
+          "largeWidth": 1199,
+          "largeHeight": 1312
+        }
+      ],
+      "video": {},
+      "sha256": "4ec8975beee553f4642e23a63fe216b2417de3ae54149261ccff76599493c155"
+    },
+    {
+      "id": "2098788888827609419",
+      "source": "https://x.com/abxxai/status/2098788888827609419",
+      "createdAt": "Sat Sep 12 15:00:39 +0000 2026",
+      "text": "4/ the video\n\nSeedance 2.5, reference image mode\n\npin the start frame first, then both character sheets, then write:\n\nthe rule that matters: where the start frame and the character sheet disagree on her face, the start frame wins. say that line inside the prompt or you get drift on close-ups.\n\nPrompt:\n=== REFERENCE MAP ===\n[START FRAME] → the harbor trattoria at blue hour: @[lena] in the black satin slip dress, mid laugh into the lens, a glass of lemonade with a lemon slice raised in her right hand, a plate of spaghetti on a red and white checkered tablecloth, a dark green bottle at the left edge, water glasses, warm string lights, an amber street lamp top left, the cream \"TRATTORIA\" umbrella edge, a man in a white t-shirt at the next table with his back to camera, lit pastel harbor houses, moored boats, gold reflections on dark water, orange date stamp \"08 14 '98\" lower right. This is frame 0.0 and the master for light, colour, grain and camera look for the whole take. Where the start frame and the sheet differ on her face, the start frame wins.\n@[lena] → Lena character sheet. Face, hair, skin detail, proportions and wardrobe from every angle. Her Front Face and Three-Quarter Face panels are the map for her pores, freckles and sheen in the close-ups.\n@[nick] → Nick character sheet. Face, hair, beard, build and wardrobe from every angle.\n@[harbor] → location plate. The terrace, umbrella, cane chairs, low stone harbor wall, string lights, amber lamp, boats, hillside and harbor reflections.\n\n=== CHARACTER LOCK ===\n@[lena] → mid 20s. Long light brown hair with honey and sun-bleached tones, soft humid waves, a few strands across her face. Tanned glowing skin with a natural sheen, faint freckles, visible pores. Small gold huggie hoops, a fine gold chain, black satin slip dress with thin straps, bare hands.\n@[nick] → late 20s. Olive tan, short dark brown hair swept back, dark moustache and short stubble beard, warm brown eyes, easy crooked grin. Faded navy short-sleeve camp collar shirt, top buttons open, khaki chinos, brown leather belt, steel watch on a brown leather strap on his LEFT wrist. He films from across the table for the first part and is IN frame for the last part.\nBackground → one generic man in a white t-shirt at the next table, back to camera, eating quietly. He never looks at the camera and never speaks.\n\n=== SHOT LOCK ===\nOne continuous 16 second take on a late 1990s consumer handheld camcorder. No cuts.\nThe camcorder is never visible: no body, no lens, no flip screen, no reflection of it in the glasses, the bottle or the water.\nIts small built-in video light is on for the entire take: a constant soft-hard frontal light from the camera position, slightly hot on whatever it faces, while the background falls into deep blue dusk exactly like the start frame. It travels with the camera and always comes from the lens direction, including after the camera is turned around.\nTape look as a finish, not a blur: the image stays clear and readable, faces and skin in focus, with fine grain, faded warm colour with a slight magenta-green cast, lifted soft blacks, soft halation on the string lights. The date stamp stays crisp.\nThe orange LCD date stamp \"08 14 '98\" sits fixed in the lower right corner of every frame, same size, same position, never moving with the image.\nHandheld by a relaxed person with a steady hand: gentle slow sway, soft natural breathing movement, small unhurried corrections, horizon 1 to 3 degrees off. Never jittery, never shaky-cam, never still.\nZOOM: every zoom is the camcorder's OPTICAL zoom at a slow, even, motorised speed with a soft ease in and ease out. Focus breathes briefly after each zoom and settles cleanly. Never a digital zoom, never a snap.\n\nPART 1 - SHOT BREAKDOWN (16s, one continuous take)\n\nMOMENT (0.0-0.5s) - Frame 0.0 is [START FRAME]\nThe take grows straight out of the image. Lena mid laugh, glass raised, the laugh settling naturally. @[nick] is seated across the table filming, never seen.\nSound: her laugh fading, soft restaurant chatter, cutlery, water lapping against the boats, a faint tape motor hum.\n\nMOMENT (0.5-3.0s) - Line 1, the hook\nCamera: medium, gentle sway.\nShe sets the glass down on the tablecloth, lemonade gently sloshing, the lemon slice bobbing. She leans in toward the lens, the laugh still in her eyes, and says clearly in a relaxed American accent, like telling a friend a secret:\n\"Nobody's telling you how they make AI look this real.\"\nOn \"this real\" her right hand opens palm up beside her face in one small loose gesture. A small brow lift on \"nobody's\". Eyes on the lens, one natural blink.\n\nMOMENT (3.0-5.0s) - \"The skin.\" Zoom into extreme close-up\nCamera: slow optical zoom in with soft ease, focus breathes and locks.\nShe says: \"The skin.\"\nOn the word, the zoom glides in to an extreme close-up of her left cheek, cheekbone and eye. She turns her cheek slightly toward the lens and her fingertips glide once, slowly, across her cheekbone. Focus breathes for a moment and locks, and the detail arrives in full clarity: visible pores, faint freckles, fine peach fuzz catching the light, a natural sheen on the cheekbone and the side of the nose, a little redness, tiny natural imperfections, individual lashes, a wet catch-light in her eye.\nSound: a faint soft whirr of the zoom motor, her voice close.\n\nMOMENT (5.0-6.6s) - \"The hair.\" Gentle drift, still close\nCamera: zoom held close, the frame drifts slowly up and right to the hair beside her ear.\nShe says: \"The hair.\"\nShe lifts a small section of hair with two fingers and lets it fall. A light harbor breeze separates individual strands and flyaways, the light catching them, honey and sun-bleached tones visible strand by strand. The string lights behind turn into soft warm orbs. Focus settles on the strands. Her small gold hoop glints.\n\nMOMENT (6.6-8.2s) - \"The light.\" Same shot continues, no new scene\nCamera: the same close move simply keeps going. One slow, even optical zoom out from the hair back to a close-up of her face and shoulders, at the same speed and in the same direction the drift was already travelling. The camera stays on her.\nShe says: \"The light.\"\nNOTHING NEW IS STAGED FOR THIS WORD. She does not turn her head toward any lamp, does not look away, does not change her expression for it, and no new light appears. The light already on her in the previous moment stays exactly as it was: the constant frontal camera light on her face and the warm string lights behind her, unchanged in colour, direction and brightness. The only change in frame is the framing widening as the zoom eases out, so the same lighting is simply seen across more of her face. She lets her hand drop from her hair and her eyes come back to the lens as the frame settles. The word lands inside the move and the take flows straight on into the next line with no pause and no separate beat.\n\nMOMENT (8.2-9.6s) - Line 5, the setup\nCamera: close-up, gentle sway, continuing directly from the settle.\nInto the lens, a small knowing smile, a small one-shoulder shrug:\n\"And none of them will teach you.\"\n\nMOMENT (9.6-11.0s) - He comes round and turns the camera\nCamera: smooth walking handheld, then turned around.\nNick stands and takes two easy steps around the corner of the small table, then sits on the cane chair beside her, screen-left of her. The terrace, string lights and checkered cloth pass by smoothly with only natural motion blur. He turns the camcorder around at arm's length in one controlled motion and settles it into a two-shot. Focus breathes and settles on both faces.\nSound: his chair scraping softly on stone, two footsteps, light handling noise.\n\nMOMENT (11.0-12.6s) - Nick's line\nCamera: handheld two-shot at arm's length, camera slightly above them, faces close, mild wide-angle distortion, both faces lit by the camera light, harbor lights and boats in blue dusk behind them. His extended right forearm may show at the right frame edge like a real selfie; his hand and the camcorder never appear. His left arm rests along the back of her chair.\nHe looks into the lens with an easy, confident grin and says clearly in a light Italian accent:\n\"I'll teach you. Every single prompt is in the replies.\"\nWeight on \"I'll\". A small wink on \"replies\".\n\nMOMENT (12.6-14.2s) - Lena's twist\nCamera: two-shot, gentle sway.\nShe turns her head and looks at him, patient and deadpan, and says it slowly and kindly, like breaking bad news:\n\"Babe... you're one of the prompts.\"\nA tiny pause on \"Babe...\"\n\nMOMENT (14.2-16.0s) - Nick's reaction, hard out\nCamera: two-shot, gentle sway.\nHis grin freezes. He slowly looks at her, then slowly back to the lens, eyes wide. Quietly, to the lens, clearly:\n\"...Don't tell them that.\"\nLena bursts out laughing and drops her forehead onto his shoulder. He keeps staring into the lens, dead serious, trying not to break. Hard cut at 16.0s on the laugh. No hold, no fade, no black.\n\nPART 2 - EFFECTS LIST\nGentle handheld sway, continuous, 0.0-16.0s. Never jittery, never still.\nSlow optical zoom in to extreme close-up on her cheek, 1x (3.0-5.0s).\nSlow drift to her hair, zoom held close, 1x (5.0-6.6s).\nSlow optical zoom out from the hair back to her face, 1x (6.6-8.2s). This is one continuous move out of the previous drift, not a new shot.\nSmooth walking handheld + camera turned around to a two-shot, 1x (9.6-11.0s).\nFocus breathing and settle, 4x (skin, hair, after the zoom out, the two-shot).\nHard cut on the laugh, 1x (16.0s). The only cut.\nNOT USED ANYWHERE: any new beat, gesture, head turn or staged action on the word \"light\"; turning the camera toward the lamps, the string lights, the sky or the water; any lamp glow sliding across her face; any new light source appearing; jittery shake, accidental zooms, digital zoom, snap zooms, whip pans, stabiliser float, slow motion, speed ramps, auto-gain pumping, light changes, flash pops, white frames, tape glitches, heavy interlace tearing, transitions, music, captions.\n\nPART 3 - EFFECT DENSITY BY TIME\n0.0-3.0s = LOW (the laugh settles, the hook)\n3.0-8.2s = HIGH but smooth (the proof sequence: in to the skin, drift to the hair, back out to her face, one unbroken chain of movement)\n8.2-11.0s = MEDIUM (her setup line, his walk round and the camera turn)\n11.0-16.0s = LOW (his promise, her twist, his frozen reaction, the laugh, hard cut)\n\nPART 4 - MOTION FLOW\nOpening: warm and loose, she's still laughing and lets you in on a secret.\nBuild: one unbroken chain of camera movement carries all three words. It glides into her skin until every pore is readable, drifts across to her hair lit strand by strand, then eases back out to her face while the same light sits on her the whole way. Real skin, real hair, real light, all on her, all in one move.\nResolution: he comes round, takes the camera and makes the big promise. She tells him the truth, he freezes, and she collapses laughing against him while he stays dead serious into the lens.\n\n=== HARD RULES ===\nExactly 16 seconds. One continuous take. The only cut is the out point.\nFrame 0.0 is exactly [START FRAME].\nThe camera stays on Lena from 0.0s to 9.6s. It never turns toward the lamps, the string lights, the sky or the water at any point.\nTHE WORD \"LIGHT\" GETS NO NEW SCENE. From 6.6s to 8.2s the shot is only the continuing zoom out from her hair to her face. No head turn toward a lamp, no amber glow travelling across her skin, no new light source, no extra gesture, no separate beat. The lighting on her at 6.6s is identical to the lighting on her at 8.2s. She simply says the word inside the move and the take flows straight into the next line.\nThe whole take happens at this one table on this one terrace, matching @[harbor].\nDialogue is spoken exactly once, exactly as written, in this order, by the right person:\nLena: \"Nobody's telling you how they make AI look this real.\"\nLena: \"The skin.\"\nLena: \"The hair.\"\nLena: \"The light.\"\nLena: \"And none of them will teach you.\"\nNick: \"I'll teach you. Every single prompt is in the replies.\"\nLena: \"Babe... you're one of the prompts.\"\nNick: \"...Don't tell them that.\"\nNo added words, no repeats, no extra lines.\n\"The skin.\" and \"The hair.\" land exactly as their camera moves begin. \"The light.\" lands inside the continuing zoom out, with no move of its own.\nThe light never changes anywhere in the take. Blue hour dusk sky, warm string lights, the amber street lamp where it already sits in the background, and the constant camera light all hold identically from the first frame to the last. No flash pops, no strobe, no white frames, no brightness pumping.\nSKIN IS THE STAR. Real skin on both, always, most of all in the close-up: pores, peach fuzz, freckles, natural sheen, slight redness, tiny imperfections, stubble texture on him. No smoothing, no beauty filter, no waxy or plastic skin, no poreless faces.\nClear image throughout: faces and skin in focus except during brief focus breathing after a move. The tape look is grain and colour, never blur.\nTwo separate people who never blend. Faces, hair, wardrobe and jewelry stay fixed through every zoom and turn. His watch is on his left wrist the whole time.\nPhysical objects behave for real: the lemonade sloshes gently, the lemon slice bobs, the tablecloth creases when she leans, the cane chair shifts under his weight, hair strands move independently in the breeze.\nEvery movement, hers, his and the camera's, has a visible beginning, middle and end, at natural human speed. Nobody snaps, jerks or teleports.\nThe only readable text is the date stamp \"08 14 '98\" and the umbrella's \"TRATTORIA\" lettering.\nNobody in the background reacts, looks at the camera or freezes. No extra people join.\n\n=== AUDIO ===\nCamcorder mic, natural and clean enough that every word is clearly intelligible: slightly thin, a soft tape motor hum, light handling noise on the walk, a faint whirr during each zoom.\nFirst part: Lena at table distance across from the mic, a touch closer and warmer during the close-ups because she leans in.\nAfter the turn: both at the same arm's-length distance, voices clear and balanced.\nSound palette: soft restaurant chatter, cutlery, a glass set down, water lapping against moored boats, a light harbor breeze, faint accordion from another restaurant, the chair scrape and footsteps on stone, Lena's laugh at the end. No music, no sound effects, no captions.\n\n=== VOICE ===\nBoth fully human and natural, with crisp clear diction: every word fully spoken and easy to understand, relaxed pacing, small breaths between phrases, contractions, a little warmth and vocal fry at line ends, perfect lip sync on every syllable including the laughs. Never mumbled, never rushed, never robotic.\nLena: American, warm and silky, amused. The hook sounds like a secret. \"The skin.\" \"The hair.\" \"The light.\" are short, soft and matter of fact, each with a small breath between, getting fonder each time. \"Babe... you're one of the prompts.\" is slow, gentle and deadpan, like breaking bad news kindly.\nNick: light Italian accent, easy and confident on his promise with the weight on \"I'll\". \"...Don't tell them that.\" drops to a quiet, flat, slightly panicked murmur straight into the lens.",
+      "photos": [],
+      "video": {},
+      "sha256": "454763be8505a4f89529248bfa638ce0aa7f5df89efe12ab7b18d4631cb5c1b7"
+    },
+    {
+      "id": "2098788900915536307",
+      "source": "https://x.com/abxxai/status/2098788900915536307",
+      "createdAt": "Sat Sep 12 15:00:42 +0000 2026",
+      "text": "6/ the whole chain:\n\ntwo character sheets in Image 2.5 (Sunburst)\none start frame that locks light, colour and grain\nthe location sheet\nboth pinned as references in Seedance 2.5\none continuous take, no cuts\n\neverything above runs inside @arcads_ai, one workspace, one credit pool 👇\n\nhttps://t.co/aIYAoPtHhx",
+      "photos": [],
+      "video": {},
+      "sha256": "a4f919566ab7232d05e16830e90ea360c4f6f97f9b77d757159b724c589cd910"
+    }
+  ],
+  "raw_sha256": "7686eed3e3282f0c5c44a979f004a2e01bc6eabe02ac1e1c531c9e12936bbbac"
+}

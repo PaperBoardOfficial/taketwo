@@ -1,0 +1,78 @@
+{
+  "id": "2087917539703886126",
+  "date": "2026-08-13",
+  "profile_date": "2026-08-13T15:01:47.000Z",
+  "title": "AI video's biggest problem was never quality.. it was that changing ONE thing meant re-rolling the whole clip and losing the take you loved.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2087917539703886126",
+      "source": "https://x.com/abxxai/status/2087917539703886126",
+      "createdAt": "Thu Aug 13 15:01:47 +0000 2026",
+      "text": "AI video's biggest problem was never quality.. it was that changing ONE thing meant re-rolling the whole clip and losing the take you loved..\n\nminimax h3 fixed it. watch this..\n\n #MiniMaxH3 @Hailuo_AI https://t.co/SR5GFbGfGT",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/SR5GFbGfGT",
+        "expandedUrl": "https://x.com/abxxai/status/2087917539703886126/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2087917467658330112/img/0TuXq9JLJStXLhtK.jpg",
+        "displayUrl": "pic.x.com/SR5GFbGfGT",
+        "indices": [
+          201,
+          224
+        ],
+        "alt": null,
+        "width": 2700,
+        "height": 3200,
+        "largeWidth": 1728,
+        "largeHeight": 2048,
+        "aspectRatio": [
+          27,
+          32
+        ],
+        "durationMs": 15000,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087917467658330112/vid/avc1/720x852/ztil8MgT9doWwlhv.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087917467658330112/vid/avc1/480x568/1qtyeON1kY1UUVdP.mp4?tag=14",
+            "bitrate": 950000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087917467658330112/vid/avc1/320x378/C1SjZho2zXuG57VW.mp4?tag=14",
+            "bitrate": 632000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2087917467658330112/pl/2uhHp4AhVbpYkfqg.m3u8?tag=14&v=78d",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "1a80add07cb30773db93c02581bd324aec438b49e388edf8b4ef87f3a0ea3475"
+    },
+    {
+      "id": "2087917551640830165",
+      "source": "https://x.com/abxxai/status/2087917551640830165",
+      "createdAt": "Thu Aug 13 15:01:50 +0000 2026",
+      "text": "#MiniMaxH3 and @Hailuo_AI\n\ni generated the original clip first. korean vlogger, snow mountains, crashed plane, handheld selfie style, korean voiceover.\n\nthen i gave that finished video back to h3 with one edit instruction.\n\nnot a re-roll. an edit.",
+      "photos": [],
+      "video": {},
+      "sha256": "f119acb4730ad7b9f3b483654470e6355cd89dc02a8819c3e176acce6ee3ddbf"
+    },
+    {
+      "id": "2087917563883974767",
+      "source": "https://x.com/abxxai/status/2087917563883974767",
+      "createdAt": "Thu Aug 13 15:01:53 +0000 2026",
+      "text": "the edit instruction, for anyone who wants to run it:\n\nEDIT TASK: targeted edit of the attached source video. Preserve the source clip's timing, camera motion, framing, cuts, performance, and audio exactly. Change only two things.\n\nCHANGE 1 — WARDROBE: Replace the brown parka shell with deep red, identical cut and material. Must respond to the same flat overcast daylight, matte, slightly desaturated by the blue-white snow light. Fabric compression, wind movement, and fold behavior stay frame-for-frame identical to the source.\n\nCHANGE 2 — OBJECT REPLACEMENT: Replace the crashed airliner with a crashed civilian SUV, dark grey, rolled onto its roof, half-buried in powder, windshield spidered, one door torn off. It occupies the same position and screen space the fuselage did, so her eyelines, her pointing gesture, her walking direction, and every camera swing land on it exactly as before.\n\nPRESERVE EXACTLY: her face, hair, all other wardrobe. Every camera movement, swing, pan, tilt, bob, and handheld shake, frame for frame. All shot cuts at their original timestamps. Her full performance beat for beat. Her walking pace and boot placement. Snow depth, terrain, peaks, sky. Flat overcast lighting and exposure pumping. All handheld imperfection.\n\nAUDIO — PRESERVE ALL: complete original track. Same voice, delivery, timing, breathing, wind, boot crunches, fabric rustle. No music.\n\ntip: if the swap comes back inconsistent, split it. recolor first, confirm it holds, then swap the object on that output.",
+      "photos": [],
+      "video": {},
+      "sha256": "f17d7f14b7d2a0dcf34e8026a718d7b2a3d952faa0154ff8abe1ab768083a4f8"
+    }
+  ],
+  "raw_sha256": "08afa43b29a3fb1e577a9ea87b0423213009d9a740d9ef120b72dc32a6ae2ef0"
+}

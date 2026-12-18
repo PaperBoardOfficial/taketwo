@@ -1,0 +1,1886 @@
+{
+  "template": {
+    "id": "bd22034f-8e1a-4ebb-b3af-832779c2461a",
+    "project_id": "63cf7b80-4645-4afc-b513-5266e8fa5dfe",
+    "title": "Fire Dragon's Roar",
+    "description": "",
+    "categories": [
+      "short_film",
+      "trending"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/8f4f4d6c-77e8-4ac1-b276-215444547677.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 795,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": null
+  },
+  "nodes": [
+    {
+      "id": "874a920e-0924-4d28-82b7-b6194151fc51",
+      "type": "video-gen",
+      "file_id": "a57ea1b2-f88b-414d-b2c2-ed34e49e85c9",
+      "parent_id": null,
+      "x": 96.4238083459628,
+      "y": 228.952581032413,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip01",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-8cbf1d3cb4db9591"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 30,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "d7a4767f-3660-49fc-a700-f9a728517212",
+          "node_id": "874a920e-0924-4d28-82b7-b6194151fc51",
+          "position": 0,
+          "job_id": null,
+          "file_id": "a57ea1b2-f88b-414d-b2c2-ed34e49e85c9",
+          "media_take_id": "7744854f-0789-4d5f-b4ea-edec5663cb92",
+          "resolvedTakeId": "7744854f-0789-4d5f-b4ea-edec5663cb92",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/fa3dad81-0ba7-4449-a069-656f0c6928bd.png",
+          "duration_s": 30.046,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-8cbf1d3cb4db9591"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/fa3dad81-0ba7-4449-a069-656f0c6928bd.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8236e06f-2773-475d-a4cb-cd5bcc911955.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/aab8ab54-11a5-474b-bd1c-f917cb4b0090.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "a2b5f36e-7751-4c28-a4cb-15a0672774d6",
+          "node_id": "874a920e-0924-4d28-82b7-b6194151fc51",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-8cbf1d3cb4db9591"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "2e7d209a-486c-42fe-8fe4-0466b5480b43",
+      "type": "video-gen",
+      "file_id": "8e87a35f-463f-4b68-900f-7640c42faf72",
+      "parent_id": null,
+      "x": 488.04267115136,
+      "y": 228.952581032413,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip02",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-9f11e64e4f1758bf"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 30,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "7df040d3-17f2-4ab6-8c41-5e7350dee11d",
+          "node_id": "2e7d209a-486c-42fe-8fe4-0466b5480b43",
+          "position": 0,
+          "job_id": null,
+          "file_id": "8e87a35f-463f-4b68-900f-7640c42faf72",
+          "media_take_id": "caf4331e-db0f-4733-8bd3-9ee3719cd5a5",
+          "resolvedTakeId": "caf4331e-db0f-4733-8bd3-9ee3719cd5a5",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/39ca7bb5-0c9a-480e-b72d-124280b382ee.png",
+          "duration_s": 30.046,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-9f11e64e4f1758bf"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/39ca7bb5-0c9a-480e-b72d-124280b382ee.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/9538ccaa-68ea-4c8a-a736-689666d8d4f7.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/436e84d6-9f94-4c93-8f2b-8a5385ec3388.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "f913949c-36c2-4e8b-ad92-36c40a8ce54a",
+          "node_id": "2e7d209a-486c-42fe-8fe4-0466b5480b43",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-9f11e64e4f1758bf"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab",
+      "type": "video-gen",
+      "file_id": "690fb14b-057e-47b0-ba85-626a30492c93",
+      "parent_id": null,
+      "x": 883.901246623273,
+      "y": 228.952581032413,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip03",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-2feafeaeda81654b"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 18,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "f8db71a6-7726-47e7-9d79-5d3574429f68",
+          "node_id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab",
+          "position": 0,
+          "job_id": null,
+          "file_id": "690fb14b-057e-47b0-ba85-626a30492c93",
+          "media_take_id": "f7d3bed8-29f8-4483-b40a-d3ba5b058bc6",
+          "resolvedTakeId": "f7d3bed8-29f8-4483-b40a-d3ba5b058bc6",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/75bd486a-3bdd-40ff-8514-ee3d5008708b.png",
+          "duration_s": 18.046,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-2feafeaeda81654b"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 18,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/75bd486a-3bdd-40ff-8514-ee3d5008708b.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/a10d7bf6-9f7f-4337-8138-56585085767f.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/3ddd736a-cb48-447f-82fa-367a74c0a815.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "333eaf71-5392-43da-999c-6450c955ff84",
+          "node_id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-2feafeaeda81654b"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f",
+      "type": "video-gen",
+      "file_id": "f7eae5e3-14c7-4ea3-b3af-ca147253222a",
+      "parent_id": null,
+      "x": 96.4238083459628,
+      "y": 486.591468117631,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip04",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-27d00226ca289f35"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 25,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "3df8b349-b84f-42e1-a584-13fd0611c9f2",
+          "node_id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f",
+          "position": 0,
+          "job_id": null,
+          "file_id": "f7eae5e3-14c7-4ea3-b3af-ca147253222a",
+          "media_take_id": "e389da4e-dd71-414f-a1e6-e1918982e514",
+          "resolvedTakeId": "e389da4e-dd71-414f-a1e6-e1918982e514",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/e870aef9-9a37-4bac-bf3d-b8bf496b0b45.png",
+          "duration_s": 25.042,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-27d00226ca289f35"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 25,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/e870aef9-9a37-4bac-bf3d-b8bf496b0b45.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b1dfb2bc-22df-4244-9b6b-4ceaeeb8013e.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/165ea2b1-3764-4f53-86ca-3c038bb8aac6.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "281f22d9-2664-47b7-a848-9e6a299dd756",
+          "node_id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-27d00226ca289f35"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "bb1b1f7f-572a-4098-804e-682a30b05df9",
+      "type": "video-gen",
+      "file_id": "3da7af5e-bcc2-4ae9-bf79-ccb2733d8ae7",
+      "parent_id": null,
+      "x": 488.04267115136,
+      "y": 486.591468117631,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip05",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-b53783bb6b1dff16"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 20,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "3a309f76-7fe8-414b-83b4-2ff8bc54f2ad",
+          "node_id": "bb1b1f7f-572a-4098-804e-682a30b05df9",
+          "position": 0,
+          "job_id": null,
+          "file_id": "3da7af5e-bcc2-4ae9-bf79-ccb2733d8ae7",
+          "media_take_id": "5f1ac333-c9c2-409d-9ff3-d95e50115c45",
+          "resolvedTakeId": "5f1ac333-c9c2-409d-9ff3-d95e50115c45",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/3d987f4a-8a9c-41c9-b575-2d4524397df9.png",
+          "duration_s": 20.042,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-b53783bb6b1dff16"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 20,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/3d987f4a-8a9c-41c9-b575-2d4524397df9.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/72b9a2ad-1921-40f5-b14c-785fd493fd42.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/f737d196-988c-41c2-b04e-33d1b17ff73e.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "14fa3150-41e6-4916-ab82-9644a39c0fa7",
+          "node_id": "bb1b1f7f-572a-4098-804e-682a30b05df9",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-b53783bb6b1dff16"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd",
+      "type": "video-gen",
+      "file_id": "f536084c-79a1-431d-b125-72543d27c511",
+      "parent_id": null,
+      "x": 883.901246623273,
+      "y": 486.591468117631,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip06",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": "",
+        "modelId": "seedance-2.5",
+        "durationS": 25,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "37c26bc2-9f21-4da7-bb5e-2ef5783ec42a",
+          "node_id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd",
+          "position": 0,
+          "job_id": null,
+          "file_id": "f536084c-79a1-431d-b125-72543d27c511",
+          "media_take_id": "1c1bdb88-6c42-49a3-80fc-ba6af93cf3da",
+          "resolvedTakeId": "1c1bdb88-6c42-49a3-80fc-ba6af93cf3da",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6e7fb7b5-42c9-4ae9-8d01-d9ff3569f7e7.png",
+          "duration_s": 25.042,
+          "snapshot": {
+            "prompt": "",
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 25,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6e7fb7b5-42c9-4ae9-8d01-d9ff3569f7e7.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/e71fd64f-c386-452b-8e1f-967fb89413bd.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/17cef738-9bf2-4094-b776-6834a807dbbf.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "36c3280b-e5ea-4f55-8180-3a4db9676dcb",
+          "node_id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd",
+          "position": 0,
+          "prompt": "",
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "a719a2ae-fe99-4a45-bcc4-36a4a449b8bc",
+      "type": "video-gen",
+      "file_id": "2374d697-784e-4130-8af1-0c9a71643fb7",
+      "parent_id": null,
+      "x": 96.4238083459628,
+      "y": 745.627095068398,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip08",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": "",
+        "modelId": "seedance-2.0",
+        "durationS": 13,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "0c4b4bdf-0ede-4b9f-8814-154ca03ec853",
+          "node_id": "a719a2ae-fe99-4a45-bcc4-36a4a449b8bc",
+          "position": 0,
+          "job_id": null,
+          "file_id": "2374d697-784e-4130-8af1-0c9a71643fb7",
+          "media_take_id": "61f17638-661e-4c33-a464-4959b77c69e0",
+          "resolvedTakeId": "61f17638-661e-4c33-a464-4959b77c69e0",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1dd3fbde-97b4-4309-8466-28f89c79b49f.png",
+          "duration_s": 13.042,
+          "snapshot": {
+            "prompt": "",
+            "modelId": "seedance-2.0",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 13,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1dd3fbde-97b4-4309-8466-28f89c79b49f.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/ae4d1ead-bb05-4649-b06a-c3890af46acc.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/04186e44-00eb-4638-a2b1-7850dc347a5e.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "e8eb0a37-e5ac-4e15-ad96-7cedb3d5751c",
+          "node_id": "a719a2ae-fe99-4a45-bcc4-36a4a449b8bc",
+          "position": 0,
+          "prompt": "",
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "16861240-1162-48cc-9519-f8714d444b9a",
+      "type": "video-gen",
+      "file_id": "a6137f4a-31e9-4c8d-9ca3-7661f4c0aba0",
+      "parent_id": null,
+      "x": 488.04267115136,
+      "y": 745.627095068398,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip09",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": "",
+        "modelId": "seedance-2.5",
+        "durationS": 25,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "b7ddfb5d-78e4-428c-86de-35033526f30a",
+          "node_id": "16861240-1162-48cc-9519-f8714d444b9a",
+          "position": 0,
+          "job_id": null,
+          "file_id": "a6137f4a-31e9-4c8d-9ca3-7661f4c0aba0",
+          "media_take_id": "b1968284-e831-4eb7-bf66-adb5354c8450",
+          "resolvedTakeId": "b1968284-e831-4eb7-bf66-adb5354c8450",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/f8a379ff-c5b6-48c8-918d-40431e4ab969.png",
+          "duration_s": 25.042,
+          "snapshot": {
+            "prompt": "",
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 25,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/f8a379ff-c5b6-48c8-918d-40431e4ab969.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/af11e911-e396-4448-8498-701192287959.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/3aa72ce2-2638-40bd-800a-cf8b532d09e8.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "3bd36fe3-95b8-44c9-a22b-7cac3b0936ca",
+          "node_id": "16861240-1162-48cc-9519-f8714d444b9a",
+          "position": 0,
+          "prompt": "",
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "84550a92-1084-4047-876e-bf3051428b58",
+      "type": "video-gen",
+      "file_id": "c74fa6fb-3264-4760-887c-58cdd62860ad",
+      "parent_id": null,
+      "x": 883.901246623273,
+      "y": 745.627095068398,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip11",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": "",
+        "modelId": "seedance-2.5",
+        "durationS": 18,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "59998d9d-3ef9-4200-b1b5-4d7768ef39ef",
+          "node_id": "84550a92-1084-4047-876e-bf3051428b58",
+          "position": 0,
+          "job_id": null,
+          "file_id": "c74fa6fb-3264-4760-887c-58cdd62860ad",
+          "media_take_id": "c256de27-f493-48c3-84fa-bcd0bb39a065",
+          "resolvedTakeId": "c256de27-f493-48c3-84fa-bcd0bb39a065",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/fe3c3fcf-ea31-4083-a6b1-9f4b44808fdb.png",
+          "duration_s": 18.046,
+          "snapshot": {
+            "prompt": "",
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 18,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/fe3c3fcf-ea31-4083-a6b1-9f4b44808fdb.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/72e6245f-e769-4bea-9a1c-d27f5e98c626.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/c0578388-be9a-4a7e-9b50-a786d64cebb9.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "81eeb8a9-3c16-40f1-a3fb-321b32005448",
+          "node_id": "84550a92-1084-4047-876e-bf3051428b58",
+          "position": 0,
+          "prompt": "",
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "078c3305-49d4-4f42-97ab-79caacd24cf8",
+      "type": "video-gen",
+      "file_id": "32d611e0-cfc4-4858-a621-216960ac1cb3",
+      "parent_id": null,
+      "x": 96.4238083459628,
+      "y": 1010.61823160358,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip12",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-9520b0655b985146"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 30,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "20ff0ad2-a944-4bf4-ac14-ccc5a49701cb",
+          "node_id": "078c3305-49d4-4f42-97ab-79caacd24cf8",
+          "position": 0,
+          "job_id": null,
+          "file_id": "32d611e0-cfc4-4858-a621-216960ac1cb3",
+          "media_take_id": "e8746d25-9b03-46b0-a9e7-ff7cd87b264b",
+          "resolvedTakeId": "e8746d25-9b03-46b0-a9e7-ff7cd87b264b",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/367fc909-2ad9-446f-9538-d6574adc3319.png",
+          "duration_s": 30.046,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-9520b0655b985146"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/367fc909-2ad9-446f-9538-d6574adc3319.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8b51d93a-297a-4561-bda6-f11458177e71.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1b392127-36d9-4627-b3bb-6086226cc99a.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "828f220f-01d6-4309-9884-d2af55fb38c3",
+          "node_id": "078c3305-49d4-4f42-97ab-79caacd24cf8",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-9520b0655b985146"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "4764c0b7-c225-4c7f-aa6b-7f8a3ffd99b9",
+      "type": "video-gen",
+      "file_id": "a2bc2f90-9ca8-45c9-8e7f-c6316b0e6090",
+      "parent_id": null,
+      "x": 488.04267115136,
+      "y": 1010.61823160358,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip13",
+      "best_take": 0,
+      "data": {
+        "prompt": "",
+        "modelId": "seedance-2.0-fast",
+        "durationS": 8,
+        "resolution": "720p"
+      },
+      "takes": [
+        {
+          "id": "d61cbbdd-2d6f-4dd3-b0cb-c74dac0927ef",
+          "node_id": "4764c0b7-c225-4c7f-aa6b-7f8a3ffd99b9",
+          "position": 0,
+          "job_id": null,
+          "file_id": "a2bc2f90-9ca8-45c9-8e7f-c6316b0e6090",
+          "media_take_id": "b3461008-f5c0-423c-bc11-37a8b0978ca7",
+          "resolvedTakeId": "b3461008-f5c0-423c-bc11-37a8b0978ca7",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/61861538-f965-4dd2-951b-da6e1892e053.png",
+          "duration_s": 8.042,
+          "snapshot": {
+            "prompt": "",
+            "modelId": "seedance-2.0-fast",
+            "settings": {
+              "durationS": 8,
+              "resolution": "720p"
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+                "name": "NATSU_DRAGNEEL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+                "name": "PORTGAS_D_ACE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+                "name": "PURPLE_DEMON_BEHEMOTH"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+                "name": "TOKYO_DESTRUCTION_CRATER"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+                "name": "GOKU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+                "name": "VEGETA"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/61861538-f965-4dd2-951b-da6e1892e053.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/740aa129-b4c3-43ef-a04c-f3b92e75d6bb.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/dc8e5719-55e1-45f5-8e4c-011b12d38c05.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "f5857b48-9b60-45f9-9ddd-cd033013cd7e",
+          "node_id": "4764c0b7-c225-4c7f-aa6b-7f8a3ffd99b9",
+          "position": 0,
+          "prompt": "",
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "type": "image-ref",
+      "file_id": "4be9c91f-1ad6-49fe-9236-40080fce42d7",
+      "parent_id": null,
+      "x": -659.332521819162,
+      "y": 355.3252558989,
+      "w": null,
+      "h": null,
+      "title": "NATSU_DRAGNEEL",
+      "best_take": 1,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-5060744e32d8fe61"
+        },
+        "resolution": "1K"
+      },
+      "takes": [
+        {
+          "id": "1f82515b-3eea-4b32-85bb-97c88e985d04",
+          "node_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+          "position": 0,
+          "job_id": null,
+          "file_id": "4be9c91f-1ad6-49fe-9236-40080fce42d7",
+          "media_take_id": "803f3a2f-5452-4a31-ae6a-35f5b4e3bb91",
+          "resolvedTakeId": "803f3a2f-5452-4a31-ae6a-35f5b4e3bb91",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-5060744e32d8fe61"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/6edc5f66-8db8-4af4-b8af-75c272326a0b.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "d88fc6d6-23bd-4451-a2fd-8fc9fc4af96f",
+          "node_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+          "position": 1,
+          "job_id": null,
+          "file_id": "4be9c91f-1ad6-49fe-9236-40080fce42d7",
+          "media_take_id": "a6d91d1b-713f-41c5-95c8-49d96c4c54cf",
+          "resolvedTakeId": "a6d91d1b-713f-41c5-95c8-49d96c4c54cf",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/45dd2b06-a7ff-4752-8c32-c9e1f5bcc640.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-5060744e32d8fe61"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/45dd2b06-a7ff-4752-8c32-c9e1f5bcc640.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "type": "image-ref",
+      "file_id": "4f85ec7f-28a0-4a98-b0a0-2987ea5802c3",
+      "parent_id": null,
+      "x": -414.976700768563,
+      "y": 364.8252558989,
+      "w": null,
+      "h": null,
+      "title": "PORTGAS_D_ACE",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-de3bba0dd3144da2"
+        },
+        "resolution": "2K"
+      },
+      "takes": [
+        {
+          "id": "5c8e0768-95e2-4692-9f79-7f3f7e78d2ce",
+          "node_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+          "position": 0,
+          "job_id": null,
+          "file_id": "4f85ec7f-28a0-4a98-b0a0-2987ea5802c3",
+          "media_take_id": "10bb4151-281a-4e0a-9933-cf7d572a1313",
+          "resolvedTakeId": "10bb4151-281a-4e0a-9933-cf7d572a1313",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-de3bba0dd3144da2"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/8a8f3361-4d81-4e14-bfad-a95e9eb78b78.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "type": "image-ref",
+      "file_id": "a71a756e-2cb9-40cc-8df6-cb143e0d0879",
+      "parent_id": null,
+      "x": -659.332521819162,
+      "y": 616.607928645049,
+      "w": null,
+      "h": null,
+      "title": "PURPLE_DEMON_BEHEMOTH",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-1d6f00b896e7aedf"
+        },
+        "resolution": "2K"
+      },
+      "takes": [
+        {
+          "id": "7a4b5c0f-bcb4-4005-a27d-50ed378d9377",
+          "node_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+          "position": 0,
+          "job_id": null,
+          "file_id": "a71a756e-2cb9-40cc-8df6-cb143e0d0879",
+          "media_take_id": "d9be611c-f4d2-42a4-bf8d-7867fe9d363c",
+          "resolvedTakeId": "d9be611c-f4d2-42a4-bf8d-7867fe9d363c",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-1d6f00b896e7aedf"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/1c744602-86b8-46db-9662-10e4f21dc598.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "87b48871-4195-4e38-a069-2927325250c0",
+      "type": "image-ref",
+      "file_id": "c5e78f9e-87c4-445a-99c2-fbb0b0a132c4",
+      "parent_id": null,
+      "x": -414.976700768563,
+      "y": 616.607928645049,
+      "w": null,
+      "h": null,
+      "title": "GOKU",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-49facc876a2dfbd7"
+        },
+        "resolution": "2K"
+      },
+      "takes": [
+        {
+          "id": "ac48a48b-ff12-4286-8318-24b4b23ffd81",
+          "node_id": "87b48871-4195-4e38-a069-2927325250c0",
+          "position": 0,
+          "job_id": null,
+          "file_id": "c5e78f9e-87c4-445a-99c2-fbb0b0a132c4",
+          "media_take_id": "a7ef5eee-7ca4-47e1-a719-6c014a716a19",
+          "resolvedTakeId": "a7ef5eee-7ca4-47e1-a719-6c014a716a19",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-49facc876a2dfbd7"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/b0a65218-4d35-4123-9335-87c665d1ed20.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "type": "image-ref",
+      "file_id": "14ea67fe-5d96-4d5c-b816-b1eb9f32bf3e",
+      "parent_id": null,
+      "x": -659.332521819162,
+      "y": 834.607928645049,
+      "w": null,
+      "h": null,
+      "title": "VEGETA",
+      "best_take": 1,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-37f624d0a59c7894"
+        },
+        "resolution": "2K"
+      },
+      "takes": [
+        {
+          "id": "e0677fc0-9f3a-4836-ba9a-67565ece5021",
+          "node_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+          "position": 0,
+          "job_id": null,
+          "file_id": "14ea67fe-5d96-4d5c-b816-b1eb9f32bf3e",
+          "media_take_id": "4a70eb22-0acc-4446-92ca-48d4be4c0419",
+          "resolvedTakeId": "4a70eb22-0acc-4446-92ca-48d4be4c0419",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-37f624d0a59c7894"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/80055076-884b-4aab-a9e1-34240c847b2d.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "5272b882-2186-4917-b1b6-1044b11d8d20",
+          "node_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+          "position": 1,
+          "job_id": null,
+          "file_id": "14ea67fe-5d96-4d5c-b816-b1eb9f32bf3e",
+          "media_take_id": "4bea58a0-4eb1-4cca-83c2-9dd3adff8621",
+          "resolvedTakeId": "4bea58a0-4eb1-4cca-83c2-9dd3adff8621",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/ad951e83-3ed9-4ca6-b0f9-179e38413ea3.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-37f624d0a59c7894"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/ad951e83-3ed9-4ca6-b0f9-179e38413ea3.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "type": "image-ref",
+      "file_id": "2b910043-d14a-4c26-b09b-3c2032dc913a",
+      "parent_id": null,
+      "x": -414.976700768563,
+      "y": 834.607928645048,
+      "w": null,
+      "h": null,
+      "title": "TOKYO_DESTRUCTION_CRATER",
+      "best_take": 2,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-e51b9a40758ffda9"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "3277bd15-3299-49c4-870f-dae6fc799422",
+          "node_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+          "position": 0,
+          "job_id": null,
+          "file_id": "2b910043-d14a-4c26-b09b-3c2032dc913a",
+          "media_take_id": "62be6187-97dd-4233-a51e-caf3fc55daba",
+          "resolvedTakeId": "62be6187-97dd-4233-a51e-caf3fc55daba",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-e51b9a40758ffda9"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/70c77b74-da3d-4279-ad67-5da27a61fb5c.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "e13482a2-a83c-4e78-9566-ff68ad20f966",
+          "node_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+          "position": 1,
+          "job_id": null,
+          "file_id": "2b910043-d14a-4c26-b09b-3c2032dc913a",
+          "media_take_id": "a73da511-74cd-48c6-9dbd-6e5c8d741947",
+          "resolvedTakeId": "a73da511-74cd-48c6-9dbd-6e5c8d741947",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/71eca1e1-e51e-4d76-996d-c3180da170e5.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-e51b9a40758ffda9"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/71eca1e1-e51e-4d76-996d-c3180da170e5.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "2aeb33ba-aabf-4aa4-b0d3-a756ff0b2a60",
+          "node_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+          "position": 2,
+          "job_id": null,
+          "file_id": "2b910043-d14a-4c26-b09b-3c2032dc913a",
+          "media_take_id": "d8ef4e0f-610f-49ed-97f5-ed3cfcaf10e9",
+          "resolvedTakeId": "d8ef4e0f-610f-49ed-97f5-ed3cfcaf10e9",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/05cf4c9c-fa9a-4ae8-b2f6-d8836ab48e59.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-e51b9a40758ffda9"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/63cf7b80-4645-4afc-b513-5266e8fa5dfe/tpl/05cf4c9c-fa9a-4ae8-b2f6-d8836ab48e59.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "d5e3a7b3-1a62-4c0b-a6c7-269415d70c9a",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "078c3305-49d4-4f42-97ab-79caacd24cf8"
+    },
+    {
+      "id": "fb8aabce-0f5f-496d-ab13-5245e3118a9a",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "078c3305-49d4-4f42-97ab-79caacd24cf8"
+    },
+    {
+      "id": "a7d4c453-b121-4f02-98a8-4c7fcc9c1f7f",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "078c3305-49d4-4f42-97ab-79caacd24cf8"
+    },
+    {
+      "id": "79748fa8-f7bd-4c08-b2fd-f8c997e4d2b2",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "078c3305-49d4-4f42-97ab-79caacd24cf8"
+    },
+    {
+      "id": "6c7b3ec7-0762-48fb-b742-a161a347dae6",
+      "position": 0,
+      "source_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "target_id": "078c3305-49d4-4f42-97ab-79caacd24cf8"
+    },
+    {
+      "id": "dc1c5130-b827-47ff-80f9-31cd2e945cbf",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "16861240-1162-48cc-9519-f8714d444b9a"
+    },
+    {
+      "id": "f8a375c1-c8dc-48a7-9769-9d97f1d6d81a",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "16861240-1162-48cc-9519-f8714d444b9a"
+    },
+    {
+      "id": "211f7644-2841-4538-9a8c-4479e01c26b3",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "16861240-1162-48cc-9519-f8714d444b9a"
+    },
+    {
+      "id": "433ae083-2ffd-456c-ac24-113c3010b168",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "16861240-1162-48cc-9519-f8714d444b9a"
+    },
+    {
+      "id": "6445a02e-4649-4a72-8f96-72f74573b495",
+      "position": 0,
+      "source_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "target_id": "16861240-1162-48cc-9519-f8714d444b9a"
+    },
+    {
+      "id": "37dc8ed3-0272-44c5-9d84-ae7fff142e88",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab"
+    },
+    {
+      "id": "4a948a6c-989e-4dcc-a13c-1db420e1f37e",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab"
+    },
+    {
+      "id": "a0e7b1d2-7fc0-4143-800c-50eed2807c4f",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab"
+    },
+    {
+      "id": "83384de9-07fe-44ed-8911-c7a06ff5fc3a",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab"
+    },
+    {
+      "id": "451b9197-a8e1-49c3-8b57-6faa8c5d2297",
+      "position": 0,
+      "source_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "target_id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab"
+    },
+    {
+      "id": "07f17d6b-0e79-4e8d-8068-709cf877f4a3",
+      "position": 0,
+      "source_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "target_id": "21be8d54-7ccc-4ead-8db3-fc421c0f10ab"
+    },
+    {
+      "id": "b576bab8-4d3d-4878-abe8-30ad4a8fe3f8",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "2e7d209a-486c-42fe-8fe4-0466b5480b43"
+    },
+    {
+      "id": "537336a6-355a-4a36-8c2b-2b2653f89fde",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "2e7d209a-486c-42fe-8fe4-0466b5480b43"
+    },
+    {
+      "id": "8c3c32f5-898a-4ec7-a419-81c26ab4f3e9",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "2e7d209a-486c-42fe-8fe4-0466b5480b43"
+    },
+    {
+      "id": "b84c8ed0-7291-43d4-aca2-f86c7bc469f7",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "2e7d209a-486c-42fe-8fe4-0466b5480b43"
+    },
+    {
+      "id": "8678406b-bff8-4b8e-9585-2596ba7fc642",
+      "position": 0,
+      "source_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "target_id": "2e7d209a-486c-42fe-8fe4-0466b5480b43"
+    },
+    {
+      "id": "df96b995-5447-4a41-87d0-df4c20cefda5",
+      "position": 0,
+      "source_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "target_id": "2e7d209a-486c-42fe-8fe4-0466b5480b43"
+    },
+    {
+      "id": "ed1a94ab-3374-4240-829c-173467e3e5eb",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f"
+    },
+    {
+      "id": "5fbeefb6-31eb-437d-91e7-6f4b7211edf6",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f"
+    },
+    {
+      "id": "eabc7905-5254-41b9-a301-9a84a7acfaa2",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f"
+    },
+    {
+      "id": "82db0d1f-2515-4fc2-8fc2-5d3a8431bdbf",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f"
+    },
+    {
+      "id": "d55fb76f-3eed-4961-aca2-f65fa13bfebe",
+      "position": 0,
+      "source_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "target_id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f"
+    },
+    {
+      "id": "46c26f0f-3c5d-48c1-96b0-3cc43064c416",
+      "position": 0,
+      "source_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "target_id": "3197cf0e-f0d6-41f7-ba5c-03424659f97f"
+    },
+    {
+      "id": "012f33f7-f972-41d7-9b1f-4a21e4a78515",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "4764c0b7-c225-4c7f-aa6b-7f8a3ffd99b9"
+    },
+    {
+      "id": "cb7f75d8-8b5f-44b3-8568-d50eb791903c",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "4764c0b7-c225-4c7f-aa6b-7f8a3ffd99b9"
+    },
+    {
+      "id": "e64f3ffe-44c1-42c7-a374-f1d146dadc22",
+      "position": 0,
+      "source_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "target_id": "4764c0b7-c225-4c7f-aa6b-7f8a3ffd99b9"
+    },
+    {
+      "id": "f4998e2f-8fee-47f8-b3b5-ba3ae1b15bf0",
+      "position": 0,
+      "source_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "target_id": "4764c0b7-c225-4c7f-aa6b-7f8a3ffd99b9"
+    },
+    {
+      "id": "243023df-7b0d-4a0e-a58f-526f761de8b6",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "84550a92-1084-4047-876e-bf3051428b58"
+    },
+    {
+      "id": "50800cbe-1169-4195-85ac-07a16ab42615",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "84550a92-1084-4047-876e-bf3051428b58"
+    },
+    {
+      "id": "550af009-8a12-42f4-bf53-4934a109f5fb",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "84550a92-1084-4047-876e-bf3051428b58"
+    },
+    {
+      "id": "d78f10f5-b022-4934-9396-ecd1a1166851",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "84550a92-1084-4047-876e-bf3051428b58"
+    },
+    {
+      "id": "3ff113e1-a30a-48d6-9b68-5b02806586a1",
+      "position": 0,
+      "source_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "target_id": "84550a92-1084-4047-876e-bf3051428b58"
+    },
+    {
+      "id": "d2db9cc0-fa14-4e93-96a3-484ca7133865",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "874a920e-0924-4d28-82b7-b6194151fc51"
+    },
+    {
+      "id": "fcb28af5-f8ab-4cdf-a904-57959e8f4367",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "874a920e-0924-4d28-82b7-b6194151fc51"
+    },
+    {
+      "id": "e08ddfd7-1b66-4c52-823c-88f6948718b8",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "874a920e-0924-4d28-82b7-b6194151fc51"
+    },
+    {
+      "id": "d2206dd1-284a-451a-9ce6-5b3243506ed8",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "874a920e-0924-4d28-82b7-b6194151fc51"
+    },
+    {
+      "id": "cc46eac7-18cf-46b1-8edd-4532d00a0eca",
+      "position": 0,
+      "source_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "target_id": "874a920e-0924-4d28-82b7-b6194151fc51"
+    },
+    {
+      "id": "39a66205-3b7d-49a7-aee4-684f7e231e7c",
+      "position": 0,
+      "source_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "target_id": "874a920e-0924-4d28-82b7-b6194151fc51"
+    },
+    {
+      "id": "fa064acb-fa5c-49e6-b40f-e79286c92afa",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "a719a2ae-fe99-4a45-bcc4-36a4a449b8bc"
+    },
+    {
+      "id": "e5b9d78c-7124-472f-915a-2fc657d27ed2",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "a719a2ae-fe99-4a45-bcc4-36a4a449b8bc"
+    },
+    {
+      "id": "749c81d6-a8d2-4ab5-a928-9c8e76c71ab9",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd"
+    },
+    {
+      "id": "3fae324a-e413-4a9f-a2e0-38dd09d4fca5",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd"
+    },
+    {
+      "id": "340a5294-907e-413f-be13-6af272be0221",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd"
+    },
+    {
+      "id": "fe62a004-732a-468e-ac96-282fde5bf2ed",
+      "position": 0,
+      "source_id": "87b48871-4195-4e38-a069-2927325250c0",
+      "target_id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd"
+    },
+    {
+      "id": "0f4b9764-115c-43ed-ae64-7ce3245016a0",
+      "position": 0,
+      "source_id": "90bc0004-ce54-4713-a920-0dc36f6bb6c5",
+      "target_id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd"
+    },
+    {
+      "id": "294e4b20-a838-4445-982c-7252c7d23692",
+      "position": 0,
+      "source_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "target_id": "b950e7d7-110d-4be3-a012-55fc2e8ce8dd"
+    },
+    {
+      "id": "0256db5b-4bd8-4cd2-9d9b-2d47f5d05447",
+      "position": 0,
+      "source_id": "62e60038-bf79-4bda-9626-10b0d5cad072",
+      "target_id": "bb1b1f7f-572a-4098-804e-682a30b05df9"
+    },
+    {
+      "id": "e9d0b20a-a91f-4141-8b66-e6a03d7b2676",
+      "position": 0,
+      "source_id": "f5379ff8-966f-46c7-bc0b-97d353af4949",
+      "target_id": "bb1b1f7f-572a-4098-804e-682a30b05df9"
+    },
+    {
+      "id": "131c6998-e67a-4170-be4c-7ca5fb2194aa",
+      "position": 0,
+      "source_id": "dc43345c-2c2b-4fef-8a45-dc14308ce90c",
+      "target_id": "bb1b1f7f-572a-4098-804e-682a30b05df9"
+    },
+    {
+      "id": "235b1713-fe2e-40be-becf-50b45812f762",
+      "position": 0,
+      "source_id": "ddfec5ff-9aff-4860-8acf-30efd0edd0bf",
+      "target_id": "bb1b1f7f-572a-4098-804e-682a30b05df9"
+    }
+  ],
+  "theater": null,
+  "promptGate": null
+}

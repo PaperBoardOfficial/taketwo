@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+TAKETWO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+TAKETWO_PYTHON="$TAKETWO_ROOT/.venv/bin/python"
+export PATH="$TAKETWO_ROOT/.venv/bin:$PATH"
+if [[ ! -x "$TAKETWO_PYTHON" ]]; then TAKETWO_PYTHON=python3; fi
+case "${1:-}" in
+  new|doctor) exec "$TAKETWO_PYTHON" "$TAKETWO_ROOT/helpers/workspace.py" "$@" ;;
+  skill) cat "$TAKETWO_ROOT/SKILL.md" ;;
+  run)
+    shift
+    if [[ ! "${1:-}" =~ ^[a-z][a-z_]*$ || ! -f "$TAKETWO_ROOT/helpers/${1:-}.py" ]]; then
+      echo 'Choose a helper basename from tools.md.' >&2; exit 2
+    fi
+    exec "$TAKETWO_PYTHON" "$TAKETWO_ROOT/helpers/$1.py" "${@:2}" ;;
+  *) echo 'usage: bin/taketwo new SLUG | doctor | skill | run HELPER [arguments]'; exit 1 ;;
+esac

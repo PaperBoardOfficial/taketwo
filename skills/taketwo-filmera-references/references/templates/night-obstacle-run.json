@@ -1,0 +1,579 @@
+{
+  "template": {
+    "id": "a0126e39-d863-41b7-a6b0-f2d87f806f8d",
+    "project_id": "5f223b22-082b-4921-916c-7c4d3baa6a8b",
+    "title": "Night Obstacle Run",
+    "description": "",
+    "categories": [
+      "ad",
+      "trending"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/66e77839-f946-446b-9f5d-eac8de12ad26.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 1201,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": {
+      "url": "https://x.com/EHuanglu/status/2108695694005649863",
+      "authorName": "el.cine",
+      "authorHandle": "EHuanglu",
+      "authorAvatarUrl": "https://pbs.twimg.com/profile_images/1793460098867838976/hoeoWt9M_400x400.jpg",
+      "viewCount": 501135
+    }
+  },
+  "nodes": [
+    {
+      "id": "25a95d50-75d3-45d7-bee8-1d5b7a9456ce",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 0,
+      "y": 0,
+      "w": 528,
+      "h": 346,
+      "title": "01 · CHARACTERS",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "35666e57-fe2e-43b8-9a12-b11700111de9"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "0e25c680-cdfc-4b0a-8076-054634a7da4c",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 0,
+      "y": 400,
+      "w": 528,
+      "h": 346,
+      "title": "02 · ENVIRONMENTS",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "387d7ac9-4b4f-4600-87b0-cbb97098cbef"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "d45bb5a9-3142-4272-ab83-02e6ff74f0d6",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 643.830048027545,
+      "y": 148.420725046177,
+      "w": 669.262886597938,
+      "h": 458.174628868401,
+      "title": "03 · VIDEO SEQUENCES",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "49e61f50-bb33-4fa3-972a-9009ead67073"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "adb39e61-b0c7-4bdd-bbf0-ea289c38d779",
+      "type": "image-ref",
+      "file_id": "17cb91e3-1ff3-4af4-b5cb-099670095cce",
+      "parent_id": "25a95d50-75d3-45d7-bee8-1d5b7a9456ce",
+      "x": 108,
+      "y": 70,
+      "w": null,
+      "h": null,
+      "title": "01 · NARI",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-53f54ad67950de56"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "3821b90b-2983-4317-be9e-a88731ea0252"
+      },
+      "takes": [
+        {
+          "id": "4c28d7d7-bc32-452d-a7ff-5ca04fd598c9",
+          "node_id": "adb39e61-b0c7-4bdd-bbf0-ea289c38d779",
+          "position": 0,
+          "job_id": null,
+          "file_id": "17cb91e3-1ff3-4af4-b5cb-099670095cce",
+          "createdBy": null,
+          "media_take_id": "2769852f-9369-4d60-bd35-89057d7a1152",
+          "resolvedTakeId": "2769852f-9369-4d60-bd35-89057d7a1152",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/c9b87ac2-fbd9-4141-8806-27ce2e904f33.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-53f54ad67950de56"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/bf9719f4-8c9d-4112-a5cb-2fa2a71fbbf5.png",
+                "sourceNodeId": "8a2eea08-2b78-432d-8205-499ac4d89079",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/c9b87ac2-fbd9-4141-8806-27ce2e904f33.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "9afe7fda-c209-4af8-b2aa-bac098d4d45b",
+      "type": "image-ref",
+      "file_id": "4c05d51e-6300-49f3-8044-9d5f5fc92d76",
+      "parent_id": "0e25c680-cdfc-4b0a-8076-054634a7da4c",
+      "x": 108,
+      "y": 70,
+      "w": null,
+      "h": null,
+      "title": "02 · COURSE",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-cfe489d6a8a62b60"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "888eca83-8abe-41e8-ba9e-a20f59a97642"
+      },
+      "takes": [
+        {
+          "id": "3faf6fe4-45e3-4b67-949d-91e898e2ed99",
+          "node_id": "9afe7fda-c209-4af8-b2aa-bac098d4d45b",
+          "position": 0,
+          "job_id": null,
+          "file_id": "4c05d51e-6300-49f3-8044-9d5f5fc92d76",
+          "createdBy": null,
+          "media_take_id": "51142338-8eb8-46b3-9049-15f196b44818",
+          "resolvedTakeId": "51142338-8eb8-46b3-9049-15f196b44818",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/d758697f-ae74-4a88-907b-bedec741f0e2.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-cfe489d6a8a62b60"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/02ec8ee1-64af-457b-9616-3c3badb3e531.png",
+                "sourceNodeId": "f5bfe334-54c3-4ab6-84f2-0ca358fe7ac0",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/d758697f-ae74-4a88-907b-bedec741f0e2.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "6bfa765d-0312-4f12-9076-7e812bd6fb62",
+      "type": "video-gen",
+      "file_id": "e87d357f-1a22-4b41-b31e-3899a7e043b2",
+      "parent_id": "d45bb5a9-3142-4272-ab83-02e6ff74f0d6",
+      "x": 178.631443298969,
+      "y": 110.290608249844,
+      "w": null,
+      "h": null,
+      "title": "GEN 1 · Water Course — 30s",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-fe42ac05bca2799f"
+        },
+        "source": null,
+        "modelId": "seedance-2.5",
+        "folderId": null,
+        "durationS": 30,
+        "attachMode": "references",
+        "resolution": "1080p",
+        "seedLocked": false,
+        "cameraFixed": false,
+        "generateAudio": true,
+        "clonedFromNodeId": "a9c4a769-3e06-4a74-a8e4-47c3aaf90d9b"
+      },
+      "takes": [
+        {
+          "id": "34d678b8-184e-4512-a216-3dde99c82178",
+          "node_id": "6bfa765d-0312-4f12-9076-7e812bd6fb62",
+          "position": 0,
+          "job_id": null,
+          "file_id": "e87d357f-1a22-4b41-b31e-3899a7e043b2",
+          "createdBy": null,
+          "media_take_id": "e09bae48-448c-42ef-85c2-18b9eeb8514f",
+          "resolvedTakeId": "e09bae48-448c-42ef-85c2-18b9eeb8514f",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/73697471-adf7-4877-9098-9b60e62244bd.jpg",
+          "duration_s": 30.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-fe42ac05bca2799f"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/c9b87ac2-fbd9-4141-8806-27ce2e904f33.png",
+                "name": "01 · NARI"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/d758697f-ae74-4a88-907b-bedec741f0e2.png",
+                "name": "02 · COURSE"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-fe42ac05bca2799f"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/73697471-adf7-4877-9098-9b60e62244bd.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/4d57a918-bd55-49ab-ad2e-b57cf2e9e3b2.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/ef713794-5e25-40bb-9949-08781d1d6d75.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "f986f3b7-306e-4496-a9ad-2ca26cdf34e0",
+          "node_id": "6bfa765d-0312-4f12-9076-7e812bd6fb62",
+          "position": 1,
+          "job_id": null,
+          "file_id": "e87d357f-1a22-4b41-b31e-3899a7e043b2",
+          "createdBy": null,
+          "media_take_id": "48526a06-dc53-410d-a257-adddf4516e06",
+          "resolvedTakeId": "48526a06-dc53-410d-a257-adddf4516e06",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/6cc166e2-4738-46c0-b8fc-a2425d24f24a.jpg",
+          "duration_s": 30.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-fe42ac05bca2799f"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/c9b87ac2-fbd9-4141-8806-27ce2e904f33.png",
+                "name": "01 · NARI"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/d758697f-ae74-4a88-907b-bedec741f0e2.png",
+                "name": "02 · COURSE"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-fe42ac05bca2799f"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/6cc166e2-4738-46c0-b8fc-a2425d24f24a.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/b692faf1-8860-4acb-8ff6-af948d1472bf.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/355332fa-3c28-4415-a7a6-7a251885867d.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "d91888c2-e082-4af4-b0cc-9ae379727eaa",
+          "node_id": "6bfa765d-0312-4f12-9076-7e812bd6fb62",
+          "position": 2,
+          "job_id": null,
+          "file_id": "e87d357f-1a22-4b41-b31e-3899a7e043b2",
+          "createdBy": null,
+          "media_take_id": "e407f2ef-12ae-4db7-8873-c2358bdeb0fb",
+          "resolvedTakeId": "e407f2ef-12ae-4db7-8873-c2358bdeb0fb",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/aea1dc49-b2e3-421b-8eee-e2a0692252dd.jpg",
+          "duration_s": 30.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-fe42ac05bca2799f"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/c9b87ac2-fbd9-4141-8806-27ce2e904f33.png",
+                "name": "01 · NARI"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/d758697f-ae74-4a88-907b-bedec741f0e2.png",
+                "name": "02 · COURSE"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-fe42ac05bca2799f"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/aea1dc49-b2e3-421b-8eee-e2a0692252dd.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/7b7350d3-7bfb-4576-8588-85d03e3caf64.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/6a9af2e9-c9b6-45ee-8e41-ac5cf5334495.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "bd103387-7c69-4951-9ffc-3b5033bf221f",
+          "node_id": "6bfa765d-0312-4f12-9076-7e812bd6fb62",
+          "position": 3,
+          "job_id": null,
+          "file_id": "e87d357f-1a22-4b41-b31e-3899a7e043b2",
+          "createdBy": null,
+          "media_take_id": "1f0d499b-9cfb-4a03-99fc-17bd845e61e9",
+          "resolvedTakeId": "1f0d499b-9cfb-4a03-99fc-17bd845e61e9",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/7cb5f4d4-d05f-446d-ab2e-47547c507059.jpg",
+          "duration_s": 30.041667,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-fe42ac05bca2799f"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "1080p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/c9b87ac2-fbd9-4141-8806-27ce2e904f33.png",
+                "name": "01 · NARI"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/d758697f-ae74-4a88-907b-bedec741f0e2.png",
+                "name": "02 · COURSE"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-fe42ac05bca2799f"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/7cb5f4d4-d05f-446d-ab2e-47547c507059.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/3f097a5f-fd0c-4387-9c8a-9efa646c3e04.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/90649285-4e16-43a4-a2ca-c9d330cf5ad0.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "b09454e9-399a-47bc-b086-6013863c1525",
+          "node_id": "6bfa765d-0312-4f12-9076-7e812bd6fb62",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-fe42ac05bca2799f"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "0d300bb4-ddcc-4ce6-add5-0dea5ed156b8",
+      "position": 1,
+      "source_id": "adb39e61-b0c7-4bdd-bbf0-ea289c38d779",
+      "target_id": "6bfa765d-0312-4f12-9076-7e812bd6fb62"
+    },
+    {
+      "id": "28ba1b8a-b60e-4248-832b-522db846c71d",
+      "position": 2,
+      "source_id": "9afe7fda-c209-4af8-b2aa-bac098d4d45b",
+      "target_id": "6bfa765d-0312-4f12-9076-7e812bd6fb62"
+    }
+  ],
+  "theater": {
+    "templateId": "a0126e39-d863-41b7-a6b0-f2d87f806f8d",
+    "title": "Night Obstacle Run",
+    "kindLabel": "Ad",
+    "madeCount": 3,
+    "view": {
+      "shots": [
+        {
+          "nodeId": "6bfa765d-0312-4f12-9076-7e812bd6fb62",
+          "title": "GEN 1 · Water Course — 30s",
+          "prompt": {
+            "prompt_ref": "fm-fe42ac05bca2799f"
+          },
+          "slotKeys": [
+            "01-nari",
+            "02-course"
+          ],
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/4d57a918-bd55-49ab-ad2e-b57cf2e9e3b2.mp4",
+          "posterUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/5f223b22-082b-4921-916c-7c4d3baa6a8b/tpl/73697471-adf7-4877-9098-9b60e62244bd.jpg",
+          "durationS": 30,
+          "modelId": "seedance-2.5-draft",
+          "resolution": "480p",
+          "ratio": "16:9",
+          "generateAudio": true,
+          "refCount": 2,
+          "promptChars": 7063
+        }
+      ],
+      "slots": [
+        {
+          "key": "01-nari",
+          "nodeId": "adb39e61-b0c7-4bdd-bbf0-ea289c38d779",
+          "label": "Replace the woman",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "",
+          "aiPlaceholder": "",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "character",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        },
+        {
+          "key": "02-course",
+          "nodeId": "9afe7fda-c209-4af8-b2aa-bac098d4d45b",
+          "label": "Replace the background",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "Places",
+          "aiPlaceholder": "",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "background",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        }
+      ],
+      "refNames": [
+        "01_NARI",
+        "02_COURSE"
+      ],
+      "changeIdeas": [],
+      "changePlaceholder": "",
+      "changesSub": ""
+    },
+    "signedIn": false,
+    "guest": false,
+    "credits": null
+  },
+  "promptGate": null
+}

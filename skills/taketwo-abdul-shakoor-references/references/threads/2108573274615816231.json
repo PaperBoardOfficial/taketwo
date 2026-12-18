@@ -1,0 +1,170 @@
+{
+  "id": "2108573274615816231",
+  "date": "2026-10-09",
+  "profile_date": "2026-10-09T15:00:18.000Z",
+  "title": "This weird mustache guy is pulling 100M+ views on Instagram right now. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2108573274615816231",
+      "source": "https://x.com/abxxai/status/2108573274615816231",
+      "createdAt": "Fri Oct 09 15:00:18 +0000 2026",
+      "text": "This weird mustache guy is pulling 100M+ views on Instagram right now.\nI recreated him with AI in one hour.\n\neveryone is posting these AI character videos and nobody explains how they get this realistic..\n\nso here's my exact process, start to finish 🧵 https://t.co/DbTuN7Zb9B",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/DbTuN7Zb9B",
+        "expandedUrl": "https://x.com/abxxai/status/2108573274615816231/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2108573226997809152/img/Q22M3u0I4UY0BGP6.jpg",
+        "displayUrl": "pic.x.com/DbTuN7Zb9B",
+        "indices": [
+          252,
+          275
+        ],
+        "alt": null,
+        "width": 2160,
+        "height": 2880,
+        "largeWidth": 1536,
+        "largeHeight": 2048,
+        "aspectRatio": [
+          3,
+          4
+        ],
+        "durationMs": 22800,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108573226997809152/vid/avc1/1080x1440/g7Vspnk7RLHZ65L-.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108573226997809152/vid/avc1/720x960/ZGroOUu075XuBt9g.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108573226997809152/vid/avc1/480x640/9Prq05fEoG3WZmuB.mp4?tag=16",
+            "bitrate": 950000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2108573226997809152/vid/avc1/320x426/2xcthdZKAKz70jLx.mp4?tag=16",
+            "bitrate": 632000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2108573226997809152/pl/RSPYpZ-3d3e59aJ2.m3u8?tag=16",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "1f804f9dd59775a5cb6be1ea2df1b619038a6083dcfff8c448f07fe3e2e97a4e"
+    },
+    {
+      "id": "2108573286678532559",
+      "source": "https://x.com/abxxai/status/2108573286678532559",
+      "createdAt": "Fri Oct 09 15:00:21 +0000 2026",
+      "text": "The whole thing is 4 steps:\n\n1. Character sheet → locks his face\n2. Location sheet → locks the street\n3. First frame → sets the exact shot\n4. Video prompt → directs the camera, voice and acting\n\nMade this in @dreamina_ai #DreaminaCPP\n\nLet's go 👇",
+      "photos": [],
+      "video": {},
+      "sha256": "15f7e1c4b5721581284330cc64ed2b2e4f1ba1fc10b4cda797183c296fb7f958"
+    },
+    {
+      "id": "2108573305720697068",
+      "source": "https://x.com/abxxai/status/2108573305720697068",
+      "createdAt": "Fri Oct 09 15:00:26 +0000 2026",
+      "text": "Step 1: Character sheet\n\nThis is what keeps his face identical in every shot. Generate it once, reuse it forever.\n\nPrompt 👇\nCharacter reference sheet of a lanky man in his late 20s. Enormous pale-blonde mushroom bowl-cut with heavy blunt bangs straight across the eyebrows, puffed wide at the sides with frizzy flyaways. Thick waxed pale-blonde handlebar mustache with both ends curled into tight spirals. Giant round bulging pale-blue eyes, white visible all around the iris, slightly wall-eyed, fine red veins in the whites. Pale pink sunburned skin, red nose tip, freckles, long thin neck. Wrinkled beige textured-linen shirt with rolled sleeves open over a white tee, thin silver chain, tortoiseshell sunglasses hooked on the tee, black watch, navy shorts, barefoot.\n\nLAYOUT (3x3 grid, plain grey wall, soft even daylight):\nRow 1: full body front / 3/4 / back.\nRow 2: head and shoulders front / 3/4 / profile.\nRow 3: macro of mustache and cheek pores / macro of eyes and nose / close-up of shirt, chain and sunglasses.\n\nSkin is never smooth: visible pores, sunburn, freckles, individual mustache hairs. Photoreal, 50mm, natural colour, light grain. No retouching, no text.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HUMoPyha0AArA_3.jpg",
+          "url": "https://t.co/CqsxdZ8PWA",
+          "displayUrl": "pic.x.com/CqsxdZ8PWA",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2108573305720697068/photo/1",
+          "alt": null,
+          "width": 1187,
+          "height": 1200,
+          "largeWidth": 1247,
+          "largeHeight": 1261
+        }
+      ],
+      "video": {},
+      "sha256": "0400d81467327ae4761c895f07cf574546761784ba928036a313a3be33910419"
+    },
+    {
+      "id": "2108573325735928235",
+      "source": "https://x.com/abxxai/status/2108573325735928235",
+      "createdAt": "Fri Oct 09 15:00:30 +0000 2026",
+      "text": "Step 2: Location sheet\n\nSame idea, but for the world. This stops the background from morphing mid-video.\n\nPrompt 👇\n\nLocation reference sheet of a European city street corner, environment only, NO people in focus in any panel.\n\nPLACE: a bright, sunny late-morning street in a Belgian/Dutch-style city. Modern cream and light-yellow apartment blocks, five to seven storeys, with rounded corner sections, white balconies and grey metal railings. A wide two-lane asphalt road with a white zebra crossing, a pedestrian traffic light with a red figure, a blue square street sign, tall grey metal street lamps and grey sign poles. Pavement made of worn reddish-pink square tiles next to a strip of grey tactile paving at the crossing. A few green trees and trimmed bushes along the road, parked cars in the distance. Deep blue sky with big puffy white clouds, crisp short shadows on the ground.\n\nLAYOUT (2x3 grid, same weather and same time in every panel):\n1. Wide shot from the pavement at chest height looking across the zebra crossing toward the apartment blocks.\n2. Reverse angle looking down the street with the street lamps and road.\n3. Medium shot of the grey street pole and red tiled pavement corner.\n4. Low upward angle at the cream apartment facades and balconies against the blue sky and clouds.\n5. Ground detail: red square tiles, grey tactile paving, white crossing stripes, a short crisp shadow.\n6. Medium shot of the pedestrian traffic light, blue street sign and green bushes.\n\nPhotoreal and documentary, as if shot on an iPhone main camera. Bright natural sun, natural colour, slight smart-HDR, light compression. No cinematic grade, no readable brand names or text, no watermark.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HUMoQ3PbIAA4c7a.jpg",
+          "url": "https://t.co/aHfBvUtQJ2",
+          "displayUrl": "pic.x.com/aHfBvUtQJ2",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2108573325735928235/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 900,
+          "largeWidth": 1448,
+          "largeHeight": 1086
+        }
+      ],
+      "video": {},
+      "sha256": "0b9c34509438c6bd2541a3b83b41cf4f3f00fb5afe733d3e210be691915da2b7"
+    },
+    {
+      "id": "2108573343427514741",
+      "source": "https://x.com/abxxai/status/2108573343427514741",
+      "createdAt": "Fri Oct 09 15:00:35 +0000 2026",
+      "text": "Step 3: First frame\n\nAttach both sheets. This image becomes frame 1 of the video, so get the pose and framing right here.\n\nPrompt 👇\n\nThe exact man from the attached character sheet, identical face, enormous pale-blonde mushroom bowl-cut with blunt bangs, waxed pale-blonde handlebar mustache curled into tight spirals. EYES: giant, round, bulging pale-blue eyes, wide open with white all around each iris, slightly wall-eyed so each eye points a little outward, fine red veins in the whites, staring straight at the camera, unblinking. Pale pink sunburned skin, red nose tip.\n\n[OUTFIT A, from his sheet: wrinkled beige linen shirt open over a white tee, silver chain, tortoiseshell sunglasses hooked on the shirt, navy shorts.]\n[OUTFIT B, retro look: short-sleeve 70s shirt with orange-pink flower and green checkerboard print, pink polka-dot neckerchief, round sunglasses hanging from the shirt, gold watch and bead bracelets, hot-pink pleated shorts with a brown leather belt, white tube socks with pink stripes.]\n\nHe stands on reddish-pink tiled pavement next to a grey metal street pole, on a sunny European city corner: cream modern apartment blocks with balconies, a zebra crossing, tall grey street lamps, deep blue sky with puffy white clouds. Framed from head to knees, slightly low angle, as if filmed by a friend holding an iPhone about 2 metres away. Both hands raised at chest height, fingertips pinched together like he is explaining something very important. Totally serious expression.\n\nBright late-morning sun, crisp short shadows. Real skin with pores, freckles and sunburn, individual mustache hairs, frizzy hair flyaways glowing in the sun. Real iPhone photo: slight over-sharpening, mild smart-HDR, light compression, candid and unposed. 9:16 vertical. No text, no filter, no beauty retouching.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HUMoR-Ua0AAgkoV.jpg",
+          "url": "https://t.co/Dl9M9irN1X",
+          "displayUrl": "pic.x.com/Dl9M9irN1X",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2108573343427514741/photo/1",
+          "alt": null,
+          "width": 675,
+          "height": 1200,
+          "largeWidth": 941,
+          "largeHeight": 1672
+        }
+      ],
+      "video": {},
+      "sha256": "e51f720aa50632d257568024565dcc8d149696d55b0bfe1d3bfc35fd5eb56cce"
+    },
+    {
+      "id": "2108573357226738033",
+      "source": "https://x.com/abxxai/status/2108573357226738033",
+      "createdAt": "Fri Oct 09 15:00:38 +0000 2026",
+      "text": "Step 4: The video prompt (Seedance 2.5)\n\nUpload: Image 1 = first frame, Image 2 = location sheet, Image 3 = character sheet.\nSettings: 1080p, 9:16, 10s, audio on.\n\nThe secret: don't describe a scene. Describe the PHONE filming it.\n\nPrompt 👇\n=== REFERENCES ===\nImage 1 → the exact first frame, no settle-in. A lanky man with a huge blonde mushroom bowl-cut and a curled handlebar mustache stands on red-tiled pavement at a sunny city crosswalk, framed from head to mid-thigh, a dark grey traffic pole with a yellow push-button at right, a white zebra crossing at left, cream apartment blocks with curved balconies, a blue sky with puffy white clouds. Both hands are raised at chest height, fingertips bunched together, palms up. Image 1 sets the framing, light, colour and camera texture for the whole video.\nImage 2 → the street environment only: cream apartment blocks with curved white balconies, the zebra crossing, red square tiles and grey tactile paving, the dark grey poles, street lamps, the pedestrian light, trimmed hedges, parked cars, blue sky with clouds.\nImage 3 → the man: face, eyes, mustache, hair, skin, body and outfit always match Image 3 exactly. His eye close-up matches the eye macro panel of Image 3.\nNothing about him or the street ever changes.\n\n=== FORMAT ===\n10 seconds, 1080p, 9:16 vertical, one continuous real-time take. The only cut is the hard cut on the final frame. Filmed on an iPhone main camera held by an unseen friend standing on the pavement about 1.5 metres in front of him at chest height. The friend is never seen and never speaks. Constant natural handheld shake, small dips, late corrections, horizon never level for long.\n\n=== THE MAN ===\nLanky, late 20s, long thin neck, visible Adam's apple. Enormous pale-blonde mushroom bowl-cut: heavy blunt bangs straight across his eyebrows, puffed wide at the sides like a helmet, frizzy flyaways glowing in the sun. Thick waxed pale-blonde handlebar mustache with both ends curled into tight spirals.\nTHE EYES: giant, round, bulging pale-blue eyes, opened impossibly wide with white visible all around each iris, slightly wall-eyed so each eye points a little outward, fine red veins in the whites. He never blinks.\nPale pink sunburned skin, red nose tip, freckles. Wrinkled beige textured-linen shirt with rolled sleeves open over a white tee, thin silver chain, tortoiseshell sunglasses hooked on the tee, black watch, navy shorts.\nA real photoreal human with a real haircut and a real waxed mustache, never a cartoon, never a mask, never exaggerated beyond Image 3.\n\n=== PERFORMANCE ===\nHe is dead serious and completely convinced he is the biggest creator on the planet. He is not trying to be funny; that total seriousness is the joke. Every movement is stiff, precise and slightly too dramatic, like a magician with no audience. His face is mostly frozen in the wide-eyed stare; only his eyebrows, mustache and mouth move. Between words he breathes loudly through his nose.\n\n=== SPEECH RULES ===\nThere are exactly three spoken lines, all from him, each inside quotation marks once in the timeline below. Each is spoken exactly one time, word for word, in order. Nothing is ever repeated, restarted or said twice. No extra words, no ad-libs, no narration.\nEvery word is clearly pronounced and easy to understand. The voice is funny, but the diction is crisp, slow and perfectly intelligible, with clean consonants and full words, never mumbled, never garbled, never drowned by background noise.\nEvery camera move and gesture happens while its line is spoken, perfectly in sync with the voice.\n\n=== TIMELINE ===\n\nBEAT 1 — FRAME 0 (0.0–0.3s)\nExactly Image 1. He stands still, fingertips bunched, palms up, eyes locked on the lens.\n\nBEAT 2 — THE BRAG (0.3–3.8s)\nHis bunched fingertips give two small, slow, dramatic shakes, like an Italian chef describing perfect pasta, while he leans his upper body toward the camera. The friend flinches back a little too late, so the frame jolts and his face grows larger, from head-to-thigh to head-and-chest. At that same time, in a high, thin, nasal, slightly squeaky voice with total seriousness and very clear words, he says: \"Right now I'm going viral on Instagram... millions of views.\"\nDuring the pause in the middle of the line he freezes, both eyebrows rise slowly and in perfect sync, his eyes open even wider, and his mustache twitches once on each side.\n\nBEAT 3 — THE SECRET (3.8–6.8s)\nHe straightens up, keeps his body perfectly still, and turns only his head: slowly left toward the zebra crossing, then slowly right toward the grey pole, suspicious, the whole mushroom of hair swinging as one solid block and settling a beat late. Then he snaps his head back to the lens, lifts one finger to his lips, leans in so his bulging eyes and mustache nearly fill the frame, the autofocus hunting on his eyes and snapping sharp on the red veins, and in a loud, dramatic, clearly articulated whisper he says: \"And nobody knows how I make these videos.\"\nBehind him a silver car rolls past on the road and a cyclist crosses the zebra crossing.\n\nBEAT 4 — THE PROMISE (6.8–8.9s)\nHe leans back to head-and-chest framing. One full second of silent, unblinking stare, completely frozen except a slow nose breath. Then he places one hand flat on his chest like a hero accepting a medal, gives one slow, solemn nod with his hair bouncing as one block, and in his most heroic, slow, clearly pronounced voice, with a small upward voice crack on the very last word, he says: \"So I'll teach you.\"\n\nBEAT 5 — HARD OUT (8.9–10.0s)\nNo more words. He keeps staring dead into the lens without blinking, eyes still pointing slightly outward, then very slowly leans closer and closer until his nose and mustache fill the lower half of the frame. The friend's hand wobbles from a stifled laugh. Hard cut at that instant, mid-motion, before anything covers the lens. No fade, no black frame.\n\n=== CAMERA BEHAVIOUR (nothing else) ===\nAllowed: constant handheld shake, the late flinch back in Beat 2, the autofocus hunt on his eyes in Beat 3, the small pull back in Beat 4, the final slow lean-in, one wobble from the friend's stifled laugh, one hard cut at the very end.\nNever: other cuts, slow motion, speed ramps, smooth digital zoom, punch-ins, stabilisation, colour grading, transitions, music, subtitles, captions, on-screen text, comedy sound effects, laugh tracks, a hand covering the lens, the friend appearing on screen, cartoon physics.\n\n=== REALISM ===\nHis skin is never smooth: visible pores, freckles, sunburn, red nose tip, red eye veins, fine wrinkles, individual waxed mustache hairs and frizzy hair strands. No retouching, no beauty filter, no plastic or waxy skin.\nReal iPhone footage matching the texture of Image 1: fine sensor noise, slight over-sharpening, light compression, mild smart-HDR.\nBright sunny late-morning daylight, deep blue sky with puffy white clouds, crisp short shadows on the red tiles, warm sun on his hair and face. The sun and light never change; every brightness shift is only the phone's slow, silent auto-exposure. A light breeze lifts the flyaways at the edges of his hair and moves the leaves on the trees.\n\n=== BACKGROUND LIFE ===\nReal people and traffic at natural real-time speed, never frozen, never looping, faces small and soft: a silver car rolling past, a cyclist on the zebra crossing, a woman with a shopping bag waiting at the pedestrian light, a man walking a small dog on the far pavement, one passer-by slowing down to stare at his hair. No one looks into the lens.\n\n=== AUDIO ===\nRaw iPhone mic only: slightly boxy, light auto-gain pumping, handling noise, light wind on the mic. Quiet city ambience kept low under his voice: a car passing, bicycle tyres on asphalt, a pedestrian-crossing ticker, distant birds.\nHis voice is the loudest, clearest sound in the mix: high, thin and nasal with a faint whistle through the mustache, delivered like a stage magician revealing his greatest secret, every word sharp and understandable. He never laughs and never smiles. The friend's only sound is one stifled breath of a laugh at the very end.",
+      "photos": [],
+      "video": {},
+      "sha256": "2548dc0f071cdb681a6ac25e6e49e406c36ec50032cf605567f61c1394bdf7ed"
+    },
+    {
+      "id": "2108573368995983747",
+      "source": "https://x.com/abxxai/status/2108573368995983747",
+      "createdAt": "Fri Oct 09 15:00:41 +0000 2026",
+      "text": "second scene (dance)\n\nuploade any viral video and upload that to seedance 2.5 and write a simple prompt\n\nPrompt:\nreplace character (men) in video 1 with the character (men) in image 1 and the location in video 1 with the location in image 2 and the rest will be same",
+      "photos": [],
+      "video": {},
+      "sha256": "a8567f6fdfdb4dc809a58a69096f4df32dadc6683baebc57d4288b9e504be944"
+    }
+  ],
+  "raw_sha256": "72fc8063a3ab7fd2fbb3ae8b8d011a25682f26436885282dcf265ea8787da2a3"
+}

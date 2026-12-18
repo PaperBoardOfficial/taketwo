@@ -1,0 +1,1148 @@
+{
+  "captured_at": "2026-10-15T11:15:07.549480+00:00",
+  "language": "en",
+  "motion_prompt": {
+    "source": "https://github.com/showheyohtaki/motion-prompt",
+    "commit": "770eefb7091cc725ab0eb6d4ef5cbf28b28e282c",
+    "catalog_version": "1.3ecb2619b4",
+    "entries": 120,
+    "english_full_prompt_files": 120,
+    "exact_unique_english_full_prompts": 120,
+    "english_element_files": 120,
+    "kits": 5,
+    "packs": {
+      "motion": 24,
+      "camera": 24,
+      "ui": 24,
+      "lp": 24,
+      "photo": 24
+    },
+    "license": "MIT, copyright 2026 Shohei Ohtaki; notices retained",
+    "scope": "All 120 catalog short asks, full English prompt files, English element implementations and five shared kits. Japanese edition, gallery shell, upstream skill/CLI and unrelated external social posts excluded. English catalog selects English fields; prompts/code are byte-for-byte originals, including incidental bilingual labels/comments.",
+    "catalog_source_sha256": "cc9d88a99a2a88f898b913f9f87816d3d4148d7d5dc409947c57d4e95f281c45",
+    "catalog_local_sha256": "6c87e79d104b8add00161b22c4675717336dce614a992023cf154bdd3a302b49"
+  },
+  "melies": {
+    "source": "https://melies.co/cinematic-techniques",
+    "index_entries": 424,
+    "category_counts": {
+      "camera-movement": 86,
+      "framing": 25,
+      "camera-angles": 19,
+      "lighting": 41,
+      "composition": 32,
+      "lenses": 17,
+      "color": 19,
+      "time-and-motion": 21,
+      "effects": 57,
+      "editing": 23,
+      "atmosphere": 13,
+      "genre-looks": 27,
+      "viral-looks": 44
+    },
+    "capture_method": "browser-harness public index DOM, followed by navigation and rendered-section extraction on all 424 detail pages",
+    "scope": "Technique names, categories, public links and concise Taketwo-authored use/direction/check summaries based on the source sections. Original prompt bodies, complete articles and media are not mirrored.",
+    "original_prompt_files": 0,
+    "prompt_sections_inspected": [
+      "https://melies.co/cinematic-techniques/camera-movement/dolly-zoom",
+      "https://melies.co/cinematic-techniques/camera-movement/whip-pan",
+      "https://melies.co/cinematic-techniques/time-and-motion/speed-ramp",
+      "https://melies.co/cinematic-techniques/effects/rack-focus",
+      "https://melies.co/cinematic-techniques/editing/match-cut"
+    ],
+    "rights": "No bulk-copy license established. https://melies.co/terms sections 5 and 12 restrict scraping/copying and reserve template/site-content rights.",
+    "local_summary_entries": 424,
+    "summary_fields": [
+      "when_to_use",
+      "direction",
+      "check"
+    ],
+    "detail_review": {
+      "method": "browser-harness; navigate each public page, wait_for_load, extract rendered DOM sections",
+      "pages": 424,
+      "sections_per_page": [
+        "Narrative function",
+        "How it works",
+        "When to use it",
+        "Compared with similar shots",
+        "In film",
+        "Prompt it",
+        "What usually goes wrong",
+        "Questions"
+      ],
+      "started_at": "2026-10-15T11:40:41.987462+00:00",
+      "finished_at": "2026-10-15T11:47:16.662092+00:00",
+      "unresolved_pages": 0,
+      "review_limit": "Text reference review only; film citations and media demonstrations were not independently verified."
+    },
+    "section_coverage": {
+      "Narrative function": 424,
+      "How it works": 424,
+      "When to use it": 424,
+      "Compared with similar shots": 424,
+      "In film": 424,
+      "Prompt it": 424,
+      "What usually goes wrong": 424,
+      "Questions": 424
+    },
+    "summary_word_range": [
+      22,
+      37
+    ],
+    "catalog_sha256": "a91d08514fe0a1ddc410685a86462ae4e261bb940ec03a5a3fffc2b532e18c08",
+    "known_source_limits": [
+      "The match-cut page scene example describes a door setup/payoff without specifying matched frames at a cut; use its technique explanation as context and design the actual join.",
+      "The Low Shutter entry means a short shutter angle with crisp exposure samples, not a slow shutter speed with longer motion blur. The local note makes this explicit.",
+      "The Projections entry discusses front/rear screen projection, while its URL uses projection-mapping. The local note retains that narrower described mechanism."
+    ]
+  },
+  "everest_chris": {
+    "source": "https://www.everestchris.com/components",
+    "inspected_at": "2026-10-19",
+    "local_reference": "everest-chris.md",
+    "scope": "Complete public catalogue: 69 families and 207 variants, with Taketwo-authored use cases, source/code/project links and five deeper adaptation notes. No source code, project bundles, media or external agent instructions vendored.",
+    "inspection": "All 207 variant pages returned HTTP 200 and matching family titles with code and project links. Each family shared its code/project URLs across its three variants. Full code was previously inspected for the five entries marked page_metadata_and_code. Also inspected the before/after package README, package metadata and bundled instruction file.",
+    "review_limit": "No demo playback, adaptation render, export verification or measured quality/effort comparison. Code inspection is not output validation.",
+    "rights": "The site offers code/project downloads for editing. A general project redistribution license was not established; retain source notices when using downloaded assets. Motion Prompt MIT license does not apply to these files.",
+    "entries": [
+      {
+        "slug": "document-excerpt",
+        "page": "https://www.everestchris.com/components/document-excerpt",
+        "code_url": "https://ai-component-library-dun.vercel.app/code/document-excerpt.html.txt?v=cf15861b00ca",
+        "project_url": "https://ai-component-library-dun.vercel.app/projects/document-excerpt.zip?v=9e3ec0d886f6",
+        "code_sha256": "cf15861b00cadcc46af2b31f75c7103d93e537d88d3975aa64961295594ae7dc",
+        "code_lines": 538
+      },
+      {
+        "slug": "screen-zoom",
+        "page": "https://www.everestchris.com/components/screen-zoom",
+        "code_url": "https://ai-component-library-dun.vercel.app/code/screen-zoom.html.txt?v=e5d5c87051f9",
+        "project_url": "https://ai-component-library-dun.vercel.app/projects/screen-zoom.zip?v=25c67d984f01",
+        "code_sha256": "e5d5c87051f95c7d2e759ae5aa3e42481ea8a372dfda79ebe2b94c1e18facfa2",
+        "code_lines": 879
+      },
+      {
+        "slug": "before-after",
+        "page": "https://www.everestchris.com/components/before-after",
+        "code_url": "https://ai-component-library-dun.vercel.app/code/before-after.html.txt?v=c1a683e499d6",
+        "project_url": "https://ai-component-library-dun.vercel.app/projects/before-after.zip?v=a49ba5372391",
+        "code_sha256": "c1a683e499d6a55748af9634a2ed96180a886f549e38327f2f4332a591b496b2",
+        "code_lines": 866
+      },
+      {
+        "slug": "name-lower-third",
+        "page": "https://www.everestchris.com/components/name-lower-third",
+        "code_url": "https://ai-component-library-dun.vercel.app/code/name-lower-third.html.txt?v=2accaad52c02",
+        "project_url": "https://ai-component-library-dun.vercel.app/projects/name-lower-third.zip?v=88244c106ae4",
+        "code_sha256": "2accaad52c0268f59e32552512355a83e0c50e3bd2ce471ba7dc73f56cd8db65",
+        "code_lines": 310
+      },
+      {
+        "slug": "framed-broll",
+        "page": "https://www.everestchris.com/components/framed-broll",
+        "code_url": "https://ai-component-library-dun.vercel.app/code/framed-broll.html.txt?v=80a6accb02a2",
+        "project_url": "https://ai-component-library-dun.vercel.app/projects/framed-broll.zip?v=6e0b2ce1cd4b",
+        "code_sha256": "80a6accb02a21a9ca3c0f7f7da32c6e46e4c2b01a899148d52e0931f7cc96579",
+        "code_lines": 1050
+      }
+    ],
+    "indexed_families": 69,
+    "indexed_variants": 207,
+    "code_inspected_entries": 5,
+    "local_catalogue": "everest-chris-catalogue.md",
+    "machine_readable_catalogue": "everest-chris-catalogue.json",
+    "catalogue_index_sha256": "d68c4b5dd859d91de59d58c89d4743bd41a4a14e0d2f45a7674ba4360f20c749",
+    "catalogue_sha256": "bbe5af686591bb67398289601dcb0c83c5b95d637d52a619e46ef5935b889017"
+  },
+  "review": "Complete structural inventory of Motion Prompt English data. All 424 Melies detail pages opened in browser-harness and their eight text sections read from rendered DOM; concise source-based summaries authored for use, direction and inspection. No provider generation tests, video playback review, film-citation verification or visual validation of every code demo. Local technique-note prompts remain original Taketwo examples.",
+  "upstream_file_hashes": {
+    "motion-prompt/prompts/001.txt": {
+      "upstream_path": "api/v1/en/p/001.txt",
+      "sha256": "2096c94110744dedf106ecb3abb6175216a10237aac052fc2bcbf989d00880bc"
+    },
+    "motion-prompt/prompts/002.txt": {
+      "upstream_path": "api/v1/en/p/002.txt",
+      "sha256": "9d2cab9dfd2f5b6966d6063c9f5bfe2da34578ce5a8c5e5312dc9ef4a22a5912"
+    },
+    "motion-prompt/prompts/003.txt": {
+      "upstream_path": "api/v1/en/p/003.txt",
+      "sha256": "aaba9c63663bcc7f72f831b63e5d36707cef88f6b3b4b6b37f7006bf0b06de80"
+    },
+    "motion-prompt/prompts/004.txt": {
+      "upstream_path": "api/v1/en/p/004.txt",
+      "sha256": "2e5ff0b65f6ce3bb146425901baecbb166d0850bca3b4cb7db654f92a0e6cd25"
+    },
+    "motion-prompt/prompts/005.txt": {
+      "upstream_path": "api/v1/en/p/005.txt",
+      "sha256": "29568a301b54c17e158d5ee379a54f3572077003a1ce87cc587e279a3934c893"
+    },
+    "motion-prompt/prompts/006.txt": {
+      "upstream_path": "api/v1/en/p/006.txt",
+      "sha256": "a02f8a533ed87441befd238bb4a0db53be8792fee93b830ac20538eb2a55d6b6"
+    },
+    "motion-prompt/prompts/007.txt": {
+      "upstream_path": "api/v1/en/p/007.txt",
+      "sha256": "2b6b51a6c28bb8d06adc1c41849eaa075e648ee1de7552339d9cbf0f9a537b2c"
+    },
+    "motion-prompt/prompts/008.txt": {
+      "upstream_path": "api/v1/en/p/008.txt",
+      "sha256": "d1f0731d5581945a0406f39b9d586edaf44f52ef320063162e426c006f91652c"
+    },
+    "motion-prompt/prompts/009.txt": {
+      "upstream_path": "api/v1/en/p/009.txt",
+      "sha256": "fd3b214aff9a4758652ff3e146d4913c48860d653de45b16b1647654b741bd9c"
+    },
+    "motion-prompt/prompts/010.txt": {
+      "upstream_path": "api/v1/en/p/010.txt",
+      "sha256": "d1b6be874b14e163208b3ab651d1b582c0d03723c309a0b263fe52fb69217754"
+    },
+    "motion-prompt/prompts/011.txt": {
+      "upstream_path": "api/v1/en/p/011.txt",
+      "sha256": "835df0f60e5f4e434bff6477734999e198e82282951861b0cfdd2e0d9ede5a97"
+    },
+    "motion-prompt/prompts/012.txt": {
+      "upstream_path": "api/v1/en/p/012.txt",
+      "sha256": "6fa79e16416e7486ebc4d8f3fd0e8f1317e23b99aa9de56d3370e68a6b9177e6"
+    },
+    "motion-prompt/prompts/013.txt": {
+      "upstream_path": "api/v1/en/p/013.txt",
+      "sha256": "e214fee3109bf6b2789cedd61a3dac986cff5e03130f6b8bb79537e8edd2cebe"
+    },
+    "motion-prompt/prompts/014.txt": {
+      "upstream_path": "api/v1/en/p/014.txt",
+      "sha256": "a76447b03de9daac506f0303a2a4c29f6e0e7b71c81b5410e2c3aead5d0694ff"
+    },
+    "motion-prompt/prompts/015.txt": {
+      "upstream_path": "api/v1/en/p/015.txt",
+      "sha256": "ab14330afa30acd0e7172b95109c9683bccfcb3a015b196c2638145fa09efe6a"
+    },
+    "motion-prompt/prompts/016.txt": {
+      "upstream_path": "api/v1/en/p/016.txt",
+      "sha256": "eb3c6625f5e59c9fc75572a6c89f65798a388ea571062ad3fc9c235f97cfbf2a"
+    },
+    "motion-prompt/prompts/017.txt": {
+      "upstream_path": "api/v1/en/p/017.txt",
+      "sha256": "c1d48844b8a7294e50576ac8a23d5dad9b5043dfb283fa5fd07f367d07989235"
+    },
+    "motion-prompt/prompts/018.txt": {
+      "upstream_path": "api/v1/en/p/018.txt",
+      "sha256": "a4ad17c27812448743c9ac19bb66b41679de0afce0252abbbb7df54f1a0adb3f"
+    },
+    "motion-prompt/prompts/019.txt": {
+      "upstream_path": "api/v1/en/p/019.txt",
+      "sha256": "286d4ddace2a249564880a157aaf437528d5cdbddb956b7d7ce364ae3577035e"
+    },
+    "motion-prompt/prompts/020.txt": {
+      "upstream_path": "api/v1/en/p/020.txt",
+      "sha256": "a7cd788777617fdae3dfa87536847c212eaf55134409508ce3f1874fdf063cd1"
+    },
+    "motion-prompt/prompts/021.txt": {
+      "upstream_path": "api/v1/en/p/021.txt",
+      "sha256": "ddeb4e96cd7d7481aa44e1058e1eb763f9b4976b6ec532a2afd92f5d28f8218b"
+    },
+    "motion-prompt/prompts/022.txt": {
+      "upstream_path": "api/v1/en/p/022.txt",
+      "sha256": "8083649541c3fffab8a3fc867ad924c616cb6a252159d00ac472008c9f2f2bbc"
+    },
+    "motion-prompt/prompts/023.txt": {
+      "upstream_path": "api/v1/en/p/023.txt",
+      "sha256": "1f8b3fc74dfe700d4d93b8d96ae2a1b98d6475a2081c44b273c1d78b39419a04"
+    },
+    "motion-prompt/prompts/024.txt": {
+      "upstream_path": "api/v1/en/p/024.txt",
+      "sha256": "645e4e16d5a0c20c8c1539959033815be428f6d1b66724dcb6d833e76db2505d"
+    },
+    "motion-prompt/prompts/025.txt": {
+      "upstream_path": "api/v1/en/p/025.txt",
+      "sha256": "44906f978e05e838dd1ab0a6b619ac064b0baad0d55bb8c2d22d2822379a0fd0"
+    },
+    "motion-prompt/prompts/026.txt": {
+      "upstream_path": "api/v1/en/p/026.txt",
+      "sha256": "c9d74ad723a5a680a400807135f142bf5c9c8c265170a78eb96199200915cab8"
+    },
+    "motion-prompt/prompts/027.txt": {
+      "upstream_path": "api/v1/en/p/027.txt",
+      "sha256": "7351d8596a89eba05a37a6f92d68e298b74f64bedc282492dff9450ca45fba3e"
+    },
+    "motion-prompt/prompts/028.txt": {
+      "upstream_path": "api/v1/en/p/028.txt",
+      "sha256": "d0d29f07de1bfe66c8e8b5204bb0f80ded2a272eafa27b6b1f5f6a5423b7e62e"
+    },
+    "motion-prompt/prompts/029.txt": {
+      "upstream_path": "api/v1/en/p/029.txt",
+      "sha256": "cfc0a2bd1e2f517a03406b5a36efb2ad073d709b566a66d62595ca2ba29231f5"
+    },
+    "motion-prompt/prompts/030.txt": {
+      "upstream_path": "api/v1/en/p/030.txt",
+      "sha256": "1535dc44f47f2f68e48370b3b9118237945cb28772b5d284c20347c9868eaab7"
+    },
+    "motion-prompt/prompts/031.txt": {
+      "upstream_path": "api/v1/en/p/031.txt",
+      "sha256": "6302909f42c5c5acad04a138befaa125ec9b35dc983c6f2c0953acbe70bcc10a"
+    },
+    "motion-prompt/prompts/032.txt": {
+      "upstream_path": "api/v1/en/p/032.txt",
+      "sha256": "ff11779b1d2483a9e8dc77aa69237d63035b3e053309af88103505ba2d0c3e83"
+    },
+    "motion-prompt/prompts/033.txt": {
+      "upstream_path": "api/v1/en/p/033.txt",
+      "sha256": "92f126b2519dea8f4748a58adc14fe05234fe228b11f5fc7a6d6dc51c9b7d531"
+    },
+    "motion-prompt/prompts/034.txt": {
+      "upstream_path": "api/v1/en/p/034.txt",
+      "sha256": "0012221f7f432c9d353edc2d0596b09dbb2180d145e39957282cd470e9fad1be"
+    },
+    "motion-prompt/prompts/035.txt": {
+      "upstream_path": "api/v1/en/p/035.txt",
+      "sha256": "c44758ee66df76d87609e8696d23bc09445c87b44e29e236edc383afad24ac16"
+    },
+    "motion-prompt/prompts/036.txt": {
+      "upstream_path": "api/v1/en/p/036.txt",
+      "sha256": "26977b0ef92dc1fd7cf10072aa047ea9a449c71d16eead0d81186a0e52c12307"
+    },
+    "motion-prompt/prompts/037.txt": {
+      "upstream_path": "api/v1/en/p/037.txt",
+      "sha256": "c95b510c8cfded41d8a2e96870ad82348d0473c4ba8eabc07d525b60cd6e7201"
+    },
+    "motion-prompt/prompts/038.txt": {
+      "upstream_path": "api/v1/en/p/038.txt",
+      "sha256": "d52263f57e7359e918cf3f32e0de44f12805a4dab629835821b778a8cc3b9509"
+    },
+    "motion-prompt/prompts/039.txt": {
+      "upstream_path": "api/v1/en/p/039.txt",
+      "sha256": "d1e09a71c022c8c603df8f062c27ad7e26c4f8f53a969929124c444328a4db27"
+    },
+    "motion-prompt/prompts/040.txt": {
+      "upstream_path": "api/v1/en/p/040.txt",
+      "sha256": "e97a4d4cf09161960808f10e7c8427e037ceb6b7f251cb5b6dc4246abcdfe214"
+    },
+    "motion-prompt/prompts/041.txt": {
+      "upstream_path": "api/v1/en/p/041.txt",
+      "sha256": "b96026ddb248108ec7e895f64d771bf8ff5c71e8d48ab0576df937c43e3b45a6"
+    },
+    "motion-prompt/prompts/042.txt": {
+      "upstream_path": "api/v1/en/p/042.txt",
+      "sha256": "24cad705b12e65ff8ee75798de216a6816b70d5406354d2f523a00159505e101"
+    },
+    "motion-prompt/prompts/043.txt": {
+      "upstream_path": "api/v1/en/p/043.txt",
+      "sha256": "8bd5eb52015d1957bd557deccf2d12023dbeb427c7c9b3a0ec4ae7257fcf7fe2"
+    },
+    "motion-prompt/prompts/044.txt": {
+      "upstream_path": "api/v1/en/p/044.txt",
+      "sha256": "4c639a0a160bfb2e7a14a6fce665713a053575725da0f0f833c198c62ef5228f"
+    },
+    "motion-prompt/prompts/045.txt": {
+      "upstream_path": "api/v1/en/p/045.txt",
+      "sha256": "b09ae4b9a5c99e63d3bab31c3987b02ef21834296cecb31c3ee355cd8cf79294"
+    },
+    "motion-prompt/prompts/046.txt": {
+      "upstream_path": "api/v1/en/p/046.txt",
+      "sha256": "cdeaba472856e43d31cf25f78bcc749080b868ec350ed355bb930172aee11a48"
+    },
+    "motion-prompt/prompts/047.txt": {
+      "upstream_path": "api/v1/en/p/047.txt",
+      "sha256": "eac797f286c699c358ffac82f8dda45161eea609c2a48485f66bb6c0dce5d948"
+    },
+    "motion-prompt/prompts/048.txt": {
+      "upstream_path": "api/v1/en/p/048.txt",
+      "sha256": "ffe94598ecf79dc414fbe2765324325ce42f816586f7430c3dbd8b87afc0b069"
+    },
+    "motion-prompt/prompts/049.txt": {
+      "upstream_path": "api/v1/en/p/049.txt",
+      "sha256": "650efb507f7a3be660e32c6011c95dfb4f2a7d50246870a86bd7279389c3d882"
+    },
+    "motion-prompt/prompts/050.txt": {
+      "upstream_path": "api/v1/en/p/050.txt",
+      "sha256": "05e29662d618c9d2df60c03cab9121c8f24d567a73a1ac037dd3457cd7c77700"
+    },
+    "motion-prompt/prompts/051.txt": {
+      "upstream_path": "api/v1/en/p/051.txt",
+      "sha256": "474c4f14186cc13b43ec28f99d09da7bd7da6db91028b446878fc48ffd04bb2f"
+    },
+    "motion-prompt/prompts/052.txt": {
+      "upstream_path": "api/v1/en/p/052.txt",
+      "sha256": "d37a2c9b7e42dd8edcc346e3f3b9515a4fa651777c56a6afa0296ad1dea105c9"
+    },
+    "motion-prompt/prompts/053.txt": {
+      "upstream_path": "api/v1/en/p/053.txt",
+      "sha256": "91af206e70f0ac72997d25ffbdc1f1d12606c625294344cc6151d585917af325"
+    },
+    "motion-prompt/prompts/054.txt": {
+      "upstream_path": "api/v1/en/p/054.txt",
+      "sha256": "64ff3825d46c77f1f9a69f1275b453a580caed8ab93f96317ee99eb8076bd62a"
+    },
+    "motion-prompt/prompts/055.txt": {
+      "upstream_path": "api/v1/en/p/055.txt",
+      "sha256": "1b9105a1af131fee891692f523d1323aaa5b7cc43ed470d92d5ec11b340d9e52"
+    },
+    "motion-prompt/prompts/056.txt": {
+      "upstream_path": "api/v1/en/p/056.txt",
+      "sha256": "16b91e9e4074b5aeab80cfd2586aac2bc16ad59a2d0ee2f230bd0851dac0b510"
+    },
+    "motion-prompt/prompts/057.txt": {
+      "upstream_path": "api/v1/en/p/057.txt",
+      "sha256": "1ca74775437ba01bcba2e3067cf6891bc652487ef7d6bce060e67e5aaf5de717"
+    },
+    "motion-prompt/prompts/058.txt": {
+      "upstream_path": "api/v1/en/p/058.txt",
+      "sha256": "b7e6f1bfd6a063d9109e6b05f5a13d8c28b6f85eae0522cd39480272eeffc309"
+    },
+    "motion-prompt/prompts/059.txt": {
+      "upstream_path": "api/v1/en/p/059.txt",
+      "sha256": "3299d97d13700f64b729db0edc015a776b6fc24687f156fd73fc814c50a1ad3c"
+    },
+    "motion-prompt/prompts/060.txt": {
+      "upstream_path": "api/v1/en/p/060.txt",
+      "sha256": "27c8b995cbc5f1de832a909819224131ee027f1fd3cd87e4767bba178984c683"
+    },
+    "motion-prompt/prompts/061.txt": {
+      "upstream_path": "api/v1/en/p/061.txt",
+      "sha256": "1791a5458238a8b1ac0feea1972253eba9d7d269c58b536a12e28e0ed026ef04"
+    },
+    "motion-prompt/prompts/062.txt": {
+      "upstream_path": "api/v1/en/p/062.txt",
+      "sha256": "225451428739ab22f955efdc1dd91aa02ebc44045ae49c30f29967c872d6e9bb"
+    },
+    "motion-prompt/prompts/063.txt": {
+      "upstream_path": "api/v1/en/p/063.txt",
+      "sha256": "c24da88be8222aa72922d6939d76437f302910c66cc8112663d1a20f2547a7e7"
+    },
+    "motion-prompt/prompts/064.txt": {
+      "upstream_path": "api/v1/en/p/064.txt",
+      "sha256": "78d9da298c4f670c4c3ea29fc6062d548ca2ef51e5fffce253a7f487817e4085"
+    },
+    "motion-prompt/prompts/065.txt": {
+      "upstream_path": "api/v1/en/p/065.txt",
+      "sha256": "8e18e090b96dcb014b966bd3cacc78ea1c078d7145b318010c955cd1a884b32b"
+    },
+    "motion-prompt/prompts/066.txt": {
+      "upstream_path": "api/v1/en/p/066.txt",
+      "sha256": "8eee5f4e68678f5b2836266a322bb13c49e6e07fa4d7026b5e8bdbe1a20ed6e6"
+    },
+    "motion-prompt/prompts/067.txt": {
+      "upstream_path": "api/v1/en/p/067.txt",
+      "sha256": "5361d0251045e80aa398e4421476e627da941242cfb5b93467cd486f09ee301a"
+    },
+    "motion-prompt/prompts/068.txt": {
+      "upstream_path": "api/v1/en/p/068.txt",
+      "sha256": "37384d1a3e3c14316b877343973c08478c80810d832119a3575f41ad1d8aff8a"
+    },
+    "motion-prompt/prompts/069.txt": {
+      "upstream_path": "api/v1/en/p/069.txt",
+      "sha256": "c3bc536b462f4b7c1533a67cab7ac0c5f3c1539efe1a8a562c9a82b15eeb4dd5"
+    },
+    "motion-prompt/prompts/070.txt": {
+      "upstream_path": "api/v1/en/p/070.txt",
+      "sha256": "fbc98e1e7102f5a4ed7e141fb579ee4484bc0bab10daae93972d4e6956a47731"
+    },
+    "motion-prompt/prompts/071.txt": {
+      "upstream_path": "api/v1/en/p/071.txt",
+      "sha256": "51efa2f8b20fb3106a709a7a6ca979248017db12277905d573a905fe9e1f04b1"
+    },
+    "motion-prompt/prompts/072.txt": {
+      "upstream_path": "api/v1/en/p/072.txt",
+      "sha256": "f3f3be9d89b139d5ee9e2eb623beeb64848b5e9b0a1bfcca3caa2890b2dc6203"
+    },
+    "motion-prompt/prompts/073.txt": {
+      "upstream_path": "api/v1/en/p/073.txt",
+      "sha256": "4c0ee695e09bafa9aa9b7c9d1137beaae927a2746742d863e59750e2c33d6001"
+    },
+    "motion-prompt/prompts/074.txt": {
+      "upstream_path": "api/v1/en/p/074.txt",
+      "sha256": "caae68a5f9d584bd80b828f77ef39e5ef92e2df3a7692a9f35f72c0bb2cb6916"
+    },
+    "motion-prompt/prompts/075.txt": {
+      "upstream_path": "api/v1/en/p/075.txt",
+      "sha256": "f172c51e7a1c150eb3a5f64cb21605e85a452a22ac67debd854d46194cac1cc6"
+    },
+    "motion-prompt/prompts/076.txt": {
+      "upstream_path": "api/v1/en/p/076.txt",
+      "sha256": "92d90fc7632e161f09678b740687d55ee3f0daf09ecca3629dd3530c56f61c8b"
+    },
+    "motion-prompt/prompts/077.txt": {
+      "upstream_path": "api/v1/en/p/077.txt",
+      "sha256": "30c60d8cad093ef6208c6a7981135933d4bae7949b1212c60ba7755a9c734873"
+    },
+    "motion-prompt/prompts/078.txt": {
+      "upstream_path": "api/v1/en/p/078.txt",
+      "sha256": "560bf4d4431df3528784acdea43a077867a997665fc2711ab6d2ddc7cf792548"
+    },
+    "motion-prompt/prompts/079.txt": {
+      "upstream_path": "api/v1/en/p/079.txt",
+      "sha256": "5c2d9fd148cc4d7775e2e48f31651b3535743b46d2100b9ffc26e229662006a6"
+    },
+    "motion-prompt/prompts/080.txt": {
+      "upstream_path": "api/v1/en/p/080.txt",
+      "sha256": "9f56345486af9275b002fd8bf17ab8e22d50a692b497e63dd0c627f138f261e2"
+    },
+    "motion-prompt/prompts/081.txt": {
+      "upstream_path": "api/v1/en/p/081.txt",
+      "sha256": "d2143b887bc3622acbce0857d3fcb23f1a44e2c53cc6a9ea65a3b0104302dc85"
+    },
+    "motion-prompt/prompts/082.txt": {
+      "upstream_path": "api/v1/en/p/082.txt",
+      "sha256": "cefd83ab567ab5a47c1e5733a88756471c9eea0acdcbaf393e50ddb6f5b62395"
+    },
+    "motion-prompt/prompts/083.txt": {
+      "upstream_path": "api/v1/en/p/083.txt",
+      "sha256": "221b1ee7a3a0cae5d0452f1db2c386769b7606d4107cf21129952a39ab7d88b6"
+    },
+    "motion-prompt/prompts/084.txt": {
+      "upstream_path": "api/v1/en/p/084.txt",
+      "sha256": "dc3bd681b0a23c453df0173b2a94693d5e1d177f14009ea69fb704147477ee7e"
+    },
+    "motion-prompt/prompts/085.txt": {
+      "upstream_path": "api/v1/en/p/085.txt",
+      "sha256": "f2277607ec168b0933a528aac6884bf4fd512d0487820641fe06fd3357ca4af3"
+    },
+    "motion-prompt/prompts/086.txt": {
+      "upstream_path": "api/v1/en/p/086.txt",
+      "sha256": "510a7fa66eeee6f16143f833be768b8d6abcda51d82a7f936aaa08a870091acb"
+    },
+    "motion-prompt/prompts/087.txt": {
+      "upstream_path": "api/v1/en/p/087.txt",
+      "sha256": "71055288e617eacd7bebd82d3e5ddcac1e3dad0ba7a6ddee649612ff841ffc47"
+    },
+    "motion-prompt/prompts/088.txt": {
+      "upstream_path": "api/v1/en/p/088.txt",
+      "sha256": "a15871a7914209be184c8a37b31909de0fd045624eadc6338a3b97ca0ef76199"
+    },
+    "motion-prompt/prompts/089.txt": {
+      "upstream_path": "api/v1/en/p/089.txt",
+      "sha256": "430da200c972117eb8d01558e44d75f6b88b6aa43929aeae67f3b63f42877d63"
+    },
+    "motion-prompt/prompts/090.txt": {
+      "upstream_path": "api/v1/en/p/090.txt",
+      "sha256": "19180157e1bdd750b2653186275bcabe683765527f75077741e900c2f003e045"
+    },
+    "motion-prompt/prompts/091.txt": {
+      "upstream_path": "api/v1/en/p/091.txt",
+      "sha256": "41eaf22b4cc9f8386f8330e4f06a95a546c516981c0ac588c58a1ccc4ddcd497"
+    },
+    "motion-prompt/prompts/092.txt": {
+      "upstream_path": "api/v1/en/p/092.txt",
+      "sha256": "95b0c6a79b738ea5879a2fd48bb7ef740f131d89575bdbf2dcc47cc0c83d0456"
+    },
+    "motion-prompt/prompts/093.txt": {
+      "upstream_path": "api/v1/en/p/093.txt",
+      "sha256": "389ac20ade4b68117aca3ac35a68a89e92fc258b4c91ae29d049f2040f5582bf"
+    },
+    "motion-prompt/prompts/094.txt": {
+      "upstream_path": "api/v1/en/p/094.txt",
+      "sha256": "f0eb5b1a9812a1d8364bb954068a157a822484d573026c16ca684460aacb5f3d"
+    },
+    "motion-prompt/prompts/095.txt": {
+      "upstream_path": "api/v1/en/p/095.txt",
+      "sha256": "b788712d5221c62c6a6d8fdf8303d058ce05708d52cb8a7839a578ec70475f8d"
+    },
+    "motion-prompt/prompts/096.txt": {
+      "upstream_path": "api/v1/en/p/096.txt",
+      "sha256": "5c373985e99684ab7ed92ace866a134245ce73fb678c90407ab959e361ace357"
+    },
+    "motion-prompt/prompts/097.txt": {
+      "upstream_path": "api/v1/en/p/097.txt",
+      "sha256": "ba1f4d1e71e8c0ebaeee969a4c0d50e98447db0174e37b96c02e1d7839a93e89"
+    },
+    "motion-prompt/prompts/098.txt": {
+      "upstream_path": "api/v1/en/p/098.txt",
+      "sha256": "8d81cc89825122e4b3ac6d5cf8526dfb6e92ed52ede1602582060d5a139a3c98"
+    },
+    "motion-prompt/prompts/099.txt": {
+      "upstream_path": "api/v1/en/p/099.txt",
+      "sha256": "346f5701a55bbbf0826dba2e74d09c387da868bc260bbbe47f3050f524bcb3cf"
+    },
+    "motion-prompt/prompts/100.txt": {
+      "upstream_path": "api/v1/en/p/100.txt",
+      "sha256": "7b78800f7a8273155deb3ad4b0e573308744cbb0ff488749d6e74f452453ea31"
+    },
+    "motion-prompt/prompts/101.txt": {
+      "upstream_path": "api/v1/en/p/101.txt",
+      "sha256": "62f52cfd3f425cc049c56066272fed402a05390699f866b9dbdc0b58e60cd81c"
+    },
+    "motion-prompt/prompts/102.txt": {
+      "upstream_path": "api/v1/en/p/102.txt",
+      "sha256": "0ede15b7ee2afd8bd200b4048452e79d3fce909e1105e75284d6f0a0578fcc2b"
+    },
+    "motion-prompt/prompts/103.txt": {
+      "upstream_path": "api/v1/en/p/103.txt",
+      "sha256": "b7beb996b320e90b2e365c9fe813173f71e7259175e10ea19ab1837ac705dca6"
+    },
+    "motion-prompt/prompts/104.txt": {
+      "upstream_path": "api/v1/en/p/104.txt",
+      "sha256": "ef866347301abc8a58c8b19f38afa533d5e1be904d4c59d07255534eff24bf4b"
+    },
+    "motion-prompt/prompts/105.txt": {
+      "upstream_path": "api/v1/en/p/105.txt",
+      "sha256": "d582acd0203ccd75d4b5b3ab5861adbbaf55464ae034e072844622ff84c854af"
+    },
+    "motion-prompt/prompts/106.txt": {
+      "upstream_path": "api/v1/en/p/106.txt",
+      "sha256": "24ebe100bd4bb369c346c47c31d62331c9c12adb53c88011d559a236ec7e40da"
+    },
+    "motion-prompt/prompts/107.txt": {
+      "upstream_path": "api/v1/en/p/107.txt",
+      "sha256": "b663ce3c902cfb28a3e44045c9334df35edd7f4edd9c52e69483f105b5fe6e48"
+    },
+    "motion-prompt/prompts/108.txt": {
+      "upstream_path": "api/v1/en/p/108.txt",
+      "sha256": "dbb20873439cf5c0b5c94120dabfc7402285954037fb16ec3421eddb4d3d2d8a"
+    },
+    "motion-prompt/prompts/109.txt": {
+      "upstream_path": "api/v1/en/p/109.txt",
+      "sha256": "4b7a89402a9170772413f91bbca7f3d64d6c853f58f50c5ba3779e6bb3a7aeb1"
+    },
+    "motion-prompt/prompts/110.txt": {
+      "upstream_path": "api/v1/en/p/110.txt",
+      "sha256": "a087787f2b0623199661030fce7ecc0ff774334ac140a3650ed799337854eef3"
+    },
+    "motion-prompt/prompts/111.txt": {
+      "upstream_path": "api/v1/en/p/111.txt",
+      "sha256": "ae0f3baec6ce4c4460ba3823b05a51cd51180b283982ad7f648e1b91766adcc3"
+    },
+    "motion-prompt/prompts/112.txt": {
+      "upstream_path": "api/v1/en/p/112.txt",
+      "sha256": "4c7664209c62db69559389472d41c701f21cc40e9fb08e134d8faa400d82ffe4"
+    },
+    "motion-prompt/prompts/113.txt": {
+      "upstream_path": "api/v1/en/p/113.txt",
+      "sha256": "69a0dd320b9a5427bbc7da0ee64693c55e5742eb8a34b8f5114305a22055fbc2"
+    },
+    "motion-prompt/prompts/114.txt": {
+      "upstream_path": "api/v1/en/p/114.txt",
+      "sha256": "9fe0408156b65d7fe8678faafcb48dbb698569ba5ce2729b200c4e88d1040969"
+    },
+    "motion-prompt/prompts/115.txt": {
+      "upstream_path": "api/v1/en/p/115.txt",
+      "sha256": "e92e81f9226d2ee549e303a944d836b44b49c1c6c73e177c3bdfe9bc1f46be7c"
+    },
+    "motion-prompt/prompts/116.txt": {
+      "upstream_path": "api/v1/en/p/116.txt",
+      "sha256": "35fe5250073dba07b615abc716e463c010386de94dc3e3c957ea55e5699ccedb"
+    },
+    "motion-prompt/prompts/117.txt": {
+      "upstream_path": "api/v1/en/p/117.txt",
+      "sha256": "2a17dc0b8b6a30c56bd34f073e39c27dd08cb78e00ec1025b6606283eee2a307"
+    },
+    "motion-prompt/prompts/118.txt": {
+      "upstream_path": "api/v1/en/p/118.txt",
+      "sha256": "e91f13ff00e944350cce667c7495efd6a084a026905a85369c107f459e0c87e3"
+    },
+    "motion-prompt/prompts/119.txt": {
+      "upstream_path": "api/v1/en/p/119.txt",
+      "sha256": "cde1078fe994565278c0ce9457b73f74c02916063964a341d909d397019d631f"
+    },
+    "motion-prompt/prompts/120.txt": {
+      "upstream_path": "api/v1/en/p/120.txt",
+      "sha256": "9fb8ee8a65e2384fbbfe35384be80f43735df222d20857e3100b0d9a43e531ca"
+    },
+    "motion-prompt/elements/001.txt": {
+      "upstream_path": "api/v1/en/e/001.txt",
+      "sha256": "f77c7f1b04c64e596709f9e883bc69d651a7449bedc57119115aeef524a7acc6"
+    },
+    "motion-prompt/elements/002.txt": {
+      "upstream_path": "api/v1/en/e/002.txt",
+      "sha256": "02d9779ae293a335a8ac0eecba778dbd8ba32e47bfe182a56fa0c0d4f77a7989"
+    },
+    "motion-prompt/elements/003.txt": {
+      "upstream_path": "api/v1/en/e/003.txt",
+      "sha256": "41cbe49fb9ef77e616115da06521306ce3e70dc8d399ff3205621424fbc11a16"
+    },
+    "motion-prompt/elements/004.txt": {
+      "upstream_path": "api/v1/en/e/004.txt",
+      "sha256": "622189bf7949520235ef572e5cb3342b6e9b2dddad8fabe3061efb487e6ba814"
+    },
+    "motion-prompt/elements/005.txt": {
+      "upstream_path": "api/v1/en/e/005.txt",
+      "sha256": "fceacf047d96eada372ce7101acef630391cb5206643806a5b253a961ace203f"
+    },
+    "motion-prompt/elements/006.txt": {
+      "upstream_path": "api/v1/en/e/006.txt",
+      "sha256": "b0a3132f52ba536db8985e392fa7d87e54bf24d7cfeb01fdfead17a7b2890d6d"
+    },
+    "motion-prompt/elements/007.txt": {
+      "upstream_path": "api/v1/en/e/007.txt",
+      "sha256": "ba7fa379a5cbc5ce980110896cbf871638e5cdbc292fa7c67514fff6ad4da670"
+    },
+    "motion-prompt/elements/008.txt": {
+      "upstream_path": "api/v1/en/e/008.txt",
+      "sha256": "47fe2fca79a4ccf57a1e3221cbe3c4f15446934b282a971b1a92bd14b1571a68"
+    },
+    "motion-prompt/elements/009.txt": {
+      "upstream_path": "api/v1/en/e/009.txt",
+      "sha256": "421e692d4234935742c1b305d04bddcea93230af5f6ced07dabf09d3c4c34a58"
+    },
+    "motion-prompt/elements/010.txt": {
+      "upstream_path": "api/v1/en/e/010.txt",
+      "sha256": "5d18547fedf48620e8a3128cb098b9f178284cd215e0fb6c5568cd75bbd21d37"
+    },
+    "motion-prompt/elements/011.txt": {
+      "upstream_path": "api/v1/en/e/011.txt",
+      "sha256": "f54ea8367c3489741ec996f96ee5a2384130d3bf02a100082eb95783a00e64f1"
+    },
+    "motion-prompt/elements/012.txt": {
+      "upstream_path": "api/v1/en/e/012.txt",
+      "sha256": "4e1928b938391b11281eba148cf2deac4738407806857faed9506b6eafdb4235"
+    },
+    "motion-prompt/elements/013.txt": {
+      "upstream_path": "api/v1/en/e/013.txt",
+      "sha256": "537c36008ea63dda682371edd76d27abfd1d7f922c6e97bac9c2d45fc1d5af50"
+    },
+    "motion-prompt/elements/014.txt": {
+      "upstream_path": "api/v1/en/e/014.txt",
+      "sha256": "1d2f62d68e26cb9c4a569e86b1dd91e7a4b410896fc585247af0b9d81318e86c"
+    },
+    "motion-prompt/elements/015.txt": {
+      "upstream_path": "api/v1/en/e/015.txt",
+      "sha256": "df7b2ee8c677dd9e0b422068b455def38a0d6f151b1922d066926e0872d523cd"
+    },
+    "motion-prompt/elements/016.txt": {
+      "upstream_path": "api/v1/en/e/016.txt",
+      "sha256": "961095bf26d8f1b7e03058fd46795ef1495c90ccdfd044e145f548a2d2c30348"
+    },
+    "motion-prompt/elements/017.txt": {
+      "upstream_path": "api/v1/en/e/017.txt",
+      "sha256": "55302b6f9548327a712661544af5605aac0d19c809c4cd8aaa06df9492498232"
+    },
+    "motion-prompt/elements/018.txt": {
+      "upstream_path": "api/v1/en/e/018.txt",
+      "sha256": "8b6f7be53af91a1b893c66e015dee8cf7db8f06f98515b2ce572562b8017defb"
+    },
+    "motion-prompt/elements/019.txt": {
+      "upstream_path": "api/v1/en/e/019.txt",
+      "sha256": "afaf43b592e6f3ac44e9736465764e950518369aec6e30a1fc32a2e2c8cdcd4b"
+    },
+    "motion-prompt/elements/020.txt": {
+      "upstream_path": "api/v1/en/e/020.txt",
+      "sha256": "b4a4103dcca71e59372bd278da713e3952c3932f4c5afb7b4a34b6842ab5d331"
+    },
+    "motion-prompt/elements/021.txt": {
+      "upstream_path": "api/v1/en/e/021.txt",
+      "sha256": "b4defee855fe5f9e76233f6bc70d67b2d875ad8fb635d918417f82bcb6c3b587"
+    },
+    "motion-prompt/elements/022.txt": {
+      "upstream_path": "api/v1/en/e/022.txt",
+      "sha256": "b38cd5678c3c0ba3127243afcc348ca2b07de9caa75099c71cc39589e781641a"
+    },
+    "motion-prompt/elements/023.txt": {
+      "upstream_path": "api/v1/en/e/023.txt",
+      "sha256": "b423132faceb41986a7ae387b5d7baca8e53ca3f0d25dbf3691dcb342ebbb569"
+    },
+    "motion-prompt/elements/024.txt": {
+      "upstream_path": "api/v1/en/e/024.txt",
+      "sha256": "7b55764e910340c008cc15bd589883f42427ff5ddc0bbdda5353e554071ea109"
+    },
+    "motion-prompt/elements/025.txt": {
+      "upstream_path": "api/v1/en/e/025.txt",
+      "sha256": "64386976fa827068b13c5883ee3d3ec478ade0789f636e638ca8cbeb938fad52"
+    },
+    "motion-prompt/elements/026.txt": {
+      "upstream_path": "api/v1/en/e/026.txt",
+      "sha256": "8bd575b50d5d407600c8fd5082af531e962db616d4d89636be29725a87cc91ba"
+    },
+    "motion-prompt/elements/027.txt": {
+      "upstream_path": "api/v1/en/e/027.txt",
+      "sha256": "ff7f95a40a8a048a81ce2e5f9562191cce80fd6bd76f01f23ef670fb87ef9b43"
+    },
+    "motion-prompt/elements/028.txt": {
+      "upstream_path": "api/v1/en/e/028.txt",
+      "sha256": "447e7ae470e4aa5f15961a72db09b85379dc9828adfb27b2b201eec855edffcb"
+    },
+    "motion-prompt/elements/029.txt": {
+      "upstream_path": "api/v1/en/e/029.txt",
+      "sha256": "5e7d75d46cb219cd9f3a4edb3f547f9a9ab4f5debaba6f37a0b9dd02615cce53"
+    },
+    "motion-prompt/elements/030.txt": {
+      "upstream_path": "api/v1/en/e/030.txt",
+      "sha256": "9032a6add091b0fb6f15b66ec954e44c6e1fd3bdebd9450bee04430b107f1198"
+    },
+    "motion-prompt/elements/031.txt": {
+      "upstream_path": "api/v1/en/e/031.txt",
+      "sha256": "db23903460394bb8c64a83292bf7e5d904013cde0c7a31addeaad1e4818a4c92"
+    },
+    "motion-prompt/elements/032.txt": {
+      "upstream_path": "api/v1/en/e/032.txt",
+      "sha256": "949dc17a34e0c9c2b060f285773f9054e78cc906f10394c3692caa13551a2aee"
+    },
+    "motion-prompt/elements/033.txt": {
+      "upstream_path": "api/v1/en/e/033.txt",
+      "sha256": "89d80a0a7440b861c2417461424143925f5275055db27d8551d8b3e38db15923"
+    },
+    "motion-prompt/elements/034.txt": {
+      "upstream_path": "api/v1/en/e/034.txt",
+      "sha256": "5e0ad80aa21cb6f2dd86a37664a74ff808a367d94f7f92ef5c6ff6bbf756e7e6"
+    },
+    "motion-prompt/elements/035.txt": {
+      "upstream_path": "api/v1/en/e/035.txt",
+      "sha256": "299f14564637ddee4752cedcc41e4c0f3ba1bac909156ca6df42c67bc037da1c"
+    },
+    "motion-prompt/elements/036.txt": {
+      "upstream_path": "api/v1/en/e/036.txt",
+      "sha256": "570edcb3e7de72966b56350514f15b769e2759fd819cee88df279003adac96c6"
+    },
+    "motion-prompt/elements/037.txt": {
+      "upstream_path": "api/v1/en/e/037.txt",
+      "sha256": "3fd0ef78f2c9bb50c97d05a54e68487b609d7cc0974b136c56bb88359622e465"
+    },
+    "motion-prompt/elements/038.txt": {
+      "upstream_path": "api/v1/en/e/038.txt",
+      "sha256": "edb1f74a23d56e1160810a7c5202c157d96720c9503c7caeb967b7d4b28abe9d"
+    },
+    "motion-prompt/elements/039.txt": {
+      "upstream_path": "api/v1/en/e/039.txt",
+      "sha256": "5ba647bb463d2c1e82692347fbdbbe7d56e9509b94b85d9492ccf889caec30e2"
+    },
+    "motion-prompt/elements/040.txt": {
+      "upstream_path": "api/v1/en/e/040.txt",
+      "sha256": "83e604bf9626d1d697c971a4b437d5479a5ab4bd6445b3bd66f59c8fa4b4504f"
+    },
+    "motion-prompt/elements/041.txt": {
+      "upstream_path": "api/v1/en/e/041.txt",
+      "sha256": "d28688ab77e60a4e5f9bd96ad6eaa3d2ec67f1dae45c255f42d430ab19163565"
+    },
+    "motion-prompt/elements/042.txt": {
+      "upstream_path": "api/v1/en/e/042.txt",
+      "sha256": "2dac88dc9c15326bdba82e8ef5aefd4289bd54f09c864e40a32fb3b3ea67cbdb"
+    },
+    "motion-prompt/elements/043.txt": {
+      "upstream_path": "api/v1/en/e/043.txt",
+      "sha256": "2ad34038bd3afee802198bbff2c7f8df875fb71ba89ab7b2151d5bfd5a709e16"
+    },
+    "motion-prompt/elements/044.txt": {
+      "upstream_path": "api/v1/en/e/044.txt",
+      "sha256": "d1b9a411dea5a1660578adc4f683a1dfbefae73f7b51eaa28fa2c1eaa76ca79a"
+    },
+    "motion-prompt/elements/045.txt": {
+      "upstream_path": "api/v1/en/e/045.txt",
+      "sha256": "894cf1034effebf05a2a833784863bd65fea74b7beb34c8e47bf779ecb41f350"
+    },
+    "motion-prompt/elements/046.txt": {
+      "upstream_path": "api/v1/en/e/046.txt",
+      "sha256": "5f4b2ce8822d203c410a5bf4b14181127ae5972cd7c597da71fb2e848524c662"
+    },
+    "motion-prompt/elements/047.txt": {
+      "upstream_path": "api/v1/en/e/047.txt",
+      "sha256": "a60d6a287f13d2112650e2ca0ffd29d851e09163a1b012b8eaa178a6da7dc90d"
+    },
+    "motion-prompt/elements/048.txt": {
+      "upstream_path": "api/v1/en/e/048.txt",
+      "sha256": "9ee27aacf9f75ee084942c5fae6ca4a957be763ef41c08e44b846a544cb594a9"
+    },
+    "motion-prompt/elements/049.txt": {
+      "upstream_path": "api/v1/en/e/049.txt",
+      "sha256": "f5ee0572497bbd4ccde8092880f983488c91fc3faa53d2c810b96289fa358428"
+    },
+    "motion-prompt/elements/050.txt": {
+      "upstream_path": "api/v1/en/e/050.txt",
+      "sha256": "36934891c51c3135f2bcc8d6725fbb02cd570747274f4881d833d734f3d7e9f5"
+    },
+    "motion-prompt/elements/051.txt": {
+      "upstream_path": "api/v1/en/e/051.txt",
+      "sha256": "2776f5b0204ad206dec7640212b8fbe157c152609f0aa04330728ad66a53180f"
+    },
+    "motion-prompt/elements/052.txt": {
+      "upstream_path": "api/v1/en/e/052.txt",
+      "sha256": "e74325653342c86d66391b74ee1ebc9b51f17c2d10f7b02713bd2f9b06428ae8"
+    },
+    "motion-prompt/elements/053.txt": {
+      "upstream_path": "api/v1/en/e/053.txt",
+      "sha256": "3e3012a711a2b08cb1f2031f135e27c74bbf10083f344bc81a30a42ff45ec5f1"
+    },
+    "motion-prompt/elements/054.txt": {
+      "upstream_path": "api/v1/en/e/054.txt",
+      "sha256": "8ac64de1bde28ffb0798f8af609d670b26c7cae897856692a43bddfc0b1f512f"
+    },
+    "motion-prompt/elements/055.txt": {
+      "upstream_path": "api/v1/en/e/055.txt",
+      "sha256": "011f941a37b3aff30567ddcac7a278f9918c908c5c6e549d716a3ac4f3e618fd"
+    },
+    "motion-prompt/elements/056.txt": {
+      "upstream_path": "api/v1/en/e/056.txt",
+      "sha256": "7e893c34050df37945adc6ee8285f3e8d527f0dc652a1aa8ad3b5aebcc438ce6"
+    },
+    "motion-prompt/elements/057.txt": {
+      "upstream_path": "api/v1/en/e/057.txt",
+      "sha256": "e1518599ba750ecd0ebbb344a3370377031cdc6acfac268d828121d458bab31e"
+    },
+    "motion-prompt/elements/058.txt": {
+      "upstream_path": "api/v1/en/e/058.txt",
+      "sha256": "9ec66b19dd0a55dd3aafc9004e3f4aa279407dbfe01fb3f4f635c5cf0ae59d7a"
+    },
+    "motion-prompt/elements/059.txt": {
+      "upstream_path": "api/v1/en/e/059.txt",
+      "sha256": "bb5fbbb38d5c381307509ab34a3f0e9e8416a46a0013ed1d9f3a1799c94c7bf2"
+    },
+    "motion-prompt/elements/060.txt": {
+      "upstream_path": "api/v1/en/e/060.txt",
+      "sha256": "550f811d060c44fa1dc062e10d3636494809c5d90c0520167ee871617b0a2134"
+    },
+    "motion-prompt/elements/061.txt": {
+      "upstream_path": "api/v1/en/e/061.txt",
+      "sha256": "f667cf35b69b8b21fc6234449ba72041c60ed9f90cb9502cef5c599bb9b4c302"
+    },
+    "motion-prompt/elements/062.txt": {
+      "upstream_path": "api/v1/en/e/062.txt",
+      "sha256": "7c8711dd75081222694634f0f791c022ce63c3b69c2fc5856808c698bbd9a45b"
+    },
+    "motion-prompt/elements/063.txt": {
+      "upstream_path": "api/v1/en/e/063.txt",
+      "sha256": "7ddaa368ee7da3da91369f0ae9569abb2515dae92a6ad445b0204c81d37ed400"
+    },
+    "motion-prompt/elements/064.txt": {
+      "upstream_path": "api/v1/en/e/064.txt",
+      "sha256": "bc3553e1256cd46c85d2cf0289995b4eda8c831709f72d9ebc3e88f277a6aabb"
+    },
+    "motion-prompt/elements/065.txt": {
+      "upstream_path": "api/v1/en/e/065.txt",
+      "sha256": "9946bdfeb56303514ec7e38791451b45b704a6863f1541d865de2fe0e2e4d8e4"
+    },
+    "motion-prompt/elements/066.txt": {
+      "upstream_path": "api/v1/en/e/066.txt",
+      "sha256": "ccf302f4f6726519d50aac1774a910a6c30676e6f827a04458c888db4c10e920"
+    },
+    "motion-prompt/elements/067.txt": {
+      "upstream_path": "api/v1/en/e/067.txt",
+      "sha256": "8f31d50c63a7dde5573553744e4bc1cafe79848dd23abc6662bd37b2a9b91cc3"
+    },
+    "motion-prompt/elements/068.txt": {
+      "upstream_path": "api/v1/en/e/068.txt",
+      "sha256": "2a077a4dba743a0fa9c8601cb4e45f700f5651027abc0f546219de96e114b0ef"
+    },
+    "motion-prompt/elements/069.txt": {
+      "upstream_path": "api/v1/en/e/069.txt",
+      "sha256": "25634691490fe678e048c0f1c20d0030877c67910a35aef0e57a6eeba4b4851f"
+    },
+    "motion-prompt/elements/070.txt": {
+      "upstream_path": "api/v1/en/e/070.txt",
+      "sha256": "07e1bfa27e4845bc5a31acb9d38ce625a83142d57132d3b8fe23855068767272"
+    },
+    "motion-prompt/elements/071.txt": {
+      "upstream_path": "api/v1/en/e/071.txt",
+      "sha256": "3a9a6b588e8b6a5503df0bad85cd13c6af5ba5dd30bf80d298cd47739bdadd40"
+    },
+    "motion-prompt/elements/072.txt": {
+      "upstream_path": "api/v1/en/e/072.txt",
+      "sha256": "4bd23fa2fe7abbffd7b0f5fe566a67f495f4f6b2f1cd3feb80f94bc243749525"
+    },
+    "motion-prompt/elements/073.txt": {
+      "upstream_path": "api/v1/en/e/073.txt",
+      "sha256": "754b9c2ab77ce647c96576d6048e930792a572b9cd13b2f05cfc0c7d10964134"
+    },
+    "motion-prompt/elements/074.txt": {
+      "upstream_path": "api/v1/en/e/074.txt",
+      "sha256": "069747652ed510a493d20c2ab7f8c5cdbbf4afb32ff8d4450055a050fbbc4b47"
+    },
+    "motion-prompt/elements/075.txt": {
+      "upstream_path": "api/v1/en/e/075.txt",
+      "sha256": "78e7ba16bd14ad7d0585719bddd8800fd5aa836f69b9d9933ef82f62885a946a"
+    },
+    "motion-prompt/elements/076.txt": {
+      "upstream_path": "api/v1/en/e/076.txt",
+      "sha256": "5763e59c43b3680663050fc02f484fad2f5f7bc9a02abe770ad4d2414de45f85"
+    },
+    "motion-prompt/elements/077.txt": {
+      "upstream_path": "api/v1/en/e/077.txt",
+      "sha256": "57cabb345f400815bdab190deb32f56db79462862d632e346f29ea6c8705794c"
+    },
+    "motion-prompt/elements/078.txt": {
+      "upstream_path": "api/v1/en/e/078.txt",
+      "sha256": "8fdce5a640b4f3346a205c25a0c0a275ad30dc2ac87a3030f75bee03fbe16a7d"
+    },
+    "motion-prompt/elements/079.txt": {
+      "upstream_path": "api/v1/en/e/079.txt",
+      "sha256": "dbae2302165ed19bda55acfa5c5cbb9b5e73e06d281ff6edffbac9bce0732872"
+    },
+    "motion-prompt/elements/080.txt": {
+      "upstream_path": "api/v1/en/e/080.txt",
+      "sha256": "36dd969ae7043c40a88ccdbe0195b236f39151eeacb3679b8ef654996065c4d0"
+    },
+    "motion-prompt/elements/081.txt": {
+      "upstream_path": "api/v1/en/e/081.txt",
+      "sha256": "360cd2e65d3f5b8d9fe227612c0a038bfaed346489d6866c2892e33eb9a99cf7"
+    },
+    "motion-prompt/elements/082.txt": {
+      "upstream_path": "api/v1/en/e/082.txt",
+      "sha256": "b81b389f236ca64f66eeb0aba4e4187d73c5e536107241caabf8698b588ec7bd"
+    },
+    "motion-prompt/elements/083.txt": {
+      "upstream_path": "api/v1/en/e/083.txt",
+      "sha256": "e666b1b5f4a8f66714bc8f6fb366db2a398f7714249a307b72cff362644de85a"
+    },
+    "motion-prompt/elements/084.txt": {
+      "upstream_path": "api/v1/en/e/084.txt",
+      "sha256": "3452601e83e2842adf73720c3f15195b94f61a85e2f3cc2c4309982ea52a7f96"
+    },
+    "motion-prompt/elements/085.txt": {
+      "upstream_path": "api/v1/en/e/085.txt",
+      "sha256": "aad0514b2deeac819483d9ad7b097cc26e62326663aa4952936c5f74b5cff0c1"
+    },
+    "motion-prompt/elements/086.txt": {
+      "upstream_path": "api/v1/en/e/086.txt",
+      "sha256": "ca011e68622291e6b13acb7a768d21ac5e13f5634e1034483bfc63a262e90c68"
+    },
+    "motion-prompt/elements/087.txt": {
+      "upstream_path": "api/v1/en/e/087.txt",
+      "sha256": "6b6c9f25431e7313f311b3964cb1bd103ed2edd19e0d554e1a98d2d5386b8af0"
+    },
+    "motion-prompt/elements/088.txt": {
+      "upstream_path": "api/v1/en/e/088.txt",
+      "sha256": "b6bdd40383cae1a4396558b7fd5cebe0a42c41c9db513edf520a1024b5d30efb"
+    },
+    "motion-prompt/elements/089.txt": {
+      "upstream_path": "api/v1/en/e/089.txt",
+      "sha256": "c1f0eabe38ff9e76e74a91cfb4840fb3f2324e2e5e377b7fb7245a88b283e098"
+    },
+    "motion-prompt/elements/090.txt": {
+      "upstream_path": "api/v1/en/e/090.txt",
+      "sha256": "cb56eed9781c1cc64254fb2faa969c86db5b17daf899adef5345b1b7afd22a35"
+    },
+    "motion-prompt/elements/091.txt": {
+      "upstream_path": "api/v1/en/e/091.txt",
+      "sha256": "98af9095d07848b19c5371f348f786c9fe2e85527a7f42190f0439404d547ced"
+    },
+    "motion-prompt/elements/092.txt": {
+      "upstream_path": "api/v1/en/e/092.txt",
+      "sha256": "236a53ffb481db781d3c093b867b1a8a6786227d5d7d88f7e576d6e875c8c26b"
+    },
+    "motion-prompt/elements/093.txt": {
+      "upstream_path": "api/v1/en/e/093.txt",
+      "sha256": "9eec5e8244fe1c19e01ed9ca846ab59ad1e9ade13ca6ca723704197c1efdb59f"
+    },
+    "motion-prompt/elements/094.txt": {
+      "upstream_path": "api/v1/en/e/094.txt",
+      "sha256": "245a56a509efc9556539702d1f16c8d411bc260ccae4df73e5be0efa10aa04c4"
+    },
+    "motion-prompt/elements/095.txt": {
+      "upstream_path": "api/v1/en/e/095.txt",
+      "sha256": "fe3aae43301a218226e1c5c68d82a784fedfc0659f1bcbfc7eaa778cced980f4"
+    },
+    "motion-prompt/elements/096.txt": {
+      "upstream_path": "api/v1/en/e/096.txt",
+      "sha256": "d95174194acb07ed36c802a64f175ccf51e061e827f9cce185e324f062206dba"
+    },
+    "motion-prompt/elements/097.txt": {
+      "upstream_path": "api/v1/en/e/097.txt",
+      "sha256": "76e707ce0b833185a3a27d82fa671116efa61297848b8bdbd2c80d1b0fb2e10b"
+    },
+    "motion-prompt/elements/098.txt": {
+      "upstream_path": "api/v1/en/e/098.txt",
+      "sha256": "3c12d6f227d6d5618e7ec41e5b2966555082d6cde1c10e2e0e95d08a0a9b624f"
+    },
+    "motion-prompt/elements/099.txt": {
+      "upstream_path": "api/v1/en/e/099.txt",
+      "sha256": "8a05a265892ec619da6e66e051ace75de7679e3204df785241790b9ddb79b71d"
+    },
+    "motion-prompt/elements/100.txt": {
+      "upstream_path": "api/v1/en/e/100.txt",
+      "sha256": "feadabae6f28b13c493b49c4075770693b02438cda64356eb06731d7a2019be6"
+    },
+    "motion-prompt/elements/101.txt": {
+      "upstream_path": "api/v1/en/e/101.txt",
+      "sha256": "f6361c19e63e52d7403be4c83372d9b5bdf8bb6d30873c984d7995093b29902c"
+    },
+    "motion-prompt/elements/102.txt": {
+      "upstream_path": "api/v1/en/e/102.txt",
+      "sha256": "8a9886570227124e2af4223955c2b7776caf9f3870dba5ff1832caadb25b9f00"
+    },
+    "motion-prompt/elements/103.txt": {
+      "upstream_path": "api/v1/en/e/103.txt",
+      "sha256": "15080f2973c4498dc63667743533416a37f9e342ffee6d003298127b9f3b55d7"
+    },
+    "motion-prompt/elements/104.txt": {
+      "upstream_path": "api/v1/en/e/104.txt",
+      "sha256": "30752d5ed697cd3a0a783a16c98c6bd4d572df433187864c1f7430b5e6484170"
+    },
+    "motion-prompt/elements/105.txt": {
+      "upstream_path": "api/v1/en/e/105.txt",
+      "sha256": "d8b41590111ac1cd8c0cfef699691d5bd555ccff0cd9d308d69bebf57ab6b8a1"
+    },
+    "motion-prompt/elements/106.txt": {
+      "upstream_path": "api/v1/en/e/106.txt",
+      "sha256": "a5c08e5aa5191a096f56ba3c205634ab92d00c9759be362222d5b912dd618d3d"
+    },
+    "motion-prompt/elements/107.txt": {
+      "upstream_path": "api/v1/en/e/107.txt",
+      "sha256": "848d2c9815b88197e8b2650e9aba6e0772ce5555c2718c6ff250ff720ddc533a"
+    },
+    "motion-prompt/elements/108.txt": {
+      "upstream_path": "api/v1/en/e/108.txt",
+      "sha256": "32d0be3fd396c6ea744126740f346bdec06a06f97c05af4df0fa638ce1abc5ac"
+    },
+    "motion-prompt/elements/109.txt": {
+      "upstream_path": "api/v1/en/e/109.txt",
+      "sha256": "a84bfe67f0584a12749d360d1683f616eb9714f183af1fdde81fb3549f08080f"
+    },
+    "motion-prompt/elements/110.txt": {
+      "upstream_path": "api/v1/en/e/110.txt",
+      "sha256": "40348d8f3c8d4d9129833a5a4838d0a8e89311ef61daf8f74e646345ed31d07e"
+    },
+    "motion-prompt/elements/111.txt": {
+      "upstream_path": "api/v1/en/e/111.txt",
+      "sha256": "69aac1193e8f378516ed1d267cfe76f808c2b5a66c80157f50566aa4a71526ab"
+    },
+    "motion-prompt/elements/112.txt": {
+      "upstream_path": "api/v1/en/e/112.txt",
+      "sha256": "07d58a431d9344e879b1f7a87020955dfe0e85667fd2c3ddfc2b1588423bcfb1"
+    },
+    "motion-prompt/elements/113.txt": {
+      "upstream_path": "api/v1/en/e/113.txt",
+      "sha256": "e0a315b0f625a15a4ca53e7b19d53ce45025699ed9a470e323f7e70feff8e927"
+    },
+    "motion-prompt/elements/114.txt": {
+      "upstream_path": "api/v1/en/e/114.txt",
+      "sha256": "9fb21b46cb08658e7d50832e401d702d34f6606372379ae9c0a950465598f423"
+    },
+    "motion-prompt/elements/115.txt": {
+      "upstream_path": "api/v1/en/e/115.txt",
+      "sha256": "7a79b212feaab591996ccc8fa7f93ccf9b9e0d28e1d6e14e9aa80bc1c95c6009"
+    },
+    "motion-prompt/elements/116.txt": {
+      "upstream_path": "api/v1/en/e/116.txt",
+      "sha256": "ad8a1b98b025c51ca3fa65b63e54b1a5d2635d1e3f07b940a427b2970241bbdc"
+    },
+    "motion-prompt/elements/117.txt": {
+      "upstream_path": "api/v1/en/e/117.txt",
+      "sha256": "cc55ab8a180bc2df887d386d7b36b270d4f97837e7737e17bb1ff87b513e126b"
+    },
+    "motion-prompt/elements/118.txt": {
+      "upstream_path": "api/v1/en/e/118.txt",
+      "sha256": "83217b4ebf8ccb9938468253ba09408db1ac1294fab988c32e6dff7777c61c05"
+    },
+    "motion-prompt/elements/119.txt": {
+      "upstream_path": "api/v1/en/e/119.txt",
+      "sha256": "16b803bcd1aaeae92891841c46569934027c6b30757a5c5ae028f924cb07a729"
+    },
+    "motion-prompt/elements/120.txt": {
+      "upstream_path": "api/v1/en/e/120.txt",
+      "sha256": "2d58b5c9af2df6d07c42d01dfd42b741607df3bb1aa9e21fd0b9683c5d392c85"
+    },
+    "motion-prompt/kits/camera.js": {
+      "upstream_path": "api/v1/kit/camera.js",
+      "sha256": "54b7f7caac596d74e16cb4855f6d244e01fc54a29d1b23ddb05f4f68a13fcb79"
+    },
+    "motion-prompt/kits/lp.js": {
+      "upstream_path": "api/v1/kit/lp.js",
+      "sha256": "0212cfdebe4980eaa1f81bab725894f0d96ebaa596b958392fbfab9677fe85e1"
+    },
+    "motion-prompt/kits/motion.js": {
+      "upstream_path": "api/v1/kit/motion.js",
+      "sha256": "7b3ee79d068fdb8ab735986fb0fe1cb44ab3a42500d9a619a56580fdbdfc2d75"
+    },
+    "motion-prompt/kits/photo.js": {
+      "upstream_path": "api/v1/kit/photo.js",
+      "sha256": "6858c5d37666c0782af126d6ae0082f514bf635875635a3a2afca61b427182c3"
+    },
+    "motion-prompt/kits/ui.js": {
+      "upstream_path": "api/v1/kit/ui.js",
+      "sha256": "12148bb41f9e34d16f7d9e307df21de0bf7d64d2c20bd6c0f21170bff5792cfc"
+    },
+    "motion-prompt/LICENSE": {
+      "upstream_path": "LICENSE",
+      "sha256": "b687b1f10c8ea46937216c0e2b999b706572e0430d7a8d2934fc10cb96af4f46"
+    },
+    "motion-prompt/THIRD-PARTY-NOTICES.md": {
+      "upstream_path": "THIRD-PARTY-NOTICES.md",
+      "sha256": "e540ab5f741b893ec90d4d8e54a38dba750e959f47a01c7c4f6a5dbccfeaa02f"
+    }
+  }
+}

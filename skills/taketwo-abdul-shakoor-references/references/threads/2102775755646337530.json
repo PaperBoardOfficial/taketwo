@@ -1,0 +1,162 @@
+{
+  "id": "2102775755646337530",
+  "date": "2026-09-23",
+  "profile_date": "2026-09-23T15:03:02.000Z",
+  "title": "omg…that i made this with Claude Opus 5.5 and Seedance 2.5 by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2102775755646337530",
+      "source": "https://x.com/abxxai/status/2102775755646337530",
+      "createdAt": "Wed Sep 23 15:03:02 +0000 2026",
+      "text": "omg…that i made this with Claude Opus 5.5 and Seedance 2.5\n\nnobody is teaching you the actual workflow behind these AI realistic videos.. so here it is,\n\nfull breakdown, every prompt included 👇 https://t.co/RUN4HPoHkE",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/RUN4HPoHkE",
+        "expandedUrl": "https://x.com/abxxai/status/2102775755646337530/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2102775711664893952/img/X9WoHPsndM8Da-oV.jpg",
+        "displayUrl": "pic.x.com/RUN4HPoHkE",
+        "indices": [
+          194,
+          217
+        ],
+        "alt": null,
+        "width": 3840,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 19033,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102775711664893952/vid/avc1/1920x1080/TH0MUnOEkIrDe6E5.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102775711664893952/vid/avc1/1280x720/dLEIO5A7eVSoXOAo.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102775711664893952/vid/avc1/640x360/KBgoF8s6PqMEJ5_R.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102775711664893952/vid/avc1/480x270/bs9OdCGAtD0vuq7_.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2102775711664893952/pl/1OCTDxb-0v_SKXhR.m3u8?tag=16&v=250",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "193f73c1c6e25dd24a2579db72bee9d27fdffcbc01f2fb10a08d32be3a026310"
+    },
+    {
+      "id": "2102775767499460991",
+      "source": "https://x.com/abxxai/status/2102775767499460991",
+      "createdAt": "Wed Sep 23 15:03:05 +0000 2026",
+      "text": "1/ Claude Opus 5.5 is the director\n\ni didn't write a single prompt myself..\n\ni gave Opus 5.5 one idea\n\nplus a few screenshots of the style i liked\n\nit wrote everything.. character sheet, start frames, camera moves, emotions, dialogue timing, sound, even the music",
+      "photos": [],
+      "video": {},
+      "sha256": "abbcff57e140888bebc1b73022e8786bf75231c52271f24e9ce8f871bdb74aca"
+    },
+    {
+      "id": "2102775779600060509",
+      "source": "https://x.com/abxxai/status/2102775779600060509",
+      "createdAt": "Wed Sep 23 15:03:08 +0000 2026",
+      "text": "2/ the trick with Opus 5.5\n\ndon't ask it for \"a realistic video\"\n\ntell it WHO is holding the camera, WHERE they're sitting and HOW they move\n\nit turned \"my friend is filming from the back seat\" into micro shake, late reactions, autofocus hunting and exposure shifts\n\nthat one sentence is why it doesn't look like AI",
+      "photos": [],
+      "video": {},
+      "sha256": "e6f0291d686160decae484b324bd93be688b606cfd483b1b9ec5a4bc2f0fb876"
+    },
+    {
+      "id": "2102775797509722602",
+      "source": "https://x.com/abxxai/status/2102775797509722602",
+      "createdAt": "Wed Sep 23 15:03:12 +0000 2026",
+      "text": "3/ women character sheet, GPT Image 2.5 made\n\nPrompt:\n\nCreate ONE master character + frame reference sheet for the woman in <<<image_1>>>. She must be the exact same person in every panel: same face, bone structure, brown eyes, freckles across nose and cheeks, natural full lips, long sun-streaked light-brown hair parted in the middle with caramel highlights and loose flyaways. Same thin gold chain with small cross pendant, brown cord bracelets on right wrist, faded cropped white baby tee with pale blue and coral sun-and-waves print, light-wash frayed denim cutoff shorts. Identity is locked, no drift between panels.\n\n<<<image_2>>> and <<<image_3>>> are STYLE ONLY: copy their early-2000s compact camera home-video grade, not their person, not their text overlays.\n\nLAYOUT: one wide 16:9 sheet on a warm off-white paper background, thin grey panel borders, small clean black labels under each panel in a simple sans-serif. Three rows.\n\nROW 1 — TURNAROUND (neutral studio, soft even daylight, plain light-grey backdrop, full body, relaxed standing A-pose, arms slightly away from body, bare feet or white sneakers):\nFRONT / 3/4 LEFT / LEFT PROFILE / BACK / RIGHT PROFILE / 3/4 RIGHT\nClean true-to-life color here so wardrobe and proportions read clearly. Consistent height and scale across all six.\n\nROW 2 — FACE + DETAIL (tight head-and-shoulders close-ups, same soft daylight, real skin with pores, freckles, peach fuzz, slight sheen, no retouching):\nNEUTRAL / SOFT PRIVATE SMILE / EXCITED DISBELIEF (brows up, eyes wide) / BIG GENUINE LAUGH (teeth showing, cheeks lifted) / PLAYFUL \"I TOLD YOU\" (head tilt, closed-mouth smile) / DETAIL PANEL split in four: eye macro, necklace and cross pendant, cord bracelets on wrist, tee print and denim fray.\n\nREALISM EVERYWHERE: real skin texture, natural asymmetry, individual hair strands and flyaways, real fabric creases, correct hands with five fingers, no beauty filter, no plastic skin, no CGI look.\n\nSheet title top-left in small caps: \"CHARACTER + FRAME SHEET\". No other text beyond the panel labels. No watermark, no logos, no captions from the style references, no extra people.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HS6PccwaYAAVZuC.jpg",
+          "url": "https://t.co/j20GcVFE1r",
+          "displayUrl": "pic.x.com/j20GcVFE1r",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2102775797509722602/photo/1",
+          "alt": null,
+          "width": 924,
+          "height": 538,
+          "largeWidth": 924,
+          "largeHeight": 538
+        }
+      ],
+      "video": {},
+      "sha256": "0b1f24bce5426e37724218dc52c2327d963ff3c8c11ad78a0e7256c446b3f282"
+    },
+    {
+      "id": "2102775814437925228",
+      "source": "https://x.com/abxxai/status/2102775814437925228",
+      "createdAt": "Wed Sep 23 15:03:16 +0000 2026",
+      "text": "4/ the start frame, GPT Image 2.5 made\n\nthe old footage look is NOT a filter.. Opus wrote it into the prompt:\n\nPromtp:\n\nUse the uploaded character sheet as the strict identity reference. Keep her exact face, bone structure, brown eyes, light freckles across nose and cheeks, natural full lips, and long straight light-brown hair with sun-kissed caramel highlights parted in the middle. Keep the thin gold chain necklace with the small cross pendant.\n\nSCENE: A candid photo taken from inside a parked silver sedan, looking out through the open rear passenger door. The door frame, the grey fabric headliner, the black door panel with its chrome handle, and part of the seat belt frame the shot on both sides. She stands just outside the open door on a rocky clifftop road above the ocean, both arms raised, one hand gripping the top of the door frame and the other resting on the roof edge, leaning slightly toward the camera. Relaxed, unposed, calm expression, looking straight into the lens.\n\nWARDROBE: Fitted cropped white cotton baby tee with a faded, sun-washed vintage graphic print in pale blue and coral red, slightly worn and soft. Light-wash low-rise denim cutoff shorts with frayed hems. Thin brown leather cord bracelets on one wrist. Hair slightly messy and windblown, a few strands across her face.\n\nBACKGROUND: Deep blue Mediterranean sea filling the frame behind her, sparkling sun glints on the water, a flat horizon line at chest height, pale hazy sky, dark rocks and sandy stones at the cliff edge below.\n\nLIGHT: Harsh direct midday summer sun, bright and slightly overexposed. Sun-warmed skin with a natural sheen and slight glow on the cheeks and nose, soft shadows under the chin, a faint reflection of light off the white car interior.\n\nCAMERA AND LOOK: Early 2000s point-and-shoot film photo, 35mm film, 28mm wide lens with slight barrel distortion at the edges, shot from chest height inside the car. Warm, faded, sun-bleached color grade, lifted blacks, low contrast, creamy highlights that gently blow out in the sky, slightly yellowed whites, soft halation around bright edges, fine visible film grain, a touch of softness and imperfect focus. Looks like a real candid snapshot from a summer road trip, not a studio shot.\n\nREALISM: Real skin texture with visible pores and freckles, no retouching, no plastic skin, natural flyaway hairs, real fabric wrinkles on the tee, real dust and wear on the car interior.\n\nAspect ratio 4:3. No text, no watermark, no logos.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HS6PdX6bkAAaFAV.jpg",
+          "url": "https://t.co/KbGvHdCTrN",
+          "displayUrl": "pic.x.com/KbGvHdCTrN",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2102775814437925228/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 900,
+          "largeWidth": 1448,
+          "largeHeight": 1086
+        }
+      ],
+      "video": {},
+      "sha256": "05ed4c809e42eada49c138b24dd1e5f4d0601b45211c414906e7c59de86b4c57"
+    },
+    {
+      "id": "2102775827939336264",
+      "source": "https://x.com/abxxai/status/2102775827939336264",
+      "createdAt": "Wed Sep 23 15:03:19 +0000 2026",
+      "text": "5/ scene 1, Seedance 2.5\n\nPrompt:\n\n=== REFERENCES ===\n\n<<<image_2>>> is the exact START FRAME and master reference for the scene, car, location, framing, light and film grade. Frame one must match it pixel for pixel: camera inside a parked white sedan looking out through the open front passenger door, grey fabric headliner along the top, grey seat belt and B-pillar at screen-left, the open door with black panel and chrome handle at screen-right, rocky dry clifftop, glittering deep-blue sea, flat horizon, hazy pale bright sky, harsh midday sun.\n\n<<<image_1>>> is the IDENTITY LOCK for the woman. She must be this exact person in every frame: same face and bone structure, warm brown eyes, freckles across nose and cheeks, soft flush on cheeks, natural full lips, long sun-streaked light-brown hair with caramel highlights, middle part, loose flyaways. Jewelry: thin gold chain with a small cross pendant and a small round gold coin pendant; brown multi-strand cord bracelets on her left wrist. Wardrobe: faded cropped white baby tee with a vintage print (pale blue stripe band, coral-red sun disc with a small seagull, blue waves), light-wash frayed denim cutoff shorts. Use the sheet's expression panels (Soft Private Smile, Excited Disbelief, Big Genuine Laugh, Playful \"I Told You\") as her emotional range. Identity, hair, jewelry and wardrobe never change or morph.\n\n=== CAMERA LOCK (MOST IMPORTANT) ===\n\nOne continuous 10-second take, 1080p. Zero cuts, zero camera switches, zero time jumps.\n\nONE camera angle and ONE framing for the entire clip, exactly the composition of <<<image_2>>>. The camera does NOT rotate, pan, tilt, zoom, dolly, reframe or change position at any moment. The headliner, B-pillar, seat belt, open door, horizon line and sea stay in the same place in the frame from first frame to last. Only the woman moves inside this fixed frame.\n\nThe camera is held by a friend sitting in the driver's side of the car, filming through the open passenger door on a 2003-era compact digital camera held steady at chest height. The only camera motion is subtle human handheld life: gentle breathing sway, faint micro-tremor, a few millimeters of drift. Never jerky, never stabilized-smooth, never a deliberate move.\n\n=== 0.0-3.0s: STANDING, FIRST LINE ===\n\nFrame one is identical to <<<image_2>>>. She hangs from the door frame and roof edge with both arms raised, leaning slightly toward the lens, calm direct gaze. Half a second of stillness, looking into the lens. Then a slow private smile starts at one corner of her mouth, like she has been dying to tell someone this.\n\nA small audible breath, then she speaks, soft and warm, relaxed American English, slightly raspy, intimate, like telling her best friend a secret:\n\n\"I've been testing out the new Opus 5.5 model...\"\n\n(pronounce \"Opus five point five\")\n\nOn \"testing out\": eyebrows lift slightly, eyes brighten and widen a touch. On \"Opus 5.5\": a tiny proud head tilt, quick glance down and back to the lens. Eyes glossy and alive, one natural blink.\n\nSea breeze pushes loose strands across her face, the tee flutters, sun glitter shimmers on the water.\n\n=== 3.0-5.0s: SITTING DOWN INTO THE FRONT SEAT (SAME FRAME) ===\n\nStill smiling, she lowers her arms from the door frame, turns slightly and sits down sideways onto the front passenger seat, right in front of the lens, one hand on the seat edge for balance. She swings her legs in and settles, then turns her upper body toward the camera. Her head and shoulders now sit lower and closer in the same fixed frame, face near the center, with the open door, sea and sky still visible behind her exactly where they were.\n\nHair falls forward as she sits, then swings back. Tee and denim crease naturally, pendants swing and settle, the seat gives under her weight with a soft creak.\n\nThe camera does not follow her. It stays locked on the same angle. Autofocus alone reacts: a brief half-second hunt as she moves closer, one pulse, then it locks crisp on her eyes. Exposure dips slightly as her face moves into the shaded interior light, then settles.\n\nShe tucks her hair behind her ear with her fingertips, glances down, lets out a small breathless laugh, then lifts her eyes straight back into the lens.\n\n=== 5.0-8.5s: SEATED, THE PAYOFF LINE ===\n\nSeated, close to the lens, turned toward it, she leans in slightly, voice lower and slower, almost a confession, then building:\n\n\"...and the shit you can do with it is absolutely insane.\"\n\nEmotion arc:\n\n\"and the shit you can do with it\" — Excited Disbelief: slow side-to-side head shake, eyes narrowing slightly, lips pressing between words like she still can't believe it.\n\nA tiny inhale beat.\n\n\"is absolutely insane\" — her face opens into the Big Genuine Laugh: brows lift, eyes widen and sparkle, cheeks rise, teeth visible, a real laugh breaks on the last word. Her free hand lifts in one loose open-palm gesture near her collarbone and drops.\n\nLived, not performed. Real warmth, real excitement, soul in the eyes. Natural blinks, tiny eye drifts off lens and back, breath visible in chest and shoulders. Exact lip-sync with natural mouth shapes and tongue movement. Camera stays on the same angle; only the faint handheld breathing sway continues, with a tiny extra bob on her laugh as if the friend laughed too.\n\n=== 8.5-10.0s: THE HOLD ===\n\nThe laugh settles into Playful \"I Told You\": soft closed-mouth smile, head tilted, one shoulder lifting in a small shrug. One slow blink, a quiet laugh through the nose, she bites her lower lip to hold back the smile. A breeze through the open door moves a few strands across her cheek; she leaves them. Same fixed angle to the last frame. End on her warm face mid-smile.\n\n=== FILM LOOK (MATCH <<<image_2>>>) ===\n\nEarly-2000s compact camera home footage. Warm, faded, sun-bleached palette; slightly yellowed whites; lifted milky blacks; low contrast; soft creamy highlights clipping and blooming in the sky and sea; gentle halation glow around bright edges and her hair; fine organic grain and light sensor noise in the shadows; slight overall softness with sharp eyes; mild barrel distortion at the frame edges; subtle chromatic fringing on high-contrast edges; faint highlight smear on the brightest sea glints. Harsh direct sun outside, soft warm bounce light on her face once seated inside the car, warm rim light from the open door catching her hair. Nostalgic summer road-trip memory.\n\n=== REALISM ===\n\nReal skin: pores, freckles, sun sheen on nose and cheekbones, slight flush, faint under-eye texture, peach fuzz glowing in backlight, natural asymmetry. No retouching, no smoothing, no beauty filter. Real hair physics with individual strands and flyaways. Fabric wrinkles, denim fray threads moving. Jewelry catches light as she moves. Five fingers on every hand, correct anatomy.\n\n=== AUDIO ===\n\nOn-camera built-in mic only. Her voice clear and natural, a little outdoor air while standing, warmer, closer and more intimate once seated. Small breaths before lines, soft laughs, a seat creak and fabric rustle as she sits, steady sea breeze, faint distant waves, a hint of wind buffeting the mic. No music.\n\n=== NEGATIVES ===\n\nNo camera rotation, no pan, no tilt, no zoom, no reframing, no angle change, no scene change. No cuts, no jump cuts, no slow motion, no speed ramps, no gimbal smoothness, no dolly or crane moves. Camera never visible, no selfie arm. No extra people. No face, hand, jewelry, tee print or clothing morphing. No plastic skin, no lip-sync drift, no frozen face between lines, no anatomy errors, no duplicate fingers. No on-screen text, captions, date stamps, logos or watermarks. No lens flare. Film look consistent from first to last frame.",
+      "photos": [],
+      "video": {},
+      "sha256": "05a76dd4a071917e33ff4f81884da3366193bd05f9b4efd267625ebae805936e"
+    },
+    {
+      "id": "2102775841042387352",
+      "source": "https://x.com/abxxai/status/2102775841042387352",
+      "createdAt": "Wed Sep 23 15:03:22 +0000 2026",
+      "text": "6/ Scene 2 Seedance 2.5\n\nPrompt:\n\n=== REFERENCES ===\n\n<<<image_2>>> is the exact START FRAME: aerial view of the winding coastal cliff road, the older white 2000s sedan driving along it, dry golden hillside at left, green coastal scrub, sandy beach, rocks and rolling white surf at right, beach houses and palms on the far hills, sun low over the sea with a glittering sun path. Frame one matches it pixel for pixel.\n\n<<<image_1>>> is the master reference for the car interior, both identities, wardrobe and interior light. Woman: long sun-streaked light-brown hair, freckles, brown eyes, thin gold chain with small cross and coin pendant, brown cord bracelets on her left wrist, white baby tee with a coral sun, seagull and blue waves print, seat belt across her chest, passenger seat. Man: short dark brown hair, tanned olive skin, short full beard and mustache, faded teal-blue palm-leaf print shirt open at the collar, light-wash jeans, silver watch, driving. Dark grey fabric headliner, small sunroof, black door panels, grey seats, simple older dashboard. The white sedan is the same car in every shot. Identities, wardrobe and car never change or morph.\n\n=== FORMAT ===\n\n10 seconds, 1080p, six shots cut on the drum hits of the music, like a real summer road-trip film shot by a friend with a drone and a handheld camera. Every shot has real camera life: natural sway, small corrections, organic motion, never CGI-smooth.\n\n=== SHOT 1 — 0.0-2.0s: AERIAL FOLLOW ===\n\nStarts exactly on <<<image_2>>>. The drone glides forward and slowly descends behind the white sedan as it cruises along the curve. Wheels turning, soft shadow sliding over cracked asphalt and the faded double yellow line. Waves roll in and break along the beach, the sun path shimmers, scrub sways in the sea wind. Slight real drone float and drift, a soft flare passing as the angle shifts.\n\n=== SHOT 2 — 2.0-3.5s: SIDE TRACKING ===\n\nCut on the beat. Camera shooting from a second car driving alongside, level with the sedan, sea side of the road. The white sedan fills the middle of the frame in clean profile, wheels spinning, tiny road bumps rocking the body. Through its open windows her hair is flying out. Foreground scrub whips past as a blur, the sea and sun glitter slide behind. Gentle handheld bounce from the camera car.\n\n=== SHOT 3 — 3.5-5.0s: LOW FRONT PASS ===\n\nCut on the beat. Camera low at the road edge, just above the asphalt, facing oncoming traffic. The sedan comes around the curve toward the lens, headlights off, windshield catching a streak of sun, and rushes past close on the left. Dust and road grit kick up, the camera shakes slightly from the air push, motion blur on the body and wheels. Cliffs and sea behind.\n\n=== SHOT 4 — 5.0-6.5s: INTERIOR FROM THE FRONT ===\n\nCut on the beat. Camera mounted low on the dashboard facing back through the windshield area toward both of them, a little dust and a soft reflection on the glass edge. Both in frame side by side: him at the wheel on the left of frame, calm, eyes on the road, one arm on the open window; her on the right, head resting back, eyes half-closed, hair blowing across her face. Sun patches slide across them as the road curves, sky and sunroof light filling their faces. Car vibration gives a subtle constant micro-shake.\n\n=== SHOT 5 — 6.5-8.0s: INTERIOR FROM THE BACK SEAT ===\n\nCut on the beat. Handheld from the middle of the back seat, between the two headrests, looking forward through the windshield. The winding coastal road and the bright sea ahead, the dashboard, his hand on the wheel and the silver watch, his eyes glancing up in the rear-view mirror. Her hair streams back toward the lens in the wind. She reaches over and rests her hand on his forearm on the gear shift, cord bracelets catching the light. The camera rocks gently with the road.\n\n=== SHOT 6 — 8.0-10.0s: PASSENGER CLOSE, THE LINE ===\n\nCut on the beat to the framing of <<<image_1>>>: camera close to her on the passenger side, wide lens, looking across toward him. Window down, hair whipping across her face in real strands. She turns to the lens, pushes the hair aside, a slow warm smile breaks, and she says softly, relaxed American English, a little breathy over the wind:\n\n\"Told you... it has no limits.\"\n\nExact lip-sync, natural mouth shapes. He glances over at her with a small amused smile, then back to the road. She holds the smile, eyes sparkling, a soft laugh through the nose, hair crossing her cheek. End on her face mid-smile, the sea bright in the window behind.\n\n=== LIGHT AND LOOK ===\n\nExteriors: warm low afternoon sun, glittering sea, soft haze on the far hills, long car shadow. Interiors: match <<<image_1>>>: clear natural afternoon daylight, true blue sea and pale blue sky through the windows, direct sun landing as soft warm patches on faces and arms with natural shadows, cabin in cool shade, soft sunroof light. Overall a natural cinematic 35mm travel-film feel with a light vintage touch: gentle contrast, soft natural saturation, real skin tones, very light fine grain, slight softness at the edges, mild wide-angle distortion inside the car. Color stays consistent across all six shots, no heavy yellow tint, no sepia.\n\n=== REALISM ===\n\nReal skin on both: pores, freckles, light sheen, peach fuzz, beard texture, natural asymmetry, no retouching. Real hair physics in strong wind. Real asphalt cracks, dust and grit. Real ocean motion and foam. Fabric creases, seat belt twist, dust on the dashboard, a faint smudge on the windshield. Correct hands with five fingers. Car proportions, color and interior identical in every shot.\n\n=== MUSIC AND SOUND ===\n\nWarm, hazy indie surf-rock track around 96 BPM: a lazy reverb-soaked electric guitar line, soft brushed drums, mellow bass, nostalgic summer mood, no vocals. Every cut lands exactly on a drum hit. Under the music: soft wind and distant waves on the aerial; engine hum and wind rush on the side tracking; a loud whoosh, tire roar and gravel crunch on the low pass; inside the car, wind buffeting through the open windows, road hum and tire noise. On Shot 6 the music dips slightly so her line sits clear and close, then swells back under her smile to the end.\n\n=== NEGATIVES ===\n\nNo text, captions, subtitles, logos, badges, license plate text or watermarks. No extra people. No other cars except the implied camera car, which is never visible. No face, hand, jewelry, shirt print or car morphing. No plastic skin, no lip-sync drift, no anatomy errors, no duplicate fingers. No slow motion, no speed ramps, no CGI-smooth camera, no warping road or water. Car color and model identical in every shot.",
+      "photos": [],
+      "video": {},
+      "sha256": "3dbe13c61a9c2e56c22ee731c5ab8bfd53089bd18274d0328ff3c2364c6c7b90"
+    },
+    {
+      "id": "2102775853012910407",
+      "source": "https://x.com/abxxai/status/2102775853012910407",
+      "createdAt": "Wed Sep 23 15:03:25 +0000 2026",
+      "text": "I hope you've found this thread helpful.\n\nFollow me @abxxai for more.\n\nLike &amp; Repost the post to help others:",
+      "photos": [],
+      "video": {},
+      "sha256": "729ce9c26a7f0b6da88154c3949f6125c148c7f83dfa81905d8526da8d3b4899"
+    }
+  ],
+  "raw_sha256": "4b9bf947836c1f74ec10ae1c2678c3f0d16d506c50e236ad9aa42e44a3a6f4cc"
+}

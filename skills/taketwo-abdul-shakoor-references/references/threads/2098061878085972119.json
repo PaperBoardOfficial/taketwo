@@ -1,0 +1,255 @@
+{
+  "id": "2098061878085972119",
+  "date": "2026-09-10",
+  "profile_date": "2026-09-10T14:51:46.000Z",
+  "title": "you see videos like this and assume there's some crazy prompt behind them by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2098061878085972119",
+      "source": "https://x.com/abxxai/status/2098061878085972119",
+      "createdAt": "Thu Sep 10 14:51:46 +0000 2026",
+      "text": "you see videos like this and assume there's some crazy prompt behind them\n\nthere isn't. it's a simple workflow most creators skip completely..\n\nfull breakdown below, every prompt included 👇 https://t.co/F8jFhQgz0y",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/F8jFhQgz0y",
+        "expandedUrl": "https://x.com/abxxai/status/2098061878085972119/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2098061800868917248/img/CefyM26gMh4K6dlY.jpg",
+        "displayUrl": "pic.x.com/F8jFhQgz0y",
+        "indices": [
+          190,
+          213
+        ],
+        "alt": null,
+        "width": 3840,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 43133,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098061800868917248/vid/avc1/1920x1080/5tjVL2iX_h6y0yZP.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098061800868917248/vid/avc1/1280x720/S8lxdlJK2PJbwbNx.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098061800868917248/vid/avc1/640x360/SV8LsAtIB9T1LEyl.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098061800868917248/vid/avc1/480x270/qfsXvVI4CtgkBnDC.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2098061800868917248/pl/wsLYt5ASqlk55mT4.m3u8?tag=16",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "3bf5f6c0b5a066652567656530dfa955e2fbf9b0cc61d2029143b738cf30c1ca"
+    },
+    {
+      "id": "2098061897702805800",
+      "source": "https://x.com/abxxai/status/2098061897702805800",
+      "createdAt": "Thu Sep 10 14:51:51 +0000 2026",
+      "text": "1/ Woman character sheet\n\nStarted by building a clean character sheet in GPT Image 2.5.\n\nFront, 3/4, profile, and rear views give the video model much stronger references later.\n\nPrompt:\n\nMulti-panel film character reference sheet of the same real woman across four panels: front-facing, three-quarter turn, full profile, and a rear view over the shoulder, matching the exact reference photo. Long straight golden-brown hair with warm honey balayage, oval face, warm brown eyes, faint natural freckling across the nose and cheeks, softly tanned olive-warm skin, full lips. She wears a heather-grey lace-trimmed tank top under a loosely draped grey knit cardigan slipping off one shoulder, low-slung olive cargo trousers with a black leather belt and chain detail, a black leather slouchy shoulder bag strap over one shoulder.\n\nEvery panel keeps the identical lighting setup as the reference: low golden-hour sun positioned behind her, burning through overhanging tree leaves and rim-lighting the edge of her hair with a warm halo, her face falling into soft warm shade with a gentle glow on the cheekbones, a tree-lined gravel park path and a glittering sun-struck lake with a small sailboat and distant hazy hills softly blurred behind her in every panel. Same warm golden color temperature, same sun flare quality breaking through the canopy, same soft background blur, same skin tone and light direction held constant across all four panels.\n\nShot on 35mm film, fine warm grain visible in both light and shadow, visible skin pores and natural texture, faint natural sheen where the sun catches, no smoothing, no retouching, no beauty filter, no studio backdrop, no neutral lighting. Natural film-still photograph quality, candid unposed stance in every panel.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HR3QLSqbUAAGOtH.jpg",
+          "url": "https://t.co/RDvd9Edhre",
+          "displayUrl": "pic.x.com/RDvd9Edhre",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098061897702805800/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 1200,
+          "largeWidth": 1254,
+          "largeHeight": 1254
+        }
+      ],
+      "video": {},
+      "sha256": "c9baa467e6a47b3a43b11fd49bf4743126e390a362cbb402ac27b5835fea20ae"
+    },
+    {
+      "id": "2098061915264315655",
+      "source": "https://x.com/abxxai/status/2098061915264315655",
+      "createdAt": "Thu Sep 10 14:51:55 +0000 2026",
+      "text": "2/ Woman location image\n\nTake one clean headshot into GPT Image 2.5 and build the location shot from it.\n\nThe important part is locking the wardrobe. If you leave that vague, the outfit can start changing between shots.\n\nPrompt:\n\nA woman standing on a gravel lakeside path beneath overhanging tree branches, long straight golden-brown hair with warm honey balayage catching stray light through the leaves, an oval face with warm brown eyes, softly tanned olive-warm skin and full lips, wearing a heather-grey lace-trimmed tank top under a loosely draped grey knit cardigan slipping off one shoulder, low-slung olive cargo trousers with a black leather belt and chain detail, a thin pendant necklace, one hand gripping the strap of a slouchy black leather bag over her shoulder, caught mid-step and glancing back toward camera. Setting: a tree-lined lakeside park path, golden-hour sun breaking low through the leaf canopy behind her, a calm lake stretching out beside the path with a small white sailboat drifting on the water, a wooden pier and soft hazy hills fading into the distance, scattered park-goers walking the gravel path and sitting on the grass. Shot on an early-2000s point-and-shoot digicam with harsh direct on-camera fill flash that aggressively illuminates her at close range, flattening her features and putting sharp specular highlights on her hair, the cardigan and her bare shoulder; the sunlit trees, lake and distant hills beyond stay visible but hazy, milky and slightly blown out from the low sun behind her, competing with the flash. Warm, slightly saturated CCD tones, strong bloom and halation where the flash meets the backlit canopy, minor digital noise. Candid amateur, Y2K editorial, unpolished but stylized.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HR3QMUKa4AAEa0m.jpg",
+          "url": "https://t.co/yoxYxCpbvN",
+          "displayUrl": "pic.x.com/yoxYxCpbvN",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098061915264315655/photo/1",
+          "alt": null,
+          "width": 960,
+          "height": 1200,
+          "largeWidth": 1122,
+          "largeHeight": 1402
+        }
+      ],
+      "video": {},
+      "sha256": "f54e10765bdbaaa39c9c3bff918e55c1bfb2361897de7621f1e836c638b537c5"
+    },
+    {
+      "id": "2098061932863602880",
+      "source": "https://x.com/abxxai/status/2098061932863602880",
+      "createdAt": "Thu Sep 10 14:51:59 +0000 2026",
+      "text": "3/ the man\n\nPrompt:\n\nA man with dark brown hair styled back off the forehead, thick dark eyebrows, warm brown eyes, short trimmed beard, strong jawline, olive-tan skin, standing candidly on a gravel lakeside park path at golden hour, tall trees with sun filtering through the leaves overhead, a calm lake and distant hills soft-focus behind him, other park-goers blurred in the background. He wears a heather-grey ribbed long-sleeve top under an open olive-green field jacket, sleeves pushed up slightly, straight-leg olive cargo trousers, a plain leather-strap watch, one hand loosely in his pocket. Warm low sun behind him rim-lighting his hair and shoulder, soft golden flare through the tree canopy, natural skin texture with visible pores, no smoothing, candid unposed stance with weight on one leg, shallow depth of field with the lake and crowd dissolving into soft bokeh, 35mm film-still photograph quality, warm natural color grade matching the same lakeside scene as the woman's shot.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HR3QNXFakAAyPE2.jpg",
+          "url": "https://t.co/vhc44GZypT",
+          "displayUrl": "pic.x.com/vhc44GZypT",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098061932863602880/photo/1",
+          "alt": null,
+          "width": 800,
+          "height": 1200,
+          "largeWidth": 1024,
+          "largeHeight": 1536
+        }
+      ],
+      "video": {},
+      "sha256": "e3dfaaa9985fdc4c96380d015f1c7fc29d0efbf17fae2bf231707c6c77d74096"
+    },
+    {
+      "id": "2098062029609476495",
+      "source": "https://x.com/abxxai/status/2098062029609476495",
+      "createdAt": "Thu Sep 10 14:52:22 +0000 2026",
+      "text": "4/ Seedance 2.5\n\nPin both character sheets plus the woman location plate as references first.\n\nSeedance can handle up to 50 references, and it generates the video with sound in the same pass.\n\nPrompt:\n=== REFERENCE MAP ===\n[LOCATION REF] → the lakeside park scene: the woman on the gravel path under overhanging tree branches, turned back over her shoulder, low golden sun burning through the canopy directly behind her and rim-lighting her hair, the calm lake glittering with sun path, the small white sailboat, the wooden pier, the hazy mountain ridge across the water, park-goers walking the path and sitting on the grass. This is the exact first frame of the clip and the ONLY light, colour and camera look permitted for the entire take.\n[WOMAN REF] → face and identity only. Eyes bare, no glasses.\n[MAN REF] → face and identity only. Eyes bare, no glasses.\n\n=== CHARACTER ELEMENT ===\n[MAN] → man, mid to late 20s, olive tan skin, dark brown hair styled back off the forehead, thick dark eyebrows, warm brown eyes, short trimmed beard, strong jawline, easy natural smile. Identity from [MAN REF] only. Wardrobe: heather grey ribbed long sleeve top under an open olive green field jacket, sleeves pushed up, straight leg olive cargo trousers, plain leather strap watch. He does not film and never holds the camera. He comes from the right side of the path and goes after her to the left.\n\nPART 1 - SHOT BREAKDOWN (14s, one continuous handheld take)\n\nMOMENT (0.0-0.5s) - Frame 0.0 is [LOCATION REF]\nEFFECT: none, plain handheld, unsteadiness already present in the first frame\nFrame 0.0 is exactly [LOCATION REF]: same path, same framing, same golden backlight, same crop. The take grows straight out of it with no settle in. She is already mid step, body angled away down the path, head turned back over her right shoulder into the lens, her left hand up holding the bag strap at her shoulder exactly as in the image. On the first step her right hand comes loose from the strap and drops to her side, becoming her talking hand for the rest of the clip.\nBehind her the park continues unposed: two people walking the gravel path away from camera, small groups seated on the grass along the lake edge, the sailboat drifting slowly right to left on the water.\nCamera is a viewpoint only, handheld at chest height, held by someone walking who cannot hold it steady. Constant drift, small dips, late corrections. Never still.\nAmbient: her boots on loose gravel, water lapping at the shore, indistinct distant park chatter, leaves rustling overhead.\n\nMOMENT (0.5-4.8s) - Line 1a, walking, drifting left\nEFFECT: reactive handheld pan (late, to the left) + frame-edge clip\nShe turns forward and walks, glancing back into the lens, and says clearly and evenly, every word distinct and easy to make out, in a quiet unbothered American English at natural conversational speed: \"You see videos like this and assume there's some crazy prompt behind them.\"\nDelivery: relaxed, a little knowing, not rushed. Diction stays crisp throughout, no mumbling, no words swallowed, the line fully intelligible start to finish even with the natural conversational rhythm. A small tilt of her head on \"VIDEOS LIKE THIS.\" Her right hand lifts and gestures loosely back toward the path and the water behind her on \"SOME CRAZY PROMPT,\" palm open, then drops.\nHer eyes land on the lens once mid-line, casually, and slide off again toward where she's walking. She blinks naturally once.\nHer walk drifts further left than the camera expects, her hips carrying the drift before her feet do. The camera swings left a beat late, so for roughly half a second she clips the left edge of frame before the pan catches her.\nHer hair moves in loose strands, the low sun lighting the flyaways like filament.\nAmbient: her voice at open-air distance, gravel, a walker passing behind, water, breeze.\n\nMOMENT (4.8-5.6s) - Line 1b, \"There isn't.\"\nEFFECT: none, plain handheld, she stays centred in frame\nStill walking, she says, clearly and simply, two distinct words with a small confident pause before them: \"There isn't.\"\nDelivery: flat, certain, almost amused, no drama. A small shake of her head, barely there, on \"isn't.\" She holds eye contact with the lens for this line only, briefly, before looking away again.\nAmbient: her voice, gravel, water.\n\nMOMENT (5.6-6.4s) - She turns back, focus catches her, focus hunt 1\nEFFECT: reactive handheld pan (catch up, to the right) + autofocus hunt-and-lock (about half a second)\nShe pivots on the ball of her left foot, turning back to the right, front opening toward the camera. The camera corrects across to find her and the autofocus hunts and catches her briefly, a soft breathing of sharpness across her face and the gravel. Silent, in-lens only.\n\nMOMENT (6.4-7.3s) - The movement: a small candid spin-step\nEFFECT: none extra, plain handheld following her body, camera reacts naturally to her motion\nOn the turn she doesn't just pivot and stop, her momentum carries her half a step further than a simple turn needs: she takes one light skipping step sideways, plants her back foot, and lets the spin swing her fully around to face forward again in one continuous motion, her hair flaring outward and catching the low sun in a bright arc as it follows the turn, the hem of her cardigan lifting with the movement. It reads as unconscious and spontaneous, a happy little burst of motion in her step, not a performance, not held or repeated, immediately absorbed back into her normal walk. A small breath of a laugh escapes her, barely audible, as the spin finishes and she keeps moving.\nThe camera does not anticipate this, it follows a half beat behind, catching the tail of the motion rather than leading it, staying handheld and unsteady throughout.\nAmbient: the soft swish of fabric and hair in the turn, her boots resetting on the gravel, her small breathy laugh, water, breeze.\n\nMOMENT (7.3-11.0s) - Line 2, three distinct gestures, small tilt toward the light\nEFFECT: small handheld tilt (toward the sun, and straight back), she stays in frame throughout\nStill moving, settled back into her walk, she says clearly and deliberately, each word distinct: \"The real trick is a simple workflow most creators completely skip.\"\nDelivery: matter of fact, confident, unhurried, every word fully enunciated, nothing rushed or slurred together despite the natural flow. A small breath after \"trick.\" A slight smile arrives on \"completely skip\" and stays.\nGesture on \"THE REAL TRICK\": her right hand comes up, thumb and forefinger close together in a small precise pinch in the air, like isolating a tiny detail, then opens and drops.\nGesture on \"A SIMPLE WORKFLOW\": both hands come up and open outward at waist height, palms turning up and out into the park around her, travelling away from her body and never back toward her chest or face.\nGesture on \"COMPLETELY SKIP\": her right hand makes one small flat horizontal sweep to the side, like waving something past her, unhurried, and drops.\nAs she says \"workflow,\" the camera makes one small handheld tilt up toward the sun burning through the canopy and comes straight back to her, she remains in frame the entire time.\nHer hair is still settling from the spin, strands lifting and falling naturally across her shoulder as she walks.\nAmbient: her voice, gravel, water, breeze, distant birds.\n\nMOMENT (11.0-11.8s) - The camera follows her, then turns right\nEFFECT: none, plain handheld, unsteadiness continues\nShe keeps moving off to the left along the path edge, head turning forward toward the lake.\nWithout any cut, the camera turns slightly to the right and almost straightens. Plain hand movement at ordinary speed, no whip, no smear.\n\nMOMENT (11.8-13.4s) - [MAN], close, already there\nEFFECT: autofocus hunt-and-lock on [MAN] (about half a second)\n[MAN] is already in frame the instant the camera lands, standing on the path with the same low golden sun behind his right shoulder, the lake glittering out of focus behind him.\nFRAMING: close, roughly 1 metre from the lens. Head, shoulders, chest, arms and waist fill the frame, cut at the waist.\nHe has come from the right side of the path, already mid-stride, on his way after her. No pause, no dead air.\nThe autofocus hunts briefly and catches him in about half a second, silently.\nHe looks into the lens and says clearly, simply, unhurried: \"Let me show you mine.\"\nDelivery: slight Australian accent, warm, easy, each word distinct and fully audible, quiet confidence, the smallest emphasis on \"MINE.\" A small easy smile, eyes crinkling, one small natural hand gesture, palm turning slightly toward himself on \"mine.\"\nHis jacket collar and pushed-up sleeve shift in the breeze. The low sun rims the edge of his hair and jaw.\nAmbient: his voice through the same thin phone mic at the same modest level as hers, wind, gravel, water, birds.\n\nMOMENT (13.4-14.0s) - He's already going, hard out\nEFFECT: hard cut on motion (out point, no trailing beat)\nThe smile holds a beat, then he is already moving again, continuing after her to the left, and the clip cuts exactly at that moment, mid motion, mid step. No settle, no hold, no fade, no black.\n\nPART 2 - EFFECTS LIST\nUnsteady handheld, continuous, 0.0-14.0s. Never still.\nReactive handheld pan (late), 2x (left ~1.0-4.8s; catch up right ~5.6-6.4s).\nFrame edge clip, 1x, about half a second, during Line 1a.\nCandid spin-step movement, 1x (6.4-7.3s), unforced, camera reacting half a beat behind, never anticipated or held.\nSmall handheld tilt toward the sun and back, 1x (on \"workflow\"). She stays in frame throughout.\nAutofocus hunt-and-lock on her, 1x, about half a second, at the turn.\nAutofocus hunt-and-lock on [MAN], 1x, about half a second.\nHandheld turn right and near straighten, 1x (11.0-11.8s). Plain hand movement, no sound.\nHard cut on motion, 1x (14.0s). The only cut in the clip, the out point.\nNOT USED ANYWHERE: auto-exposure adaptation of any kind, re-metering, contrast shifts, brightness ramps, any change to light or grade, cuts other than the out point, whips, smears, slow motion, speed ramps, digital zoom, punch ins, stabilisation, colour grading, transition effects, whoosh or swish sounds, shutter or click sounds, music, on screen text, palm over lens, camera turning around, any second line from [MAN], any repeat or held pose of the spin-step.\n\nPART 3 - EFFECT DENSITY BY TIME\n0.0-4.8s = MEDIUM (late pan left, frame edge clip, one gesture, ambient park life)\n4.8-6.4s = LOW (short second line, catch-up pan, focus hunt)\n6.4-7.3s = HIGH (the spin-step, hair flare, breathy laugh, full audio shift, the single most physical beat in the clip)\n7.3-11.0s = MEDIUM (three gestures, small tilt and return)\n11.0-14.0s = LOW (turn right, focus catch on him, his line, held smile, hard cut on motion)\n\nPART 4 - MOTION FLOW\nOpening: real time, already moving, half a step behind someone who isn't waiting for you.\nBuild: her drift left and the late pan pull the frame apart, the short punch line lands flat and certain, she turns back and the focus finds her, and right on the turn her momentum spills into one small unconscious spin, hair catching the light in a bright arc, a breath of a laugh, then straight back into her walk without missing a beat. The three gestures carry her second line to the smile on \"completely skip,\" the small tilt lets the sun into the corner without losing her.\nResolution: the camera turns right and he is simply already there, caught in passing on his way after her. The smile holds a beat, then he is gone in the same direction she went and the frame cuts on his first step.\n\n=== HARD RULES ===\nTotal duration is exactly 14 seconds. One single continuous handheld take from first frame to last. No cuts, no scene changes, no transitions, no time skips, no slow motion. The only cut is the out point at 14.0s.\nFrame 0.0 is exactly [LOCATION REF]. The entire take happens in that one location, on that one gravel lakeside path. The camera never leaves this park.\nTHE LIGHT NEVER CHANGES AND THE GRADE NEVER CHANGES. The warm golden backlight from frame 0.0 holds identically across all 14 seconds: low sun stays burning through the canopy behind them, hair stays rim-lit with a warm halo, skin stays warmly lit, the lake stays glittering, the grass stays warm gold-green. No auto-exposure reaction, no re-metering, no highlight recovery, no contrast tightening, no brightness shift of any kind at any moment. The last frame is graded identically to the first.\nBoth lines of dialogue and his line must be spoken clearly and distinctly throughout: every word fully enunciated and intelligible, natural conversational rhythm but never mumbled, never slurred together, never rushed past comprehension. Volume and clarity stay consistent from first word to last.\nThe spin-step movement is physically grounded and controlled: her feet stay in contact with reasonable footing throughout, this is a light skip and turn, not a leap, not airborne, not a choreographed dance move, it reads as a spontaneous candid burst of movement a real person might do without thinking, not a performance for the camera. It happens once, is never repeated, and is never held as a pose.\nSkin is never smooth. Both her skin and his keep visible pores, fine texture, small unevenness, faint natural freckling across her nose and cheeks, and a natural sheen where the sun catches. No smoothing, no retouching, no waxy or plastic skin, no beauty filter.\nVisible film grain across the whole frame at all times, warm and fine, in shadow and bright areas alike.\nThe handheld must be obvious throughout. He is walking while filming, one hand, constant drift, small dips, late corrections, horizon never level for long.\nEvery movement has a visible beginning, middle and end. Nothing is already done, nothing appears mid motion, nobody teleports.\nThe tilt on \"workflow\" is a small handheld movement toward the sun and straight back with her in frame the entire time, not a swing off her.\nNo unnatural camera work anywhere: no zoom, no punch ins, no whips, no smears, no snap movements, no digital effects, no stabilisation, no speed changes.\nNo flash fires, no strobe, no white frame, no photograph is taken, no shutter sound, no camera click.\nExactly one autofocus hunt on her and one on him. No other focus changes.\nThe camera filming this is never seen. The person holding it never speaks and never appears.\nHer left hand holds the bag strap at her shoulder for the entire clip except during the spin, where it may lift naturally with the motion and settle back after; it never swings free or is set down. Her right hand is her talking hand. The hands never swap roles.\n[MAN] never films and never holds the camera. He is not in frame until the camera turns right at 11.0s. He never touches the camera, never covers the lens.\n[MAN] is framed close, roughly 1 metre from the lens: head and upper body cut at the waist. His legs are never fully in frame.\nShe goes left. He comes from the right and follows her left.\nWind: constant light breeze throughout, lifting loose strands of her hair the whole clip, intensifying naturally during the spin.\nBackground park life continues naturally and unposed throughout: walkers on the path, seated groups on the grass, the sailboat drifting slowly on the lake. Nobody looks at the camera, nobody reacts to her spin, nobody freezes.\nShe never performs for the camera: the camera follows her, she does not adjust for it, her body keeps its own rhythm. Only her eyes come to the lens, landing casually and drifting off, holding briefly only on \"There isn't.\" She blinks naturally, takes small natural breaths, keeps her mouth and brows alive between words. She is never completely still in any frame.\nShe speaks at natural conversational tempo and never drags: all three lines run as flowing, fully intelligible phrases with only small breaths in them, no long gaps between items, finishing a little early rather than late.\nHer gestures are all clearly different from each other, all candid, never staged, and none of them point at herself. At no point does she gesture toward or indicate her own body, chest or torso.\nShe drifts off centre and is never locked to the middle of the frame.\nDialogue is spoken exactly once, exactly as written, in this order: \"You see videos like this and assume there's some crazy prompt behind them.\" / \"There isn't.\" / \"The real trick is a simple workflow most creators completely skip.\" / \"Let me show you mine.\" No added words, no repeats, no fourth line from her, no second line from him. Her lines are hers, his line is his.\n[MAN] wears no sunglasses, eyes bare and visible.\nThe clip ends the instant [MAN] starts moving after her, mid motion, mid step. No beat after.\n\n=== AUDIO ===\nEverything is external phone mic sound as captured, raw and unprocessed: thin, a little boxy, light auto gain pumping, handling noise, wind hitting the microphone directly once or twice, no denoising, no polish. No music, no sound effects, no narrator, no on screen text. No sound is attached to any camera movement, the tilt and the turn are silent, the focus hunts are silent.\nHer voice sits at natural outdoor distance, a few metres from the mic, open and airy with no room reverb, clear and intelligible throughout, never close mic, never dry, never studio. It gets slightly quieter whenever she turns her head away and clearer whenever her face comes back toward the lens.\nHis voice is picked up by the same phone in the breeze, the same thin mic and modest level as hers, clear and fully intelligible, never close mic and never louder or sharper than she was, with wind gusting across it.\nSound palette: water lapping gently at the lake edge, a constant light breeze on the mic, distant birds, her boots on loose gravel, the soft swish of fabric and hair during the spin, her small breathy laugh, other walkers' footsteps passing behind, his steps on gravel, indistinct distant park chatter, and, faint and easy to miss somewhere in the middle of the clip, a bicycle bell ringing further off along the path.\n\n=== VOICE ===\nBoth performances must sound fully human and unscripted, never synthesized, and both must be delivered with clear, unmistakable diction: natural pitch variation across each phrase, small breaths audible between clauses, contractions used naturally (\"there's,\" \"let me\"), a little vocal fry at the ends of phrases, an occasional mouth click, slightly uneven pacing rather than flat even TTS cadence, but never so casual that a word becomes unintelligible. No robotic evenness, no over-articulation, no studio-clean delivery, no mumbling, no swallowed syllables.\nHer: quiet, silky American accent, relaxed and unbothered, talking to whoever is filming her, not to an audience. Natural conversational speed, each line a flowing, fully clear phrase, finishing a little early rather than late. Line 1a is knowing and easy. \"There isn't\" lands flat and certain. Line 2 is confident inventory that turns warm and pleased on the last four words.\nHim: slight Australian accent, natural and friendly, easy grin, quiet certainty, every word distinct. \"Let me show you mine\" lands unhurried with the smallest weight on \"mine,\" carried by the smile.",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/P5PfsGGsz5",
+        "expandedUrl": "https://x.com/abxxai/status/2098062029609476495/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2098061947451453440/img/1Q4uvGrM2StjDxSV.jpg",
+        "displayUrl": "pic.x.com/P5PfsGGsz5",
+        "indices": [
+          0,
+          0
+        ],
+        "alt": null,
+        "width": 1920,
+        "height": 1080,
+        "largeWidth": 1920,
+        "largeHeight": 1080,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 15050,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098061947451453440/vid/avc1/1920x1080/y8anggeLJhQ7ptut.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098061947451453440/vid/avc1/1280x720/CTkBpldlDojJnZSe.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098061947451453440/vid/avc1/640x360/wnR9Djl38rt2mv_p.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098061947451453440/vid/avc1/480x270/J4ENuwyAMfeCwtVf.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2098061947451453440/pl/hmHlGtqavhuOfRCA.m3u8?tag=16",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "e3d264f33e9820817eb5ea3ae27970a192d8317433767f15cc9eef496af35f0a"
+    },
+    {
+      "id": "2098062129966551545",
+      "source": "https://x.com/abxxai/status/2098062129966551545",
+      "createdAt": "Thu Sep 10 14:52:46 +0000 2026",
+      "text": "5/ @higgsfield Genjutsu\n\nMade this inside Higgsfield AI Genjutsu\n\nThis is the part most people still aren’t using properly.\n\nUpload my original video into Genjutsu, attach both character sheets, then use a simple prompt like:\n\nReplace the girl in the video with the girl in @[Image 1]. Keep everything else the same.\n\nThat’s it.\n\nThe motion, camera, timing, and scene stay intact. Only the character changes.",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/3TSKixeGsN",
+        "expandedUrl": "https://x.com/abxxai/status/2098062129966551545/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2098062042804727808/img/zhgGca_DUzN8WVw5.jpg",
+        "displayUrl": "pic.x.com/3TSKixeGsN",
+        "indices": [
+          0,
+          0
+        ],
+        "alt": null,
+        "width": 1920,
+        "height": 1080,
+        "largeWidth": 1920,
+        "largeHeight": 1080,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 28041,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098062042804727808/vid/avc1/1920x1080/FIWWVqz5uudrZGvt.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098062042804727808/vid/avc1/1280x720/NLqyDfUImLuUadf8.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098062042804727808/vid/avc1/640x360/oPbS9w7b9p77HbKj.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098062042804727808/vid/avc1/480x270/spdjMm6h9wNT1nD7.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2098062042804727808/pl/x8yzhaWipFqmrJRZ.m3u8?tag=16",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "9b3aafcb4741b83e6697a17a8abea66ad67e4f5877d5bf5776e144ef63e8953c"
+    }
+  ],
+  "raw_sha256": "f54c639a245bf6c3cbe886c5bfc5708861ce3da43d6b37150bd64b0712d98fb2"
+}

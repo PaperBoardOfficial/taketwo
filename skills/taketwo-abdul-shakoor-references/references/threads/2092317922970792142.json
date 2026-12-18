@@ -1,0 +1,60 @@
+{
+  "id": "2092317922970792142",
+  "date": "2026-08-25",
+  "profile_date": "2026-08-25T18:27:20.000Z",
+  "title": "the negotiations failed by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2092317922970792142",
+      "source": "https://x.com/abxxai/status/2092317922970792142",
+      "createdAt": "Tue Aug 25 18:27:20 +0000 2026",
+      "text": "the negotiations failed\n\n15 seconds, nobody caught it. made with Seedance 2.5 3D reference, human motion retargeted onto real cats\n\n#DreaminaAI #DreaminaSeedance25 #DreaminaAI3DContest https://t.co/ks47mAgeQ5",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/ks47mAgeQ5",
+        "expandedUrl": "https://x.com/abxxai/status/2092317922970792142/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2092317869795323904/img/WaWUXbkDy_HodEe_.jpg",
+        "displayUrl": "pic.x.com/ks47mAgeQ5",
+        "indices": [
+          185,
+          208
+        ],
+        "alt": null,
+        "width": 3840,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 15000,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2092317869795323904/vid/avc1/1280x720/QxinALUriDj87Gra.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2092317869795323904/vid/avc1/640x360/UKfE4xzb_M4_3AHk.mp4?tag=14",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2092317869795323904/vid/avc1/480x270/RZxQM_hFZleRL3ZH.mp4?tag=14",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2092317869795323904/pl/-ZjbZ_pY-verzO3V.m3u8?tag=14&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "67d21c8ab894ff273dbd042e8f5e7b53bfcf4cab8c20b9a66589a82b4c1f0972"
+    }
+  ],
+  "raw_sha256": "99b3dcbe916a77b3b4745f46d5f22549ddb6867e4616e88aa6d3209e98bf9c91"
+}

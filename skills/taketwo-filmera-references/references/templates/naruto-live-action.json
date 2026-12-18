@@ -1,0 +1,1832 @@
+{
+  "template": {
+    "id": "e2595f25-c1c5-4f71-9500-a3d2a9bdcb53",
+    "project_id": "b19ae9e7-5609-42df-9209-436261b5d4d5",
+    "title": "Naruto Live Action",
+    "description": "Free AI workflow with prompts",
+    "categories": [
+      "short_film",
+      "trending"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/ed41d18f-ec3d-40f9-b516-a7b8f8857d46.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 1296,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": {
+      "url": "https://x.com/EHuanglu/status/2091381079076925699",
+      "authorName": "el.cine",
+      "authorHandle": "EHuanglu",
+      "authorAvatarUrl": "https://pbs.twimg.com/profile_images/1793460098867838976/hoeoWt9M_400x400.jpg",
+      "viewCount": 403028
+    }
+  },
+  "nodes": [
+    {
+      "id": "b1d70bbf-7d05-4e7d-9973-aa93d142ea10",
+      "type": "video-gen",
+      "file_id": "498e00a7-7791-418e-b254-7b57fdf3f761",
+      "parent_id": null,
+      "x": 10.1752701080432,
+      "y": 235,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen01",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-b5625b42a1be83a2"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 16,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "aa6ed8d0-2469-41bc-86e8-1c11d2ba495c",
+          "node_id": "b1d70bbf-7d05-4e7d-9973-aa93d142ea10",
+          "position": 0,
+          "job_id": null,
+          "file_id": "498e00a7-7791-418e-b254-7b57fdf3f761",
+          "media_take_id": "ef85eea3-bb9e-4a87-bed9-c7b46da4df27",
+          "resolvedTakeId": "ef85eea3-bb9e-4a87-bed9-c7b46da4df27",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/8b179092-b67b-477c-ba70-a87ead1f8b7d.png",
+          "duration_s": 15.666666666666666,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-b5625b42a1be83a2"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 16,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/e074cb30-bdc4-4af2-8801-28c117a6a548.png",
+                "name": "Still 2026-08-22 194358_1.104.9"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/8b179092-b67b-477c-ba70-a87ead1f8b7d.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/8cc1a82f-ebc9-49ad-9592-ffbb1935b164.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/ef85eea3-bb9e-4a87-bed9-c7b46da4df27.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "5fbd727d-e6cb-4d2f-8f63-d3c191804d88",
+          "node_id": "b1d70bbf-7d05-4e7d-9973-aa93d142ea10",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-b5625b42a1be83a2"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "57bad048-6e07-4083-ace4-6797c115415e",
+      "type": "video-gen",
+      "file_id": "bc12a94e-8fcc-4ebb-aa0a-a13eb830383f",
+      "parent_id": null,
+      "x": 348.253301320528,
+      "y": 235,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen02",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-db613a79103a37ba"
+        },
+        "modelId": "seedance-2.0-mini",
+        "durationS": 13
+      },
+      "takes": [
+        {
+          "id": "2fbeb7df-b762-4fee-951a-f51d8cf7edec",
+          "node_id": "57bad048-6e07-4083-ace4-6797c115415e",
+          "position": 0,
+          "job_id": null,
+          "file_id": "bc12a94e-8fcc-4ebb-aa0a-a13eb830383f",
+          "media_take_id": "8b2b797c-8e18-4b7e-ac7f-19dad29cf421",
+          "resolvedTakeId": "8b2b797c-8e18-4b7e-ac7f-19dad29cf421",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/223c3666-5cf6-41d4-aeb0-6d2dedc4cb65.png",
+          "duration_s": 12.5,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-db613a79103a37ba"
+            },
+            "modelId": "seedance-2.0-mini",
+            "settings": {
+              "durationS": 13
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/223c3666-5cf6-41d4-aeb0-6d2dedc4cb65.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/951ad572-fe92-4e7f-bc86-66ec8b8aba60.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/8b2b797c-8e18-4b7e-ac7f-19dad29cf421.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "4f085ae1-483a-4d24-b2b2-208d2ce8d59c",
+          "node_id": "57bad048-6e07-4083-ace4-6797c115415e",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-db613a79103a37ba"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "3d337e0b-644d-4b87-88ea-6bf7fb1cf50b",
+      "type": "video-gen",
+      "file_id": "06a0a0fe-a3c3-4816-b837-97df071841d2",
+      "parent_id": null,
+      "x": 1050.41536614646,
+      "y": 235,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen04",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-d51c5e4b3fae468f"
+        },
+        "modelId": "seedance-2.0-mini",
+        "durationS": 14
+      },
+      "takes": [
+        {
+          "id": "45fea8e2-d63d-47f6-a12b-6d6205270da2",
+          "node_id": "3d337e0b-644d-4b87-88ea-6bf7fb1cf50b",
+          "position": 0,
+          "job_id": null,
+          "file_id": "06a0a0fe-a3c3-4816-b837-97df071841d2",
+          "media_take_id": "e9198fce-cc7a-4370-a66d-ae741d018007",
+          "resolvedTakeId": "e9198fce-cc7a-4370-a66d-ae741d018007",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/87e81d21-3d0e-44df-ad7a-15c36a02e9e3.png",
+          "duration_s": 14.208333333333334,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-d51c5e4b3fae468f"
+            },
+            "modelId": "seedance-2.0-mini",
+            "settings": {
+              "durationS": 14
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/3493a91f-6779-4546-8e3c-1f936673f009.png",
+                "name": "image_character_11"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a6be1e5e-70af-4ae1-8d0c-da40cda91c6e.png",
+                "name": "image_character_03"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/87e81d21-3d0e-44df-ad7a-15c36a02e9e3.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/9445cfc3-09d8-43d4-a125-d794e4958aa5.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/e9198fce-cc7a-4370-a66d-ae741d018007.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "2aaf68f7-7b38-4b69-95e5-8c2630969578",
+          "node_id": "3d337e0b-644d-4b87-88ea-6bf7fb1cf50b",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-d51c5e4b3fae468f"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "24471b99-eeeb-4f15-b805-3eb7ff37586d",
+      "type": "video-gen",
+      "file_id": "8078b0e2-d089-4217-9fdd-5615aa790179",
+      "parent_id": null,
+      "x": 10.1752701080432,
+      "y": 488.933973589436,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen05",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-a25553693877e227"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 17,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "59a360f2-6311-4a46-8201-80a0eb5aa5ac",
+          "node_id": "24471b99-eeeb-4f15-b805-3eb7ff37586d",
+          "position": 0,
+          "job_id": null,
+          "file_id": "8078b0e2-d089-4217-9fdd-5615aa790179",
+          "media_take_id": "72b35ce5-295a-47bd-acd2-d9c2a2a74934",
+          "resolvedTakeId": "72b35ce5-295a-47bd-acd2-d9c2a2a74934",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/58733db6-af4c-49ab-af68-7fb91dd91652.png",
+          "duration_s": 17.166666666666668,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-a25553693877e227"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 17,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/58733db6-af4c-49ab-af68-7fb91dd91652.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/d8aa37dc-a762-4e80-ad9f-e81b044026c8.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/72b35ce5-295a-47bd-acd2-d9c2a2a74934.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "d7881cb5-46b0-4864-a676-2361cf6006ad",
+          "node_id": "24471b99-eeeb-4f15-b805-3eb7ff37586d",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-a25553693877e227"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "6d979dc1-868e-4495-b4d1-14a2ef5fbbec",
+      "type": "video-gen",
+      "file_id": "a36407ca-8926-4c52-93ba-6cb30f94d5e9",
+      "parent_id": null,
+      "x": 348.253301320528,
+      "y": 488.933973589436,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen06",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-3a347846f41fa309"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 16,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "bfd92602-acd6-4dd9-ab03-075230508bf2",
+          "node_id": "6d979dc1-868e-4495-b4d1-14a2ef5fbbec",
+          "position": 0,
+          "job_id": null,
+          "file_id": "a36407ca-8926-4c52-93ba-6cb30f94d5e9",
+          "media_take_id": "be191b0f-4382-4cd6-862d-2014d1a6238d",
+          "resolvedTakeId": "be191b0f-4382-4cd6-862d-2014d1a6238d",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/e2d9f0d6-5fa7-4b4f-9434-d1704d29c1e8.png",
+          "duration_s": 15.583333333333334,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-3a347846f41fa309"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 16,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/e2d9f0d6-5fa7-4b4f-9434-d1704d29c1e8.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/7d08efc3-ee77-4108-a3c4-9601afff9020.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/be191b0f-4382-4cd6-862d-2014d1a6238d.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "239067af-e07a-4ba8-86f0-bf08cfb4b08a",
+          "node_id": "6d979dc1-868e-4495-b4d1-14a2ef5fbbec",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-3a347846f41fa309"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "e0013704-1bcc-4793-9c5b-0fc3534e31d7",
+      "type": "video-gen",
+      "file_id": "f6ccbe0e-eabf-4c57-96c2-41d698cc08f2",
+      "parent_id": null,
+      "x": 695,
+      "y": 488.933973589436,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen07",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-a4ccd16075273e95"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 16,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "1df63fd1-2544-4c07-a002-1ef60abff208",
+          "node_id": "e0013704-1bcc-4793-9c5b-0fc3534e31d7",
+          "position": 0,
+          "job_id": null,
+          "file_id": "f6ccbe0e-eabf-4c57-96c2-41d698cc08f2",
+          "media_take_id": "3e22986d-da12-4444-946c-e391711a6ae6",
+          "resolvedTakeId": "3e22986d-da12-4444-946c-e391711a6ae6",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/ca9aa7c8-a736-42af-8e3a-171c89e56a45.png",
+          "duration_s": 15.916666666666666,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-a4ccd16075273e95"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 16,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/ca9aa7c8-a736-42af-8e3a-171c89e56a45.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/91e2b091-57e7-42f0-a2f2-b0b4ad5c91d7.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/3e22986d-da12-4444-946c-e391711a6ae6.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "023e46bb-287d-4b16-a1d7-61592de4fb35",
+          "node_id": "e0013704-1bcc-4793-9c5b-0fc3534e31d7",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-a4ccd16075273e95"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "2e5b98be-ae53-457d-af28-e1ff872f96ce",
+      "type": "video-gen",
+      "file_id": "09d61f30-096f-495a-9c3a-0a07dcbcd8d1",
+      "parent_id": null,
+      "x": 1050.41536614646,
+      "y": 482.807923169268,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen08",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-4ac29f63fe886f14"
+        },
+        "modelId": "seedance-2.0-mini",
+        "durationS": 15
+      },
+      "takes": [
+        {
+          "id": "d31c678a-0ba4-4c64-80fa-2d4260f03448",
+          "node_id": "2e5b98be-ae53-457d-af28-e1ff872f96ce",
+          "position": 0,
+          "job_id": null,
+          "file_id": "09d61f30-096f-495a-9c3a-0a07dcbcd8d1",
+          "media_take_id": "8d725ec3-2e14-4666-acc3-dde669bacc3b",
+          "resolvedTakeId": "8d725ec3-2e14-4666-acc3-dde669bacc3b",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/04f0cffe-209c-4ea4-9d5f-99ce13747cb4.png",
+          "duration_s": 15.291666666666666,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-4ac29f63fe886f14"
+            },
+            "modelId": "seedance-2.0-mini",
+            "settings": {
+              "durationS": 15
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/04f0cffe-209c-4ea4-9d5f-99ce13747cb4.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/639ef16f-878e-4c3d-96c2-5a3f316e7994.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/8d725ec3-2e14-4666-acc3-dde669bacc3b.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "5250a89c-ce49-47a5-b1ff-284ce56da376",
+          "node_id": "2e5b98be-ae53-457d-af28-e1ff872f96ce",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-4ac29f63fe886f14"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "8af6c978-561f-4388-b40d-ba700acbaed2",
+      "type": "video-gen",
+      "file_id": "60df661e-70cc-4fe4-959d-6862ef408c9d",
+      "parent_id": null,
+      "x": 10.1752701080432,
+      "y": 743.715486194478,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen09",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-bd3c0293bb2b264c"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 16,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "f005fcce-6550-4e78-88f2-96af9e616c63",
+          "node_id": "8af6c978-561f-4388-b40d-ba700acbaed2",
+          "position": 0,
+          "job_id": null,
+          "file_id": "60df661e-70cc-4fe4-959d-6862ef408c9d",
+          "media_take_id": "dbe0c2d9-03d5-4c43-a125-a3567f6086ac",
+          "resolvedTakeId": "dbe0c2d9-03d5-4c43-a125-a3567f6086ac",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/566b0c8e-a879-4ade-a554-f1e42182a9a0.png",
+          "duration_s": 16.458333333333332,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-bd3c0293bb2b264c"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 16,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/566b0c8e-a879-4ade-a554-f1e42182a9a0.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/937c8364-d4bd-40b9-8601-7a2e71121106.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/dbe0c2d9-03d5-4c43-a125-a3567f6086ac.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "a0f8f35d-2838-44dd-956a-f95164a588b6",
+          "node_id": "8af6c978-561f-4388-b40d-ba700acbaed2",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-bd3c0293bb2b264c"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "81a153ab-caae-425a-a808-8023715eafe7",
+      "type": "video-gen",
+      "file_id": "77c2a436-9490-4648-bf4c-60581105c0b9",
+      "parent_id": null,
+      "x": 348.253301320528,
+      "y": 743.715486194478,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen10",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-94e803bd1a408ace"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 18,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "ff8de065-6eb7-4b00-b184-d1311840806a",
+          "node_id": "81a153ab-caae-425a-a808-8023715eafe7",
+          "position": 0,
+          "job_id": null,
+          "file_id": "77c2a436-9490-4648-bf4c-60581105c0b9",
+          "media_take_id": "d3b9b307-9109-47e7-94b8-84462f406454",
+          "resolvedTakeId": "d3b9b307-9109-47e7-94b8-84462f406454",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a98b6902-789e-468a-8e54-8cbe53447024.png",
+          "duration_s": 17.916666666666668,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-94e803bd1a408ace"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 18,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a98b6902-789e-468a-8e54-8cbe53447024.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/1d91193f-2fc9-47e5-9795-8415257200ec.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/d3b9b307-9109-47e7-94b8-84462f406454.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "cfbf73af-4725-401e-b211-6e34000faca2",
+          "node_id": "81a153ab-caae-425a-a808-8023715eafe7",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-94e803bd1a408ace"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "89e6329d-7429-4355-80bf-e66c3822ba89",
+      "type": "video-gen",
+      "file_id": "eb66fa60-8313-4885-a11a-72d4f4dec738",
+      "parent_id": null,
+      "x": 695,
+      "y": 730.962785114045,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen11",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-6b58caff5a011bd5"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 19,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "16ecf820-7066-4c8a-a56e-a1af7b4f9088",
+          "node_id": "89e6329d-7429-4355-80bf-e66c3822ba89",
+          "position": 0,
+          "job_id": null,
+          "file_id": "eb66fa60-8313-4885-a11a-72d4f4dec738",
+          "media_take_id": "760c6757-afb3-46ce-a035-3ea62eb4a4b0",
+          "resolvedTakeId": "760c6757-afb3-46ce-a035-3ea62eb4a4b0",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/098c25d5-7cb1-462d-bbea-e17b79ed4c0e.png",
+          "duration_s": 19.166666666666668,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-6b58caff5a011bd5"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 19,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/098c25d5-7cb1-462d-bbea-e17b79ed4c0e.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/2cc51357-a404-4f92-b57d-4810a0d7bdf4.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/760c6757-afb3-46ce-a035-3ea62eb4a4b0.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "a25016cb-71ed-41e0-b0ba-41b65575c68d",
+          "node_id": "89e6329d-7429-4355-80bf-e66c3822ba89",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-6b58caff5a011bd5"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "9d5c8e49-3324-4f29-83dd-e47125f43959",
+      "type": "video-gen",
+      "file_id": "33e21f44-8304-4e03-83b8-407ed141a586",
+      "parent_id": null,
+      "x": 1050.41536614646,
+      "y": 730.962785114045,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen12",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-03d2fb8e326cce4b"
+        },
+        "modelId": "seedance-2.0-mini",
+        "durationS": 15
+      },
+      "takes": [
+        {
+          "id": "19a53634-69ca-486a-9cae-79b1952fd7b8",
+          "node_id": "9d5c8e49-3324-4f29-83dd-e47125f43959",
+          "position": 0,
+          "job_id": null,
+          "file_id": "33e21f44-8304-4e03-83b8-407ed141a586",
+          "media_take_id": "860c3fa5-cc17-48ae-b253-cb4f5f44c903",
+          "resolvedTakeId": "860c3fa5-cc17-48ae-b253-cb4f5f44c903",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/805ef22a-2077-46d5-a5c2-2cbe8bc598b8.png",
+          "duration_s": 14.666666666666666,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-03d2fb8e326cce4b"
+            },
+            "modelId": "seedance-2.0-mini",
+            "settings": {
+              "durationS": 15
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/805ef22a-2077-46d5-a5c2-2cbe8bc598b8.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/0b0a7562-0153-4291-a007-530c3f11c17a.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/860c3fa5-cc17-48ae-b253-cb4f5f44c903.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "7f463469-c997-47cb-b174-c43a399243d2",
+          "node_id": "9d5c8e49-3324-4f29-83dd-e47125f43959",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-03d2fb8e326cce4b"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "ffd53f9e-41d7-4bad-a803-94a7e84aeef3",
+      "type": "video-gen",
+      "file_id": "5c9d02d5-70d6-40a6-b2cf-400d1bf727aa",
+      "parent_id": null,
+      "x": 10.1752701080432,
+      "y": 981.159663865546,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen13",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-070cae8c5ee5646a"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 16,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "c8b0dca1-8f5b-40ac-bc4a-5ac0ca9e42f6",
+          "node_id": "ffd53f9e-41d7-4bad-a803-94a7e84aeef3",
+          "position": 0,
+          "job_id": null,
+          "file_id": "5c9d02d5-70d6-40a6-b2cf-400d1bf727aa",
+          "media_take_id": "c572a252-f5b5-46cd-b1d0-4e1b46c51e86",
+          "resolvedTakeId": "c572a252-f5b5-46cd-b1d0-4e1b46c51e86",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a9bff735-51ac-40b9-bce5-89680beba276.png",
+          "duration_s": 15.875,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-070cae8c5ee5646a"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 16,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a9bff735-51ac-40b9-bce5-89680beba276.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/9a9824bb-36c0-4985-8a3c-8478dce9a8f2.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/c572a252-f5b5-46cd-b1d0-4e1b46c51e86.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "f3d72c2a-dbbf-44de-9935-97d7275c818c",
+          "node_id": "ffd53f9e-41d7-4bad-a803-94a7e84aeef3",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-070cae8c5ee5646a"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "cb74d2ee-9a79-47b3-8480-f94045e53f85",
+      "type": "video-gen",
+      "file_id": "8cac9217-51bb-41e3-9c91-93dc59a2a19c",
+      "parent_id": null,
+      "x": 348.253301320528,
+      "y": 981.159663865546,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen14",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-a0381f0e6ad48f80"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 19,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "d40b6a82-3574-4e8b-9af5-ad3eea072129",
+          "node_id": "cb74d2ee-9a79-47b3-8480-f94045e53f85",
+          "position": 0,
+          "job_id": null,
+          "file_id": "8cac9217-51bb-41e3-9c91-93dc59a2a19c",
+          "media_take_id": "a1503f44-84ac-4453-93e2-dba1c305993a",
+          "resolvedTakeId": "a1503f44-84ac-4453-93e2-dba1c305993a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/b6bd954a-44e8-466b-badc-45da010d7995.png",
+          "duration_s": 18.666666666666668,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-a0381f0e6ad48f80"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 19,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/b6bd954a-44e8-466b-badc-45da010d7995.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/6e99b536-9b03-477b-8030-69dbc4c8f8f7.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/a1503f44-84ac-4453-93e2-dba1c305993a.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "540bf21f-669c-499f-addf-39c7a9de37f3",
+          "node_id": "cb74d2ee-9a79-47b3-8480-f94045e53f85",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-a0381f0e6ad48f80"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "d6868153-9820-4118-b0d8-71dbf7838cc2",
+      "type": "image-ref",
+      "file_id": "092d74f0-8b2c-4fbb-8358-91cd112b8bd7",
+      "parent_id": null,
+      "x": -833.27375353228,
+      "y": 255,
+      "w": null,
+      "h": null,
+      "title": "KAKASHI",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "voice": {
+          "label": "",
+          "description": "",
+          "referenceAudioUrl": null
+        },
+        "prompt": {
+          "prompt_ref": "fm-179de3be2ec86ed1"
+        }
+      },
+      "takes": [
+        {
+          "id": "4ff2cfce-5c8f-4f76-818d-95d93296696f",
+          "node_id": "d6868153-9820-4118-b0d8-71dbf7838cc2",
+          "position": 0,
+          "job_id": null,
+          "file_id": "092d74f0-8b2c-4fbb-8358-91cd112b8bd7",
+          "media_take_id": "6b2a4eda-74e9-47ae-b361-076e0db86cf3",
+          "resolvedTakeId": "6b2a4eda-74e9-47ae-b361-076e0db86cf3",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/b0e90c79-880c-4f28-92d1-70ca597c4aa9.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-179de3be2ec86ed1"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/c0beeb07-863a-461b-b90f-97d01c18cc43.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/b0e90c79-880c-4f28-92d1-70ca597c4aa9.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "5132edf0-68e4-4768-b435-85b0d90af4b5",
+      "type": "image-ref",
+      "file_id": "c13a4fff-b0f7-49d2-b47f-cffe1a71af9c",
+      "parent_id": null,
+      "x": -584.981492264685,
+      "y": 247.14333531773,
+      "w": null,
+      "h": null,
+      "title": "KAKASHI 2",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-179de3be2ec86ed1"
+        }
+      },
+      "takes": [
+        {
+          "id": "5f6ce1ca-ff2d-4e4c-bbc2-bd7ffd8ad32e",
+          "node_id": "5132edf0-68e4-4768-b435-85b0d90af4b5",
+          "position": 0,
+          "job_id": null,
+          "file_id": "c13a4fff-b0f7-49d2-b47f-cffe1a71af9c",
+          "media_take_id": "b5a51897-ec56-4fe0-9525-dedcfa5f0f14",
+          "resolvedTakeId": "b5a51897-ec56-4fe0-9525-dedcfa5f0f14",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/8222b699-b4b7-4f35-b54f-68d03e3da6cf.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-179de3be2ec86ed1"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/c82f1b99-f1ae-46ef-b054-177b32a4beac.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/8222b699-b4b7-4f35-b54f-68d03e3da6cf.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "d9031ce2-b8e4-42bd-aef1-33db9c9c918f",
+      "type": "image-ref",
+      "file_id": "b2a68fc7-c2d8-4cda-9b9f-23d64f7a5952",
+      "parent_id": null,
+      "x": -336.68923099709,
+      "y": 255,
+      "w": null,
+      "h": null,
+      "title": "ITADORI",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-57e1a8a3a1ffeea9"
+        }
+      },
+      "takes": [
+        {
+          "id": "e2e25953-8f05-44a3-827f-ff9fa079935c",
+          "node_id": "d9031ce2-b8e4-42bd-aef1-33db9c9c918f",
+          "position": 0,
+          "job_id": null,
+          "file_id": "b2a68fc7-c2d8-4cda-9b9f-23d64f7a5952",
+          "media_take_id": "4760c518-6271-4598-9dad-01017bef1404",
+          "resolvedTakeId": "4760c518-6271-4598-9dad-01017bef1404",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a6be1e5e-70af-4ae1-8d0c-da40cda91c6e.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-57e1a8a3a1ffeea9"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/aaf78749-acc4-42ed-9b4c-a90bfa1cfaf8.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a6be1e5e-70af-4ae1-8d0c-da40cda91c6e.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "3092501a-1831-490a-a9c7-d5ddeeeb6f95",
+      "type": "image-ref",
+      "file_id": "89a07f90-6d4c-454e-983f-fc4920f6572a",
+      "parent_id": null,
+      "x": -833.27375353228,
+      "y": 453,
+      "w": null,
+      "h": null,
+      "title": "ROCK LEE",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-ce3ccc5c656994e0"
+        }
+      },
+      "takes": [
+        {
+          "id": "3d0e8cd4-e639-479a-9aec-d960ca7c9e89",
+          "node_id": "3092501a-1831-490a-a9c7-d5ddeeeb6f95",
+          "position": 0,
+          "job_id": null,
+          "file_id": "89a07f90-6d4c-454e-983f-fc4920f6572a",
+          "media_take_id": "e41062a0-4adf-4b1f-8c22-ba55c2eaa259",
+          "resolvedTakeId": "e41062a0-4adf-4b1f-8c22-ba55c2eaa259",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a4cf5dad-004f-43fa-8db3-b55905907f2b.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-ce3ccc5c656994e0"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/f2bae03b-9a30-4bf5-9b84-bb0809340223.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/a4cf5dad-004f-43fa-8db3-b55905907f2b.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "f12f2584-a020-48f3-a18f-4a2769d52466",
+      "type": "image-ref",
+      "file_id": "7cb2f1d4-3b9c-4b77-af96-c172a330fa2c",
+      "parent_id": null,
+      "x": -584.981492264685,
+      "y": 453,
+      "w": null,
+      "h": null,
+      "title": "TSUNADE",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-0ef148eacd78cc24"
+        }
+      },
+      "takes": [
+        {
+          "id": "fbe6f20b-77dc-4136-84f6-7bfeb08d4c10",
+          "node_id": "f12f2584-a020-48f3-a18f-4a2769d52466",
+          "position": 0,
+          "job_id": null,
+          "file_id": "7cb2f1d4-3b9c-4b77-af96-c172a330fa2c",
+          "media_take_id": "8d1209e1-1145-4a5b-82e7-65725a17a110",
+          "resolvedTakeId": "8d1209e1-1145-4a5b-82e7-65725a17a110",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/bd2b406c-d8d8-49a6-b043-4abada8e398a.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-0ef148eacd78cc24"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/e2ebd152-3596-407c-807d-2aba2c10efb6.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/bd2b406c-d8d8-49a6-b043-4abada8e398a.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "4860608e-374e-4f7e-a643-4a46a2dbdceb",
+      "type": "image-ref",
+      "file_id": "6da7586d-0cfd-4d2b-b447-6078181db2ac",
+      "parent_id": null,
+      "x": -336.68923099709,
+      "y": 453,
+      "w": null,
+      "h": null,
+      "title": "NEJI",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-346a7aa17539ca50"
+        }
+      },
+      "takes": [
+        {
+          "id": "b33979ca-11af-4f70-bce7-f18fa18be028",
+          "node_id": "4860608e-374e-4f7e-a643-4a46a2dbdceb",
+          "position": 0,
+          "job_id": null,
+          "file_id": "6da7586d-0cfd-4d2b-b447-6078181db2ac",
+          "media_take_id": "7ad572cb-a035-46c6-a09b-c88a5ae3f7ce",
+          "resolvedTakeId": "7ad572cb-a035-46c6-a09b-c88a5ae3f7ce",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/91800c6c-f3d9-45b9-868d-8091afa89825.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-346a7aa17539ca50"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/13827097-a1d3-4170-a0c6-e3a065fb1a58.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/91800c6c-f3d9-45b9-868d-8091afa89825.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "12f1fa7b-289e-47ce-8162-16d50a7c1ebb",
+      "type": "image-ref",
+      "file_id": "041b3307-76c6-421d-bf22-8b9f09b13c5c",
+      "parent_id": null,
+      "x": -584.981492264685,
+      "y": 641.962785114045,
+      "w": null,
+      "h": null,
+      "title": "SASUKE",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-13cc6e55ac3f6776"
+        }
+      },
+      "takes": [
+        {
+          "id": "f2e01579-937d-4a8c-85d2-e143fd2a93d6",
+          "node_id": "12f1fa7b-289e-47ce-8162-16d50a7c1ebb",
+          "position": 0,
+          "job_id": null,
+          "file_id": "041b3307-76c6-421d-bf22-8b9f09b13c5c",
+          "media_take_id": "0ba98f8b-c9f1-48cd-8b3e-ad4109d3b168",
+          "resolvedTakeId": "0ba98f8b-c9f1-48cd-8b3e-ad4109d3b168",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/bdab7e1b-5660-439d-a7cc-993ac64815b9.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-13cc6e55ac3f6776"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/0d111986-2fdc-4c34-94b0-b6165be41fca.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/bdab7e1b-5660-439d-a7cc-993ac64815b9.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+      "type": "image-ref",
+      "file_id": "ff36a7a5-129d-442c-9439-429361919eef",
+      "parent_id": null,
+      "x": -833.27375353228,
+      "y": 641.962785114045,
+      "w": null,
+      "h": null,
+      "title": "NARUTOT1",
+      "best_take": 1,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-1f4a94c5d2555066"
+        },
+        "modelId": "gpt-image-2",
+        "quality": "medium",
+        "background": "auto",
+        "resolution": "1K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "406f5dd0-a160-479f-9652-700fb9fccf13",
+          "node_id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+          "position": 0,
+          "job_id": null,
+          "file_id": "ff36a7a5-129d-442c-9439-429361919eef",
+          "media_take_id": "a1770e8e-7fe1-4896-a9b5-b94e6293827a",
+          "resolvedTakeId": "a1770e8e-7fe1-4896-a9b5-b94e6293827a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/3493a91f-6779-4546-8e3c-1f936673f009.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-1f4a94c5d2555066"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/e074cb30-bdc4-4af2-8801-28c117a6a548.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/3493a91f-6779-4546-8e3c-1f936673f009.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "0c16399d-5fb5-49c4-b053-f09c269c6754",
+      "type": "image-ref",
+      "file_id": "16a8d3db-ead7-4d8c-b64b-6feec297d0ba",
+      "parent_id": null,
+      "x": -336.68923099709,
+      "y": 654.715486194478,
+      "w": null,
+      "h": null,
+      "title": "SAKURA",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-7f77f01137bb32fb"
+        }
+      },
+      "takes": [
+        {
+          "id": "4306217d-3449-4ccd-9f83-6d7c20f9703d",
+          "node_id": "0c16399d-5fb5-49c4-b053-f09c269c6754",
+          "position": 0,
+          "job_id": null,
+          "file_id": "16a8d3db-ead7-4d8c-b64b-6feec297d0ba",
+          "media_take_id": "706cfc6e-f8ee-4cd0-88ba-279c35619f2d",
+          "resolvedTakeId": "706cfc6e-f8ee-4cd0-88ba-279c35619f2d",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/1a10e6bd-8d41-4886-a1bc-1121a51b97bd.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-7f77f01137bb32fb"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/5830992e-fa62-4d2e-9245-c75d04e9f1a7.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/1a10e6bd-8d41-4886-a1bc-1121a51b97bd.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "c81c31e7-520b-45d8-9b4b-d53bda5da5ef",
+      "type": "image-ref",
+      "file_id": "65487754-1360-4ba4-bcd0-0d3cde1ac361",
+      "parent_id": null,
+      "x": -821.488883159219,
+      "y": 832.715486194478,
+      "w": null,
+      "h": null,
+      "title": "NAMI",
+      "best_take": 0,
+      "data": {
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-bcdd570cae441e2a"
+        }
+      },
+      "takes": [
+        {
+          "id": "a06849a8-5d5d-44f5-a9b8-335818aaa850",
+          "node_id": "c81c31e7-520b-45d8-9b4b-d53bda5da5ef",
+          "position": 0,
+          "job_id": null,
+          "file_id": "65487754-1360-4ba4-bcd0-0d3cde1ac361",
+          "media_take_id": "44135a2c-1148-4d63-91ab-f3c635ccbdf3",
+          "resolvedTakeId": "44135a2c-1148-4d63-91ab-f3c635ccbdf3",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/f10a0281-ec22-4d4d-a74d-67665e803616.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-bcdd570cae441e2a"
+            },
+            "credits": 10,
+            "modelId": "gpt-image-2",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/7fe6509f-d64f-49d2-9a32-7fd1d3495175.png"
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "1K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/f10a0281-ec22-4d4d-a74d-67665e803616.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "f4c66c1b-a096-49f2-8013-e175e764acfb",
+      "type": "video-gen",
+      "file_id": "dd121f29-259d-4e31-b078-78dd2be73369",
+      "parent_id": null,
+      "x": 695,
+      "y": 235,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Naruto_Gen03",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-9cef49c0b157acbc"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 17,
+        "resolution": "720p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "61fae33a-e4d4-4fa4-a94d-a5210b733519",
+          "node_id": "f4c66c1b-a096-49f2-8013-e175e764acfb",
+          "position": 0,
+          "job_id": null,
+          "file_id": "dd121f29-259d-4e31-b078-78dd2be73369",
+          "media_take_id": "d68e0032-bdb5-42dc-ad48-302c9a00c1a3",
+          "resolvedTakeId": "d68e0032-bdb5-42dc-ad48-302c9a00c1a3",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/58dbd7c3-ba37-4a25-9b31-3b9838430c19.png",
+          "duration_s": 17.25,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-9cef49c0b157acbc"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 17,
+              "resolution": "720p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/f10a0281-ec22-4d4d-a74d-67665e803616.png",
+                "name": "image_character_10"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/bdab7e1b-5660-439d-a7cc-993ac64815b9.png",
+                "name": "image_character_08"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/58dbd7c3-ba37-4a25-9b31-3b9838430c19.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b19ae9e7-5609-42df-9209-436261b5d4d5/tpl/f1605c8c-b042-4eb2-8360-8e7f7a1569ea.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/d68e0032-bdb5-42dc-ad48-302c9a00c1a3.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "83f8db61-bba9-45c5-91af-3eae306912ae",
+          "node_id": "f4c66c1b-a096-49f2-8013-e175e764acfb",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-9cef49c0b157acbc"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "0448bf46-3fa5-41d5-ab8e-ce8ea43f3bae",
+      "position": 1,
+      "source_id": "d6868153-9820-4118-b0d8-71dbf7838cc2",
+      "target_id": "24471b99-eeeb-4f15-b805-3eb7ff37586d"
+    },
+    {
+      "id": "0ddc4ebb-ce92-4dc1-ae0f-3ad41f9e5646",
+      "position": 2,
+      "source_id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+      "target_id": "24471b99-eeeb-4f15-b805-3eb7ff37586d"
+    },
+    {
+      "id": "65f46a82-30a6-4378-b81b-107df5f8f599",
+      "position": 3,
+      "source_id": "4860608e-374e-4f7e-a643-4a46a2dbdceb",
+      "target_id": "24471b99-eeeb-4f15-b805-3eb7ff37586d"
+    },
+    {
+      "id": "29b4f624-1b5f-424c-91ee-d00935eda4b3",
+      "position": 1,
+      "source_id": "f12f2584-a020-48f3-a18f-4a2769d52466",
+      "target_id": "2e5b98be-ae53-457d-af28-e1ff872f96ce"
+    },
+    {
+      "id": "3643162c-3829-48e9-886e-8fec4e4d78f1",
+      "position": 2,
+      "source_id": "3092501a-1831-490a-a9c7-d5ddeeeb6f95",
+      "target_id": "2e5b98be-ae53-457d-af28-e1ff872f96ce"
+    },
+    {
+      "id": "2b14406a-4b23-432b-a71c-3ab28f4ae1ab",
+      "position": 1,
+      "source_id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+      "target_id": "3d337e0b-644d-4b87-88ea-6bf7fb1cf50b"
+    },
+    {
+      "id": "0bf271e5-efba-464c-9d27-5b8d3d53fbed",
+      "position": 1,
+      "source_id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+      "target_id": "57bad048-6e07-4083-ace4-6797c115415e"
+    },
+    {
+      "id": "2d73a226-cfb2-42b3-b360-5b1fae4ad2da",
+      "position": 1,
+      "source_id": "5132edf0-68e4-4768-b435-85b0d90af4b5",
+      "target_id": "6d979dc1-868e-4495-b4d1-14a2ef5fbbec"
+    },
+    {
+      "id": "1968c5a2-9342-4648-aa57-0ddf22e263f7",
+      "position": 1,
+      "source_id": "0c16399d-5fb5-49c4-b053-f09c269c6754",
+      "target_id": "81a153ab-caae-425a-a808-8023715eafe7"
+    },
+    {
+      "id": "6c8aa58c-a5f0-4982-a2b7-7e66f32099db",
+      "position": 2,
+      "source_id": "d9031ce2-b8e4-42bd-aef1-33db9c9c918f",
+      "target_id": "81a153ab-caae-425a-a808-8023715eafe7"
+    },
+    {
+      "id": "3427d3a8-6b69-46cd-8abb-c3514e7a4e7c",
+      "position": 1,
+      "source_id": "3092501a-1831-490a-a9c7-d5ddeeeb6f95",
+      "target_id": "89e6329d-7429-4355-80bf-e66c3822ba89"
+    },
+    {
+      "id": "c728432e-eab7-4504-9d95-973be8d9c663",
+      "position": 2,
+      "source_id": "12f1fa7b-289e-47ce-8162-16d50a7c1ebb",
+      "target_id": "89e6329d-7429-4355-80bf-e66c3822ba89"
+    },
+    {
+      "id": "595b7ada-5ba1-4a8c-99bf-efdf49d40d6e",
+      "position": 1,
+      "source_id": "3092501a-1831-490a-a9c7-d5ddeeeb6f95",
+      "target_id": "8af6c978-561f-4388-b40d-ba700acbaed2"
+    },
+    {
+      "id": "622dab73-48a0-4f76-8a31-d814d9307886",
+      "position": 2,
+      "source_id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+      "target_id": "8af6c978-561f-4388-b40d-ba700acbaed2"
+    },
+    {
+      "id": "62dd7fae-874b-4f0d-8bd0-f71a330f6139",
+      "position": 1,
+      "source_id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+      "target_id": "9d5c8e49-3324-4f29-83dd-e47125f43959"
+    },
+    {
+      "id": "cc100bf5-93a9-4e13-9076-a7a591ba892e",
+      "position": 2,
+      "source_id": "d9031ce2-b8e4-42bd-aef1-33db9c9c918f",
+      "target_id": "9d5c8e49-3324-4f29-83dd-e47125f43959"
+    },
+    {
+      "id": "5d9cf99b-6775-483e-971d-a0f84f0ff03f",
+      "position": 1,
+      "source_id": "d9031ce2-b8e4-42bd-aef1-33db9c9c918f",
+      "target_id": "b1d70bbf-7d05-4e7d-9973-aa93d142ea10"
+    },
+    {
+      "id": "8970688b-044f-4195-afbe-ef16b0552d75",
+      "position": 2,
+      "source_id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+      "target_id": "b1d70bbf-7d05-4e7d-9973-aa93d142ea10"
+    },
+    {
+      "id": "a2804fbf-62fc-4a27-8fcc-d71a65c8e696",
+      "position": 1,
+      "source_id": "3092501a-1831-490a-a9c7-d5ddeeeb6f95",
+      "target_id": "cb74d2ee-9a79-47b3-8480-f94045e53f85"
+    },
+    {
+      "id": "e969b9c2-ea2b-4700-995a-5959bb82d4fa",
+      "position": 2,
+      "source_id": "6e423ad1-ac3e-47e2-b4be-2a566c20a3f6",
+      "target_id": "cb74d2ee-9a79-47b3-8480-f94045e53f85"
+    },
+    {
+      "id": "8133e158-da3b-452c-80ff-330f8fcf7c86",
+      "position": 1,
+      "source_id": "3092501a-1831-490a-a9c7-d5ddeeeb6f95",
+      "target_id": "e0013704-1bcc-4793-9c5b-0fc3534e31d7"
+    },
+    {
+      "id": "814b442b-3db4-489b-85eb-a355e6f27831",
+      "position": 1,
+      "source_id": "c81c31e7-520b-45d8-9b4b-d53bda5da5ef",
+      "target_id": "f4c66c1b-a096-49f2-8013-e175e764acfb"
+    },
+    {
+      "id": "98a6234c-5f8e-4a70-af58-873b147881de",
+      "position": 2,
+      "source_id": "12f1fa7b-289e-47ce-8162-16d50a7c1ebb",
+      "target_id": "f4c66c1b-a096-49f2-8013-e175e764acfb"
+    },
+    {
+      "id": "eb8f9691-7cfa-4bfb-97d9-f1060565312f",
+      "position": 1,
+      "source_id": "d9031ce2-b8e4-42bd-aef1-33db9c9c918f",
+      "target_id": "ffd53f9e-41d7-4bad-a803-94a7e84aeef3"
+    }
+  ],
+  "theater": null,
+  "promptGate": null
+}

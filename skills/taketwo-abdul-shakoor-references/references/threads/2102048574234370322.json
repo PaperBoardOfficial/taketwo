@@ -1,0 +1,135 @@
+{
+  "id": "2102048574234370322",
+  "date": "2026-09-21",
+  "profile_date": "2026-09-21T14:53:28.000Z",
+  "title": "i'm going to teach you the full pixar level animation workflow in one post by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2102048574234370322",
+      "source": "https://x.com/abxxai/status/2102048574234370322",
+      "createdAt": "Mon Sep 21 14:53:28 +0000 2026",
+      "text": "i'm going to teach you the full pixar level animation workflow in one post\n\nmade with GPT Image 2.5 + Seedance 2.5 in @itsPolloAI\n\nNobody is teaching the actual process, so here's the full thing: 🧵 https://t.co/sJnUxQKAbg",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/sJnUxQKAbg",
+        "expandedUrl": "https://x.com/abxxai/status/2102048574234370322/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2102048536208826368/img/sSGEtxP2SNOVMxnb.jpg",
+        "displayUrl": "pic.x.com/sJnUxQKAbg",
+        "indices": [
+          198,
+          221
+        ],
+        "alt": null,
+        "width": 3840,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 15066,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102048536208826368/vid/avc1/1920x1080/nTuqD3VPwVMS-dLB.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102048536208826368/vid/avc1/1280x720/_GQV1_DB0Zo5-zyc.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102048536208826368/vid/avc1/640x360/Nl_2Qb0zCiCXlQ2G.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2102048536208826368/vid/avc1/480x270/X0xgdOCixHl37pdO.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2102048536208826368/pl/Os1Ti9nCP_r71add.m3u8?tag=16",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "6ddc3be9e058458d89b7310bee5796bdff5e9aae44a2a62db64bfdef275fa056"
+    },
+    {
+      "id": "2102048586183934221",
+      "source": "https://x.com/abxxai/status/2102048586183934221",
+      "createdAt": "Mon Sep 21 14:53:31 +0000 2026",
+      "text": "made this with Seedance 2.5 in @itsPolloAI\n\nboth characters images are from GPT Image 2.5 and video from the Seedance 2.5 in Pollo AI\n\nAnd right now, Seedance 2.5 is 60% off on Pollo AI. Don't miss it.\n\nGo check it out: https://t.co/HJNf0qzYFz",
+      "photos": [],
+      "video": {},
+      "sha256": "39385909e6669304099a0fd93bca6fa657fb924934f6e023c8303a82bf23457f"
+    },
+    {
+      "id": "2102048603678376244",
+      "source": "https://x.com/abxxai/status/2102048603678376244",
+      "createdAt": "Mon Sep 21 14:53:35 +0000 2026",
+      "text": "step 1: lock the character\n\nbuilt a full character sheet first.. turnaround, expressions, action poses, color palette, size comparison\n\nthis is why he never drifts across 15 seconds\n\nPrompt:\n\nA clean Pixar style character reference sheet on white background. Character: Ollie, a young adult ostrich, hyper, goofy, overconfident, lovable. Turnaround row: front, 3/4 front, side, 3/4 back, back. Head expressions row: neutral, happy, surprised, confused, suspicious, sleepy, shocked. Action poses: running, leaping, landing, look back, curious, proud. Color palette swatches for dark and light feathers, salmon beak and legs, olive iris. Detail close ups of eye, beak, feather, foot. Size comparison against a 180cm human, Ollie about 120cm. Big expressive eyes, cream and brown plumage. Studio white background, soft even lighting, editorial character sheet layout, no watermark.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSv6EM_bcAAFsBH.png",
+          "url": "https://t.co/gdYU5AiIYY",
+          "displayUrl": "pic.x.com/gdYU5AiIYY",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2102048603678376244/photo/1",
+          "alt": null,
+          "width": 900,
+          "height": 600,
+          "largeWidth": 900,
+          "largeHeight": 600
+        }
+      ],
+      "video": {},
+      "sha256": "5f37ef4af87af37e88d6560b5096903cbbca74ba23ef7e143108a70c6c95add3"
+    },
+    {
+      "id": "2102048621651009883",
+      "source": "https://x.com/abxxai/status/2102048621651009883",
+      "createdAt": "Mon Sep 21 14:53:40 +0000 2026",
+      "text": "step 2: lock the location\n\nthis is what stops the AI putting him back on the same flat road every time he falls\n\nPrompt:\n\nPixar-style 3D animation location sheet, landscape 3:2, on an off-white background with thin grey panel borders. Title “THE CLEARING” and subtitle “LOCATION SHEET.” Show a sunny mountain ridge clearing with orange-brown dirt, a leaning broad-leaf tree with a hanging beehive, mossy boulders, tufted grass, jungle valley, distant rock spires, blue sky, white clouds, and one brown coconut. Include panels for a wide establishing view, close-up dirt patch and coconut, low-angle tree and beehive, mossy boulder cluster, three small angle thumbnails showing low ground, high wide and tree side views, a prop lineup with coconut, rock, beehive, mossy boulder, dry leaf and pebbles, plus a bright midday lighting reference with warm ground bounce, hard shadows and cool tree shade. Add a narrow right column with color palette swatches, sky references, foliage references and ground textures. Feature-quality Pixar/DreamWorks-style environment art, warm bright lighting, soft global illumination, clean professional production-sheet layout, no watermark.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSv6FI2aQAA-y9e.jpg",
+          "url": "https://t.co/cPZTDQtmUb",
+          "displayUrl": "pic.x.com/cPZTDQtmUb",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2102048621651009883/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 800,
+          "largeWidth": 1536,
+          "largeHeight": 1024
+        }
+      ],
+      "video": {},
+      "sha256": "a0e11208e3e03243609af7faa7f12ed6be248b8b6e44d0832b767edfa4a8fb58"
+    },
+    {
+      "id": "2102048636595319146",
+      "source": "https://x.com/abxxai/status/2102048636595319146",
+      "createdAt": "Mon Sep 21 14:53:43 +0000 2026",
+      "text": "step 3: the part everyone skips\n\nyou write exact timestamps, camera moves, physics and audio, all locked to the two sheets above\n\nSeedance 2.5 prompt:\n\nSCENE CONTEXT\nIn a sunny clearing on a mountain ridge, a young ostrich finds one coconut and tries three increasingly stupid ways to open it. Every attempt punishes him and the coconut lands back in the exact same spot, untouched. Then a tiny mouse opens it in one tap. Bright midday, fast comedy timing, deadpan ending. 15 seconds.\nACTIVE REFERENCES\n@[Image 1](image_1) (character sheet, loaded second): a young adult cartoon ostrich about 120 cm tall. Cream and light sand neck and head, dark chocolate and mid brown body plumage with pale cream wing tips, salmon peach beak and long salmon peach legs with three toed feet, olive green iris in very large white sclera eyes, thick expressive brow ridges, long lashes, a loose crown tuft, short rounded wings. Hyper, goofy, overconfident, curious, clumsy. 100% matches the reference, identical every frame, no morphing, no drift.\n@clearing (location sheet, loaded first): a flat sunlit clearing of compacted orange brown dirt on a high mountain ridge. A big leaning broad leafed tree frame left with a fat papery beehive hanging from a low branch. Mossy grey boulders and tufted grass ringing the clearing. Green jungle canopy and distant rock spires beyond the ridge. Bright midday sun, deep blue sky, white cumulus. STYLE REFERENCE ONLY, model extends the world freely, never reproduced 1:1.\nTHE THIRD CHARACTER\n@mouse: a tiny grey field mouse about 6 cm tall, big round black eyes, small pink ears and nose, thin tail, completely calm and unbothered. Appears only from 12.4s onward.\nTHE PROP\nOne large brown hairy coconut, hard and unbroken, roughly the size of @[Image 1](image_1)'s head. It sits in a shallow dent in the dirt in the centre of the clearing. It is the same coconut for the whole film and it stays completely undamaged until 14.0s.\nLOCATION MAP\nForeground: the flat orange dirt with loose pebbles and dry leaves, the coconut in its dent dead centre. Midground: the leaning tree frame left with the beehive hanging from a low branch, mossy boulders frame right. Background: green jungle canopy falling away behind the ridge, distant grey rock spires, blue sky. Camera works from a low, close-to-the-dirt eye line for most of the film so the coconut always reads as a character in frame.\nSCALE LOCK\n@[Image 1](image_1) is about two thirds the height of an adult human. The coconut is about the size of his head. The rock he lifts is slightly larger than the coconut. @mouse is about one twentieth of @[Image 1](image_1)'s height and stands roughly as tall as the coconut is wide.\nFIRST FRAME / BLOCKING\nNon-empty opening frame: low camera almost at dirt level. The coconut sits in the lower right third in sharp focus, huge in frame. @[Image 1](image_1) is already walking into frame from the left in the background, mid stride, head swinging, and his walk is slowing as he notices it. Rule of thirds, coconut lower right, ostrich upper left, the leaning tree and hive visible behind him. Dust and grass already moving.\nFORMAT MODE\nTimed multishot, exactly FOUR HARD CUTS, at 0:03.0, 0:06.5, 0:09.5 and 0:12.4. Cuts only at these points, the camera does not cut on its own.\nSHOT LIST\nSHOT 1 (0:00 to 0:03.0) THE FIND AND THE PECK.\nSHOT 2 (0:03.0 to 0:06.5) THE ROCK.\nSHOT 3 (0:06.5 to 0:09.5) THE KICK AND THE HIVE.\nSHOT 4 (0:09.5 to 0:12.4) THE CHASE AND THE COLLAPSE.\nSHOT 5 (0:12.4 to 0:15.0) THE MOUSE.\nOPTICS\nSHOT 1: low 47 degree FOV on the coconut, pushing to 29 degree close up on @[Image 1](image_1)'s face at 0:01.4, holding through the peck.\nSHOT 2: 63 degree FOV wide on the lift, snapping to 29 degree close up on the rebound at 0:05.4.\nSHOT 3: 63 degree FOV on the kick, whip panning wide to 84 degree to follow the coconut to the hive.\nSHOT 4: 84 degree FOV wide for the chase, easing to 47 degree as he collapses.\nSHOT 5: 18 degree FOV extreme close up at dirt level on the coconut and @mouse, pulling back slightly to 29 degree to hold @[Image 1](image_1)'s face in the background.\nRectilinear prime lens character, 180 degree shutter motion blur, deep focus in the wides, shallow separation on the close ups.\nCAMERA\nShot 1: camera planted low in the dirt, slowly dollying in toward the coconut as @[Image 1](image_1) approaches behind it, then pushing fast to his face as he leans in. Shot 2: low three quarter angle tracking up with the rock as he lifts it, then holding locked as it falls, then snapping in hard on his face at the rebound. Shot 3: low tracking dolly following his wind up, then a fast whip pan left following the coconut's flight to the hive, then holding on the hive as it bursts. Shot 4: wide tracking dolly running alongside the chase, then slowing and easing down as he collapses in the dirt. Shot 5: camera lying flat on the dirt at coconut height, locked off completely, no movement at all. The camera is moving in every shot except shot 5.\nACTION\n0.0s to 1.4s. @[Image 1](image_1) walks into the clearing and stops dead when he sees the coconut. He tilts his head one way, then the other, brows lifting with total curiosity. He circles it once, low camera holding the coconut huge in the foreground.\n1.4s to 2.2s. Push in on his face. His eyes narrow with confidence. He has decided this will be easy.\n2.2s to 3.0s. He pecks it hard. The coconut does not move at all. His eyes cross from the impact and his whole neck ripples backward like a spring. He rubs his beak with one wing.\n3.0s HARD CUT\n3.0s to 5.0s. @[Image 1](image_1) staggers into frame carrying a heavy grey rock above his head with both wings, legs wobbling, tongue out, face straining red. He lines it up carefully over the coconut, adjusting twice with tiny steps, taking it extremely seriously.\n5.0s. He drops it.\n5.0s to 5.4s. The rock hits the coconut and bounces straight back up into his face with a hard rebound. The coconut does not have a single mark on it.\n5.4s to 6.5s. Close up. @[Image 1](image_1) flat on his back in the dirt, eyes spinning, legs in the air, crown tuft flattened. He sits up. He looks at the coconut. The coconut has rolled two centimetres and settled back into exactly the same dent. His eye twitches.\n6.5s HARD CUT\n6.5s to 7.4s. @[Image 1](image_1) backs up, scrapes one foot on the dirt like a bull, and drop kicks the coconut with everything he has, one leg fully extended, feathers exploding outward from the impact.\n7.4s to 8.2s. Fast whip pan following the coconut's blurred flight across the clearing, up into the leaning tree.\n8.2s to 9.5s. It smashes square into the hanging beehive. One frozen beat of total silence with the hive swinging. Then the hive splits and an enormous angry swarm pours out. Cut to @[Image 1](image_1)'s face going from triumph to pure horror in three frames.\n9.5s HARD CUT\n9.5s to 11.2s. @[Image 1](image_1) sprints across the clearing at full speed, legs blurred into circles, mouth wide open, wings flapping uselessly, the black swarm right behind his tail. He runs a full loop around the clearing and out of frame.\n11.2s to 12.4s. He staggers back into frame, filthy, one eye swollen, crown tuft bent sideways, and collapses onto his knees beside the coconut, panting hard. The coconut is sitting in exactly the same dent, exactly as it was, perfectly clean.\n12.4s HARD CUT\n12.4s to 13.4s. Extreme close up at dirt level. @mouse walks calmly into frame from the right, stops beside the coconut, and looks at it.\n13.4s to 14.0s. @mouse taps the coconut once with one tiny paw.\n14.0s. It splits cleanly into two halves with a dry crack.\n14.0s to 15.0s. @mouse starts eating from one half, completely unbothered. Behind him, slightly out of focus, @[Image 1](image_1)'s face hangs in frame staring straight down the lens, dead eyed, beak slightly open, one eyelid drooping. He does not move. One feather drifts down past him. Frame ends.\nPERFORMANCE\nFeather level detail throughout: individual barbs catching sun along the wings, downy neck fluff lifting and settling with every head turn, long lashes visible in close ups, wet living eyes with sharp catch lights, visible chest heave when he is exhausted. Comedy is played completely straight, @[Image 1](image_1) never winks at the audience and always believes the current plan will work. Each failure gets a different recovery beat so nothing repeats: the beak rub, the eye twitch, the collapse. The escalation reads on his face, curiosity to confidence to obsession to horror. The final beat is played with zero reaction, no groan, no cartoon stars, just the dead stare and one drooping eyelid. Broad readable cartoon acting with real weight behind it.\nPIXAR CRAFT\nEvery action gets anticipation, action and a held reaction, and the reaction is always the funniest frame. Silence is used as a tool: the beat before the hive bursts goes completely quiet, and the biggest laugh comes from a still frame. Staging keeps one clear silhouette per shot so every gag reads with the sound off. Squash and stretch on every impact, overlapping action on the neck and crown tuft trailing a beat behind the body, follow through on the feathers after he stops moving. The running gag of the coconut returning to the same dent is staged identically each time from a matching low angle so the audience recognises it instantly.\nPHYSICS\nMass and inertia carry through every movement. The rock has real heavy weight in his wings, wobbling as he balances it, and rebounds with correct elastic energy off the hard coconut shell. The coconut is genuinely hard and never dents, cracks or deforms until the mouse taps it. The kick transfers real force and the coconut arcs under gravity with correct trajectory. The hive swings, splits and sheds paper fragments. Dust bursts from every footfall and impact and settles slowly. Feathers puff loose on impacts and drift down with air drag. Correct contact shadows on the dirt for @[Image 1](image_1), the coconut, the rock and @mouse in every shot. The coconut halves have real small weight when they split.\nLIGHTING\nHigh midday sun from the upper left, hard short contact shadows under every object, warm bounce fill off the orange dirt into the underside of @[Image 1](image_1)'s body, cool shade under the leaning tree. WB locked 5600K. Sky is the ambient fill. The hive sits in dappled light through the canopy. In the final dirt level close up the light is warm and low across the coconut halves with a clear catch light in @mouse's eye and a softer one in @[Image 1](image_1)'s.\nCOLOR GRADE\nSunlit orange brown dirt against cool grey mossy rock, saturated jungle green behind, deep clean blue sky. The salmon peach beak and legs stay the warmest note in frame in sun and shade. The coconut reads as a dark warm brown mass against the light dirt so it is always instantly findable in frame. The olive iris holds against the bright white sclera. Warm highlights, gently lifted shadows with a faint sky blue in them, no crushed blacks.\nAUDIO\nSound design led with light comedic scoring. 0.0s to 1.4s: warm clearing ambience, birdsong, crunching footsteps on dry dirt, one curious little woodwind lift as he spots the coconut. 2.2s: a hard hollow wooden thunk and a comedic boing as his neck springs back. 3.0s to 5.0s: straining grunts, heavy shifting rock scrape, a tense wobbling tremolo. 5.0s: a dull heavy impact then a fast rebound whoosh and a sharp bonk on his head, followed by a spinning dizzy chime. 5.4s: tiny comedic wooden roll as the coconut settles back into the dent, then one small deadpan tick. 6.5s to 7.4s: foot scrapes in dirt, a big windup swoosh and a solid meaty kick impact. 7.4s to 8.2s: a long rising doppler whistle following the flight. 8.2s: a papery crunch on impact, then ONE FULL SECOND OF TOTAL SILENCE with only the hive creaking, then an enormous angry swarm buzz swelling fast. 9.5s to 11.2s: frantic footfalls, panicked squawks, the buzz chasing in stereo, a fast comedic chase music cue. 11.2s to 12.4s: the music cuts out, heavy exhausted panting, wind. 12.4s to 13.4s: soft tiny mouse footsteps, quiet clearing ambience. 14.0s: one clean dry crack as the coconut splits. 14.0s to 15.0s: small contented mouse chewing, one distant bird, wind, and nothing else.\nVOICEOVER\nA warm gentle male storybook narrator, unhurried, slightly amused, mixed close and soft. Exactly two narrator lines plus one sound from @[Image 1](image_1).\n0:01.5 to 0:02.6, narrator: \"Ollie had never met a coconut before.\"\n0:11.6 to 0:12.3, narrator, dry and quiet: \"He had now met it three times.\"\n0:14.6 to 0:14.9, @[Image 1](image_1), small, flat, completely deadpan, straight to camera: \"Huh.\"\nNo other dialogue anywhere in the film. No subtitles.\nSTYLE\nFeature quality 3D animated film look in the Pixar and DreamWorks tradition. Stylized cartoon proportions with physically believable rendering, subsurface scattering through the beak and thin feather edges, groomed feather simulation, soft global illumination, ray traced shadows, clean specular highlights, shallow depth cues on close ups. Bright, glossy, warm family comedy visual language. No live action footage, no text, no captions, no logos, no watermark.\nOUTPUT SETTINGS\n15 seconds total, 1080p, 30fps, real time throughout with no speed ramps, five shots separated by four hard cuts at 0:03.0, 0:06.5, 0:09.5 and 0:12.4.\nPROP AND STATE CONTINUITY\nThe coconut is one single large brown hairy coconut and stays completely unbroken, unmarked and undented until @mouse taps it at 14.0s. After every failed attempt it returns to the same shallow dent in the same position in the centre of the clearing, framed from a matching low angle each time. The rock appears only in shot 2 and stays lying in the dirt beside the coconut in every shot after it. The beehive hangs intact in the tree until 8.2s and hangs split and empty afterward. @[Image 1](image_1) gets progressively messier and never cleaner: clean at the start, dusty after the rock, filthy with one swollen eye and a bent crown tuft from 11.2s onward, and that bent tuft stays bent through the ending. @mouse appears only from 12.4s.\nPOSITIVE LOCKS\n@[Image 1](image_1) is the main character and is present in every shot. His proportions, cream neck, dark brown plumage, pale cream wing tips, salmon peach beak and legs, olive iris and crown tuft stay identical in all five shots, never redesigned. The clearing, the leaning tree, the beehive position, the mossy boulders, the canopy, the sky and the time of day stay the same across all five shots. Eyes stay natural, no eye glow. Contact shadows read clearly in every shot. Screen direction holds: @[Image 1](image_1) approaches from frame left, the coconut is kicked toward frame left into the tree, the chase loops and returns him to the same centre spot. The final shot holds completely still with no camera move. Frame stays clean of text, subtitles, UI, logos and watermarks. Camera cuts only at the four specified timecodes.",
+      "photos": [],
+      "video": {},
+      "sha256": "c3c1954925d2796975628bed30d56e840fc50137362b46626ba3b59afbaff50d"
+    }
+  ],
+  "raw_sha256": "763190e9a21b53396681987d758f2e061b32169bda4e29847b927ebd135e5a37"
+}

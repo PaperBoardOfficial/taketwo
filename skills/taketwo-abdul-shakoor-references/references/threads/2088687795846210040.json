@@ -1,0 +1,60 @@
+{
+  "id": "2088687795846210040",
+  "date": "2026-08-15",
+  "profile_date": "2026-08-15T18:02:31.000Z",
+  "title": "AI video is now undetectable https://t.co/atemQjcl2g by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2088687795846210040",
+      "source": "https://x.com/abxxai/status/2088687795846210040",
+      "createdAt": "Sat Aug 15 18:02:31 +0000 2026",
+      "text": "AI video is now undetectable https://t.co/atemQjcl2g",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/atemQjcl2g",
+        "expandedUrl": "https://x.com/abxxai/status/2088687795846210040/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2088687775604473856/img/BwWdsbqf8hsG457N.jpg",
+        "displayUrl": "pic.x.com/atemQjcl2g",
+        "indices": [
+          29,
+          52
+        ],
+        "alt": null,
+        "width": 720,
+        "height": 1280,
+        "largeWidth": 720,
+        "largeHeight": 1280,
+        "aspectRatio": [
+          9,
+          16
+        ],
+        "durationMs": 30080,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2088687775604473856/vid/avc1/720x1280/bBuLlOR5K6UTC3jG.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2088687775604473856/vid/avc1/480x852/VdbwBMqqAVteH2cv.mp4?tag=14",
+            "bitrate": 950000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2088687775604473856/vid/avc1/320x568/sxPKZFfeBirMxIto.mp4?tag=14",
+            "bitrate": 632000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2088687775604473856/pl/Tg5TNs62Jz7Cf4Cb.m3u8?tag=14&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "f858885ee73b9d8f5c1034e15ce77aa1bc0a600208369b5a1cc54f10bda15019"
+    }
+  ],
+  "raw_sha256": "f11552f0ddc731b4c0c51581e72c36335563a90c40e92b37cb3e0dcee4213430"
+}

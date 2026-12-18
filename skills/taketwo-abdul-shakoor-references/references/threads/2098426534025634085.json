@@ -1,0 +1,170 @@
+{
+  "id": "2098426534025634085",
+  "date": "2026-09-11",
+  "profile_date": "2026-09-11T15:00:47.000Z",
+  "title": "save this one.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2098426534025634085",
+      "source": "https://x.com/abxxai/status/2098426534025634085",
+      "createdAt": "Fri Sep 11 15:00:47 +0000 2026",
+      "text": "save this one..\n\nUGC ads are the easiest thing AI can make right now and almost nobody is doing it properly\n\nfull workflow, every prompt, GPT Image 2.5 + Seedance 2.5 👇 https://t.co/2OgEStOvED",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/2OgEStOvED",
+        "expandedUrl": "https://x.com/abxxai/status/2098426534025634085/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2098426432519372801/img/00cV_9p5pPnNM36E.jpg",
+        "displayUrl": "pic.x.com/2OgEStOvED",
+        "indices": [
+          169,
+          192
+        ],
+        "alt": null,
+        "width": 1080,
+        "height": 1920,
+        "largeWidth": 1080,
+        "largeHeight": 1920,
+        "aspectRatio": [
+          9,
+          16
+        ],
+        "durationMs": 21050,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098426432519372801/vid/avc1/1080x1920/ZDopQUp_T9KSTIm8.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098426432519372801/vid/avc1/720x1280/dbVMm_z2V5ZWDWaJ.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098426432519372801/vid/avc1/480x852/SIEFQZflZK8pAs9L.mp4?tag=16",
+            "bitrate": 950000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2098426432519372801/vid/avc1/320x568/90aPFSIhhn-PvtNo.mp4?tag=16",
+            "bitrate": 632000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2098426432519372801/pl/-URTINso46t3cghw.m3u8?tag=16&v=762",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "b8af885d1fa1f1bd89b91a57996107ad2bfb22ee73d0fa1bf82b8126ad36cf5c"
+    },
+    {
+      "id": "2098426546197549560",
+      "source": "https://x.com/abxxai/status/2098426546197549560",
+      "createdAt": "Fri Sep 11 15:00:50 +0000 2026",
+      "text": "1/ why most AI UGC fails instantly\n\nit looks too good.\n\nperfect skin, golden hour, styled room, centered framing. that's a campaign, not a phone video.\n\nreal UGC is badly lit, badly framed, and shot on a mid-range phone.\n\nyou have to build the ugly on purpose. everything below is doing that",
+      "photos": [],
+      "video": {},
+      "sha256": "4e582412e3e6825680933c2559b456b8d3726146c63e17e2171007332dafd032"
+    },
+    {
+      "id": "2098426565143179366",
+      "source": "https://x.com/abxxai/status/2098426565143179366",
+      "createdAt": "Fri Sep 11 15:00:54 +0000 2026",
+      "text": "2/ the character sheet\n\none photo in, six angles out. GPT Image 2.5 holds the face across all of them now, that's the whole reason this works.\n\nPrompt:\n\nMulti-panel phone-camera character reference sheet of the same real woman across six panels: front-facing, three-quarter left, full left profile, full right profile, three-quarter right, and a slight chin-up front view, all shot against the same plain neutral beige wall in ordinary flat indoor lighting.\n\nReal everyday face, not a model: fair skin with visible uneven tone, natural pink flush across the cheeks and the bridge of the nose, scattered faint freckles, small blemishes and a little redness around the nostrils and chin, visible pores across the nose and cheeks, an oily sheen on the forehead and nose bridge, fine peach fuzz along the jaw and cheek edge, faint under-eye shadow and mild puffiness, slightly asymmetric features with one eye a touch different from the other. Pale green-grey eyes with real iris fiber detail and wet catch-lights, natural full light-brown brows with visible individual hairs and small gaps, straight nose, naturally full pink lips with fine vertical texture and slight dryness.\n\nLight brown hair with soft golden tones, unwashed and slightly flat at the roots, pulled back loosely and messily with several loose frizzy pieces escaping around the temples, ears and neck.\n\nShe wears a plain grey marl cotton t-shirt, soft and slightly worn, with a loose stretched neckline.\n\nIdentical lighting, identical skin, identical hair and identical shirt in every panel. Flat ordinary indoor light from a ceiling fixture, slightly warm, small soft shadows under the eyes and nose, no window glow, no rim light, no styled lighting.\n\nShot on a smartphone camera: mild digital noise, slight softness from noise reduction, visible compression texture, natural handheld framing that is not perfectly level or centered.\n\nNo beauty filter, no skin smoothing, no airbrushing, no retouching, no makeup, no bokeh, no cinematic grade, no studio backdrop, no model bone structure, no perfect symmetry, no flattering angles.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HR8b1v7aEAAyu7j.jpg",
+          "url": "https://t.co/4CjmtbD2Zn",
+          "displayUrl": "pic.x.com/4CjmtbD2Zn",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098426565143179366/photo/1",
+          "alt": null,
+          "width": 800,
+          "height": 1200,
+          "largeWidth": 1024,
+          "largeHeight": 1536
+        }
+      ],
+      "video": {},
+      "sha256": "250257da487009b36b79918cda7b5e3d2b42af1a4285c008e89756b298a23a3d"
+    },
+    {
+      "id": "2098426582042046638",
+      "source": "https://x.com/abxxai/status/2098426582042046638",
+      "createdAt": "Fri Sep 11 15:00:58 +0000 2026",
+      "text": "3/ the women location selfie image\n\nPrompt:\n\ngenerate imaeg PROMPT 1 — the honest morning one\nVertical phone front-camera selfie video still of an ordinary-looking woman in her mid twenties sitting on the edge of an unmade bed, holding the phone slightly BELOW her eye level so the angle is unflattering and we see a little up her chin and nose. Her expression is mid-sentence, mouth slightly open, eyes not perfectly aligned to the lens.\n\nReal everyday face, not a model: slightly uneven eyebrows, one eye a touch smaller than the other, a small blemish near the chin, faint dark circles, natural nose with a small bump, slightly chapped lips, mild redness around the nostrils and on the cheeks. Fair warm skin with visible pores, oily T-zone shine on the forehead and nose, fine peach fuzz along the jaw. Medium-length light brown hair, unwashed and slightly greasy at the roots, tied back messily with several pieces escaping.\n\nShe wears a plain grey marl t-shirt, slightly stretched at the neckline.\n\nBehind her: a genuinely messy real bedroom, duvet crumpled and half off the bed, a charging cable on the floor, a laundry pile on a chair, a water glass and a crumpled tissue on the nightstand, a slightly crooked picture frame on the wall.\n\nMixed unflattering indoor light: cool grey daylight from a window off to one side combined with a warm ceiling bulb overhead, creating uneven mixed color temperature across her face, a slightly green cast on one side, no beautiful rim light, no golden hour.\n\nShot on a mid-range smartphone front camera: noticeable digital noise in the shadows, visible JPEG compression artifacts, slightly soft focus, mild overexposure clipping on the brightest part of her forehead, wide-angle distortion pushing her nose slightly forward, frame tilted and off-center, nothing composed.\n\nNo beauty filter, no skin smoothing, no retouching, no bokeh, no cinematic grade, no studio light, no model features, no perfect symmetry, no flattering angle.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HR8b2uUacAAObZP.jpg",
+          "url": "https://t.co/CwXciJSBVh",
+          "displayUrl": "pic.x.com/CwXciJSBVh",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098426582042046638/photo/1",
+          "alt": null,
+          "width": 675,
+          "height": 1200,
+          "largeWidth": 941,
+          "largeHeight": 1672
+        }
+      ],
+      "video": {},
+      "sha256": "419af7bfb2686c0a9cd830d501bccbf04f86d9180c13cf3193790c85814793da"
+    },
+    {
+      "id": "2098426597007348020",
+      "source": "https://x.com/abxxai/status/2098426597007348020",
+      "createdAt": "Fri Sep 11 15:01:02 +0000 2026",
+      "text": "4/ the product\n\n image is just the product shot, clean and straight on.\n\nthe label has to be readable in the reference or the model invents its own text. that's where most people's ads die. https://t.co/Zj4mbHSTUa",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HR8b3skbwAAnX96.jpg",
+          "url": "https://t.co/Zj4mbHSTUa",
+          "displayUrl": "pic.x.com/Zj4mbHSTUa",
+          "indices": [
+            190,
+            213
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2098426597007348020/photo/1",
+          "alt": null,
+          "width": 736,
+          "height": 1172,
+          "largeWidth": 736,
+          "largeHeight": 1172
+        }
+      ],
+      "video": {},
+      "sha256": "c0633f4d6780d925870a98f4503ac088d67527b189cd49d8362aad35838ddcbf"
+    },
+    {
+      "id": "2098426612140450053",
+      "source": "https://x.com/abxxai/status/2098426612140450053",
+      "createdAt": "Fri Sep 11 15:01:05 +0000 2026",
+      "text": "Seedance 2.5 1080p video prompt:\n\nprompt:]\n\nSCENE CONTEXT\n\n20-second vertical front-camera selfie video, filmed in ONE UNBROKEN TAKE. One adult woman, alone, sitting on the edge of her unmade bed in an ordinary lived-in bedroom in the morning, talking straight into her own phone's front camera. She is telling whoever is watching to stop overcomplicating their skincare, and she means it, calmly. Partway through she brings a serum bottle into frame, shows it without presenting it, uses it, and keeps talking. Nothing else happens. Nobody else is in the room.\n\nPOINT OF VIEW LOCK\n\nTHE CAMERA IS THE PHONE. The viewer sees exactly what her phone's front camera sees. The recording device does not exist as a visible object anywhere in this video.\n\nThe phone is NEVER visible in frame. No phone in her hand, no phone body, no camera lenses, no phone edge, no screen, no phone shadow on her face, no phone reflection in her eyes or in any surface. This is NOT a mirror selfie and there is no mirror in the room.\n\nThe arm and hand holding the camera are BEHIND the lens at all times and never enter the frame. No forearm, no wrist, no fingers of the camera hand, no arm crossing the lower frame edge.\n\nHer OTHER hand is free and DOES enter frame, but only from 8.4s onward, and only to hold and use the serum bottle as described. Before 8.4s that hand rests on her knee below frame and never lifts.\n\nHer eye catch-lights are a soft irregular window shape on one side plus one small warm point from the ceiling bulb. No bright rectangle in her pupils at any point.\n\nFORMAT MODE\n\nSINGLE CONTINUOUS TAKE. ZERO CUTS. No hard cuts, no jump cuts, no insert shots, no product beauty shots, no angle changes, no transitions, no fades, no slow motion, no speed ramps. The camera never stops recording. All framing changes come from her off-frame arm moving the camera. Real-time motion from frame one to the last frame.\n\nREFERENCES\n\nimage_1 = FACE and IDENTITY reference. PRIMARY identity source. Lock her facial anatomy for the entire take.\nimage_2 = CHARACTER SHEET. Multi-angle identity confirmation. Use for head shape, profile geometry, hairline and hair texture.\nimage_3 = PRODUCT reference. The exact bottle: transparent blue glass dropper bottle, white and pale-grey label reading LA ROCHE-POSAY / LABORATOIRE DERMATOLOGIQUE / HYALU B5 SERUM, white dropper cap with a clear glass pipette. Label text, colours, proportions and cap shape must match exactly and must never warp, re-letter or change.\n\nUse the references for identity and product ONLY. Do not copy any lighting, background, studio treatment or styling from image_3.\n\nIDENTITY LOCK\n\nFair skin with visibly uneven tone. Natural pink flush across both cheeks and the bridge of the nose. Scattered faint freckles across the nose and upper cheeks. Small blemishes and faint redness around the nostrils and on the chin. Visible pores across the nose, inner cheeks and forehead. Oily sheen on the forehead and nose bridge that catches the overhead bulb. Fine peach fuzz along the jaw and cheek edge, visible when the window light rakes across it. Faint under-eye shadow with mild puffiness, slightly heavier on one side. Subtly asymmetric features, one eye marginally smaller, the mouth sitting a fraction off centre. Pale green-grey eyes with real iris fiber detail, a darker limbal ring, and wet catch-lights on the lower lid. Natural full light-brown brows with visible individual hairs and a small gap in one. Straight nose. Naturally full pink lips with fine vertical texture and slight dryness at the centre of the lower lip. Light brown hair with soft golden tones, unwashed and flat at the roots, pulled back loosely and messily, with frizzy escaped pieces around both temples, in front of one ear, and at the nape.\n\nShe wears a plain grey marl cotton t-shirt, soft and slightly worn, with a loose stretched neckline that sits slightly crooked on her collarbones.\n\nBecause this is one continuous take, her face, freckles, blemishes, eye colour, nose, lips, jawline, hair, skin tone and proportions physically cannot change at any point in the clip.\n\nSTATE\n\nOrdinary morning, no effort made. Bare face, zero makeup, zero product on the skin at the start. Slight tiredness in the eyes but she is awake and clear. She is not dressed up, not lit well, and not trying to be. She has said this to friends before, so she is not working out how to say it.\n\nPERFORMANCE, BEAT BY BEAT\n\nHer objective is simple: she wants one person watching to stop wasting money. She is calm the whole way through and never raises her voice. The emotion is quiet conviction, not enthusiasm. She never once sounds like she is selling.\n\nBeat 1, \"Okay, stop buying twelve products.\" She opens on a small out-breath, like she has been thinking about saying this for a while and just decided to. Brows neutral, no lift. A single small headshake on \"twelve\" that is almost too small to read. Eyes steady on the lens the whole line. No smile.\n\nBeat 2, \"I did that for three years and my skin got worse, not better.\" The face softens, this is the honest part. Her gaze drops fractionally below the lens on \"three years\" as she actually remembers it, then comes back on \"worse.\" A very small tightening at the corner of the mouth on \"worse,\" gone in a frame. Slight downward tilt of the chin. This is the beat that carries the whole video, and it lands because she underplays it.\n\nBeat 3, \"Now it's this.\" The smallest lift in her face, not a smile, just the weight coming off. Her free hand starts moving up before she says \"this,\" so the word and the movement arrive together.\n\nBeat 4, \"Hyaluronic acid, vitamin B5, thermal water.\" She glances down at the bottle on \"hyaluronic,\" reads it half off the label, and comes back up to the lens on \"thermal water.\" Completely unemphatic, listing not selling. One natural blink mid-line.\n\nBeat 5, \"That's it, that's the routine.\" A small shrug of one shoulder, barely there. A near-smile arrives at \"that's the routine\" and does not fully form.\n\nBeat 6, \"Two drops, damp skin, morning and night.\" Practical, slightly quicker, the tempo of instructions. Her eyes go to her own cheek as she applies, then back to the lens.\n\nBeat 7, \"I've got nothing else to tell you.\" Dry, final, warm underneath. Volume drops slightly. One slow blink after the last word, then a small restrained closed-mouth smile that arrives late and never fully commits, held for a beat before the clip ends.\n\nEYE LIFE THROUGHOUT\n\nContinuous micro-saccades, never a dead stare. The gaze arrives at the lens a fraction before her head does on every return. Thought is readable in her eyes a beat before each line begins. Irregular natural blink rate, heavier on the slower lines, one blink mid-sentence rather than politely between sentences. Catch-lights alive and wet in every frame. Her eyes drop just below the lens twice across the take, checking her own preview image, without any screen ever being visible. The lower waterline stays naturally wet.\n\nPHYSICAL LIFE\n\nEconomical, low energy, no illustrating gestures, no eyebrow acting, no presenter posture. Real involuntary business only: one small sniff around 4s, a frizzy piece of hair falling forward across her cheek at roughly 12s which she leaves alone, a swallow before the final line, one shoulder settling as she shifts her seated weight at 13s. Her head and neck do the adjusting, never her hands. The free hand does exactly one job in the whole take, the bottle, and nothing else.\n\nVOICE\n\nPaste verbatim: \"A woman in her mid twenties, neutral American accent, filming a casual phone video for herself at home in the morning. Soft mid-range voice, calm and unhurried, with a slight morning dryness in the low notes and every word clearly articulated without sounding careful. Warm, level and quietly certain, never bright, never energetic, never salesy. Audible breath between phrases, uneven natural pauses, a small amount of vocal fry at the ends of lines, sitting close enough to the phone mic that the low end is a little thick, and going quieter rather than louder on the lines she most means.\"\n\nOne take, one voice, no re-take tone. She sounds like a person talking, not a person reading. Every word is fully articulated and clearly intelligible from first to last, but the rhythm is conversational and uneven, not even or metered. Sentences do not all land at the same tempo. Real breath between phrases. A small natural catch before \"my skin got worse.\" The pitch drops slightly across the final line instead of rising. Perfect lip-sync on every syllable including the breaths and the small out-breath on the very first word.\n\nSPOKEN DIALOGUE, EXACTLY\n\n\"Okay, stop buying twelve products. I did that for three years and my skin got worse, not better. Now it's this. Hyaluronic acid, vitamin B5, thermal water. That's it, that's the routine. Two drops, damp skin, morning and night. I've got nothing else to tell you.\"\n\nFIRST FRAME\n\nFrame one is already her face and upper chest in the vertical frame, front-facing, slightly off-centre and not level, mouth already opening on \"Okay,\" mid out-breath. The unmade bed, the beige wall and the open doorway are visible behind her. No hand, no phone, no bottle, no empty room, no silence before speech. The first word lands within 0.2 seconds.\n\nOPTICS\n\nModern mid-range phone front camera, roughly 80 degree diagonal field of view. Camera distance changes only because her off-frame arm moves it, from 50 cm at full extension down to 28 cm at the closest point. Her face is the dominant object at every distance and the framing never gets wider than upper chest. Mild natural wide-angle distortion that increases visibly as the camera comes closer, slightly enlarging the nose and forehead at 28 to 32 cm. No telephoto compression, no creamy portrait bokeh, no lens flare, no digital zoom at any point.\n\nCAMERA CHOREOGRAPHY, SECOND BY SECOND\n\nNever stabilized. Her elbow is unsupported, resting against nothing, so the shake is heavy and low-frequency, not digital jitter: a slow drift one way, a small late wrist correction back, a gradual sag as the arm tires, a bump whenever her body shifts. Framing is never centered and never level. The horizon sits 3 to 7 degrees off for most of the take and changes angle slowly across the clip. She is never in the middle of the frame.\n\n0.0 to 2.0s. Camera at arm's length, roughly 50 cm, slightly above her eye level so the angle looks slightly down at her. Small settling drift to the left, one late correction back at 1.3s that slightly overshoots.\n\n2.0 to 6.5s. Slow unintentional sag downward of about 4 cm as she talks, the frame gradually rising on her face, corrected in one small lift at 5.4s. No deliberate movement.\n\n6.5 to 8.4s. The camera drifts in about 6 cm, unhurried and uneven, as she finishes \"Now it's this.\" Her free hand begins entering the bottom of frame at 8.0s.\n\n8.4 to 12.0s. Camera holds loosely around 40 to 44 cm, drifting the whole time. The bottle is in frame low and off to one side. The framing loosely accommodates it without ever centering it or tilting to show it better. One small bump at 10.2s from her shoulder.\n\n12.0 to 13.5s. She shifts her seated weight. The camera bumps with her whole body, tilts about 4 degrees further off level, and settles without being corrected.\n\n13.5 to 17.0s. The camera comes in to roughly 28 to 32 cm in one uneven approach as she applies the serum, her hand entering and leaving frame naturally. Two small corrections during the approach, neither of them smooth.\n\n17.0 to 20.0s. The camera travels back out to arm's length in one relaxed motion, the frame widening and settling, with one final 2 cm sag in the last half second. Recording ends mid-frame with no reach for a button and no held pose.\n\nEvery move has the acceleration and deceleration of a human arm, never a constant speed. No gimbal float, no dolly feel, no crop-in. Natural rolling shutter on the faster moves, real motion blur on the hand when it crosses frame, visible sensor noise in the darker parts of the image.\n\nAUTOFOCUS AND EXPOSURE\n\nContinuous autofocus reacting only to distance changes and to the bottle entering frame. It holds on her eyes at arm's length. At 8.4s, when the bottle comes up, it hunts for about 0.7 seconds, breathing past sharp once, pulling briefly to the bottle before settling back with both her face and the label acceptably sharp. It hunts again briefly at 13.8s as the camera comes in and her hand crosses the frame, for about 0.5 seconds. Auto-exposure dips slightly as her face fills more of the frame at close range and lifts again as the camera pulls out, with the window highlights clipping on the white bedding for a few frames before settling. Focus and exposure change only because the camera or the hand moves, never on their own.\n\nACTION AND DIALOGUE TIMING\n\n0.0 to 2.6s, arm's length, 50 cm. Already speaking on frame one, riding a small out-breath. Calm, direct, no smile. A single tiny headshake on \"twelve.\" Eyes steady on the lens.\n\"Okay, stop buying twelve products.\"\n\n2.6 to 7.0s, camera sagging then corrected. The face softens. Her gaze drops fractionally below the lens on \"three years,\" then returns on \"worse.\" A small catch in the voice before \"my skin.\" A tiny tightening at one corner of the mouth on \"worse,\" gone in a frame. One small sniff at the end of the line.\n\"I did that for three years and my skin got worse, not better.\"\n\n7.0 to 8.4s, camera drifting in. The weight comes off her face, not a smile, just release. Her free hand begins rising into the bottom of frame on \"Now,\" so hand and word arrive together.\n\"Now it's this.\"\n\n8.4 to 12.5s, bottle in frame, camera at 40 to 44 cm. The HYALU B5 bottle is in her free hand, held loosely at chest height and slightly off to one side, label angled toward the lens but never square-on, never centered, never held still. She glances down at it on \"hyaluronic,\" reads half the line off the label, comes back up to the lens on \"thermal water.\" Unemphatic, listing not selling. The blue glass catches the cool window light on one edge and the warm bulb on the other. Autofocus hunts and settles. One natural blink mid-line.\n\"Hyaluronic acid, vitamin B5, thermal water.\"\n\n12.5 to 14.0s, she shifts her weight, camera bumps and settles off level. A small one-shoulder shrug. A near-smile arrives on \"that's the routine\" and does not fully form. A frizzy piece of hair falls forward across her cheek and she leaves it there for the rest of the take.\n\"That's it, that's the routine.\"\n\n14.0 to 17.5s, camera in at 28 to 32 cm. Practical, slightly quicker tempo, the rhythm of instructions. She uncaps the dropper one-handed against her palm, the cap going off the bottom edge of frame with a small audible click. She squeezes and two drops fall onto her cheek, landing and holding their shape with real surface tension for a beat. She presses them in with two fingertips in small upward motions, the skin moving and springing back under the pressure, a faint wet sheen appearing across the cheek where the serum spreads. Her eyes go down to her own cheek as she applies, then back to the lens.\n\"Two drops, damp skin, morning and night.\"\n\n17.5 to 20.0s, camera travelling back out to arm's length. Her hand drops out of frame with the bottle. Dry, final, warm underneath. A swallow just before the line. Volume drops slightly and the pitch settles downward. After the last word, one slow blink, then a small restrained closed-mouth smile that arrives late, never fully commits, and is still only half-formed when the recording ends.\n\"I've got nothing else to tell you.\"\n\nPHYSICS\n\nHair moves with real inertia and settles a beat late after every head movement, the loose frizzy pieces moving independently of the mass. The fallen strand stays across her cheek once it lands and moves slightly with her breathing. The mattress compresses and shifts under her seated weight at 12.5s and recovers slowly. The t-shirt fabric folds and creases naturally at the shoulder and neckline and never clings or morphs. The glass bottle has real weight in her hand, tilting as her wrist moves, the blue liquid inside shifting and settling with a beat of lag against the glass. The pipette holds a visible bead of clear serum at its tip before the drops release. The drops fall, land, and hold a domed shape on her skin for a beat before her fingertips flatten and spread them. Her cheek dimples slightly under fingertip pressure and springs back. The camera carries the real weight of a forearm and that weight increases visibly across the clip.\n\nLIGHTING\n\nOne condition for the entire take, and it never changes. Mixed ordinary indoor light: cool grey daylight from a window off to screen-left combined with a warm ceiling bulb overhead, giving uneven mixed colour temperature across her face, cooler on one side and warmer on the other, with a slight green cast where they overlap. Small shadows under her eyes and nose from the overhead. One small blown highlight on the oily part of her forehead. No rim light, no golden hour, no fill card, no styled lighting, no beautiful light anywhere in the frame. The light sources never move, never dim, never brighten, never change colour. The room is lit identically in the first frame and the last frame.\n\nBACKGROUND\n\nA real lived-in bedroom, visible behind her the whole take and never changing: an unmade bed with crumpled white and grey bedding, a wooden nightstand with a water glass and a crumpled tissue on it, a framed picture hanging slightly crooked on a plain beige wall, an open doorway with clothes hanging off the back of the door, a charger cable running across the carpet. Nothing is styled, arranged or tidied. Nothing in the background moves. Nobody else enters. No pet.\n\nREALISM\n\nAuthentic mid-range smartphone front-camera rendering. Visible pores across the nose, cheeks and forehead. Fine forehead texture. Peach fuzz on the cheek edge and jaw. Natural freckles. Uneven skin tone. Faint redness around the nose and chin. Natural under-eye coloration. Oily T-zone sheen. Individual eyelashes and brow hairs. Natural lip texture with slight dryness. Frizzy flyaway hairs catching light. Noticeable digital noise in the shadows and in the darker side of her face. Visible compression texture and slight blocking around high-contrast edges. Mild softness from phone noise reduction. Mild overexposure clipping on the brightest part of her forehead. No beauty filter, no skin smoothing, no airbrush, no glamour retouch, no portrait-mode cutout, no cinematic grade, no studio look, no CGI feel, no commercial polish.\n\nPRODUCT LOCK\n\nThe bottle is the exact product from image_3 and never changes: transparent blue glass, white and pale-grey label, LA ROCHE-POSAY and HYALU B5 SERUM legible and correctly spelled, white dropper cap with clear glass pipette. The label text never warps, re-letters, mirrors, blurs into gibberish or changes colour, at any distance or angle. The bottle is a real object in her hand in the same ordinary mixed room light as her face, never lit separately, never floating, never on a pedestal, never shown as a beauty shot, never spinning, never appearing without her hand on it, never held up square to the lens like a presenter. No second bottle. No packaging box. No other products anywhere in frame.\n\nCONTENT LOCK\n\nOne person only, start to finish. No second voice, no offscreen voice, no pet, no cutaway, no b-roll, no product beauty shot, no exterior shot, no on-screen text, no captions, no subtitles, no logo overlay, no watermark, no music, no sound design. Room tone and her voice only, plus faint fabric rustle, the small click of the dropper cap at 14.6s, the soft sound of fingertips on skin during application, and distant muffled outdoor traffic.\n\nNEGATIVE\n\nphone visible, phone in hand, phone body, phone edge, phone camera lenses, phone screen, phone reflection, rectangular reflection in the eyes, device shadow on the face, mirror, mirror selfie, camera-hand in frame, forearm crossing the lower frame edge, any cut, hard cut, jump cut, insert shot, product beauty shot, studio product shot, floating bottle, bottle without a hand, spinning bottle, bottle held square to camera, second bottle, packaging box, other products, angle change, camera switch, transition, fade, dissolve, digital zoom, crop-in, stabilized footage, gimbal smoothness, dolly move, constant-speed camera travel, slow motion, speed ramps, warped label, unreadable label, misspelled label, altered brand name, changed label colour, different woman, identity drift, changing face, changing facial proportions, changing eye colour, dark hair, changed hairline, changed hairstyle, missing freckles, missing blemishes, clear flawless skin, heavy makeup, false lashes, plastic skin, waxy skin, beauty filter, over-smoothed skin, AI-perfect symmetry, model bone structure, styled hair, flattering angle, perfectly centered framing, level horizon, tidy styled bedroom, golden hour light, rim light, cinematic lighting, teal-orange grade, oversaturation, commercial polish, robotic voice, text-to-speech cadence, presenter voice, salesy delivery, energetic delivery, uniform sentence tempo, rushed speech, mumbled speech, eyebrow acting, dead frozen eyes, unblinking stare, big smile, morphing face, flickering face, warped eyes, distorted lips, teeth artifacts, lip-sync drift, malformed hands, extra fingers, third hand, extra people, background music, captions, watermarks.\n\nOUTPUT\n\n20 seconds, vertical 9:16, 1080p, ultra-photorealistic phone front-camera POV, single continuous take, native synchronized dialogue, real-time motion.",
+      "photos": [],
+      "video": {},
+      "sha256": "6c677bb2e3d4830ddf6cbf149f2fc5b2aeb7e5ca24a2cdb204256d5b732187c4"
+    },
+    {
+      "id": "2098426623913783475",
+      "source": "https://x.com/abxxai/status/2098426623913783475",
+      "createdAt": "Fri Sep 11 15:01:08 +0000 2026",
+      "text": "I hope you've found this thread helpful.\n\nFollow me @abxxai for more.\n\nLike &amp; Repost the post to help others:",
+      "photos": [],
+      "video": {},
+      "sha256": "729ce9c26a7f0b6da88154c3949f6125c148c7f83dfa81905d8526da8d3b4899"
+    }
+  ],
+  "raw_sha256": "f526921893be0e236c324455f67712584a4946b5b53d8e93ed57aea29a98fe63"
+}

@@ -1,0 +1,262 @@
+{
+  "template": {
+    "id": "50ad56b0-f08e-4ccf-9465-bfa605695a7d",
+    "project_id": "dc666be7-d144-48d5-979a-b58fa502407e",
+    "title": "Hydrant Escape",
+    "description": "",
+    "categories": [
+      "short_film",
+      "trending"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/a8b3ac00-158e-40e2-973f-d9297606236b.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 1283,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": {
+      "url": "https://x.com/EHuanglu/status/2095243159081304512",
+      "authorName": "el.cine",
+      "authorHandle": "EHuanglu",
+      "authorAvatarUrl": "https://pbs.twimg.com/profile_images/1793460098867838976/hoeoWt9M_400x400.jpg",
+      "viewCount": 432352
+    }
+  },
+  "nodes": [
+    {
+      "id": "d224d5fa-29f4-445a-9fea-63dffa6707ea",
+      "type": "video-gen",
+      "file_id": "4d3a6735-1448-40e5-bedd-34457406d7b2",
+      "parent_id": null,
+      "x": 198,
+      "y": 121.5,
+      "w": null,
+      "h": null,
+      "title": "Filmera_Clip2",
+      "best_take": 0,
+      "data": {
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-e72f1c04e8ca7b36"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 30,
+        "resolution": "1080p",
+        "cameraFixed": false
+      },
+      "takes": [
+        {
+          "id": "67cb6c84-6144-4f68-96ae-0f56c383bb8c",
+          "node_id": "d224d5fa-29f4-445a-9fea-63dffa6707ea",
+          "position": 0,
+          "job_id": null,
+          "file_id": "4d3a6735-1448-40e5-bedd-34457406d7b2",
+          "media_take_id": "8b45d455-0c30-458b-9666-e29a7080e64e",
+          "resolvedTakeId": "8b45d455-0c30-458b-9666-e29a7080e64e",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/dc1a4b42-5223-4e40-a46a-fd6299d4d9a2.png",
+          "duration_s": 17.583333333333332,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-e72f1c04e8ca7b36"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "1080p",
+              "cameraFixed": false
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/76dde89d-e3e9-419f-acf5-1a3428cdd753.png",
+                "name": "Seo-ah"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/5cf960a4-3ecf-45af-b0e5-90cae107de78.png",
+                "name": "John"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/2984ee2e-1e86-47f7-a90f-44899c405c1a.png",
+                "name": "Jack"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/dc1a4b42-5223-4e40-a46a-fd6299d4d9a2.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/91de8558-87e1-43b3-a89c-fa4386dc4d1c.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/c93c0066-3461-4ec2-b820-894ee1d6588e.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "e8d07f2c-b79b-4752-bafa-f222175eb7aa",
+          "node_id": "d224d5fa-29f4-445a-9fea-63dffa6707ea",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-e72f1c04e8ca7b36"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "945adfda-0406-4ffb-9cf6-12c81d1495af",
+      "type": "image-ref",
+      "file_id": "741ec40c-ea5d-4d34-84ed-176000915795",
+      "parent_id": null,
+      "x": -200,
+      "y": -11,
+      "w": null,
+      "h": null,
+      "title": "Jack",
+      "best_take": 0,
+      "data": {
+        "source": "upload"
+      },
+      "takes": [
+        {
+          "id": "0c36a2ba-56a1-437c-9ed5-e3c8990dbc23",
+          "node_id": "945adfda-0406-4ffb-9cf6-12c81d1495af",
+          "position": 0,
+          "job_id": null,
+          "file_id": "741ec40c-ea5d-4d34-84ed-176000915795",
+          "media_take_id": "912f113b-067e-4d25-b228-eebb6ee9ea90",
+          "resolvedTakeId": "912f113b-067e-4d25-b228-eebb6ee9ea90",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/2984ee2e-1e86-47f7-a90f-44899c405c1a.png",
+          "duration_s": null,
+          "snapshot": {
+            "source": "upload"
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/2984ee2e-1e86-47f7-a90f-44899c405c1a.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "2e08b107-07b2-43f0-a389-6f8afcdaf5c6",
+      "type": "image-ref",
+      "file_id": "51849bbb-889e-493b-917f-594f04557053",
+      "parent_id": null,
+      "x": -200,
+      "y": 169,
+      "w": null,
+      "h": null,
+      "title": "John",
+      "best_take": 0,
+      "data": {
+        "source": "upload"
+      },
+      "takes": [
+        {
+          "id": "be076350-7310-4fa6-abc5-fb0d90a96f8f",
+          "node_id": "2e08b107-07b2-43f0-a389-6f8afcdaf5c6",
+          "position": 0,
+          "job_id": null,
+          "file_id": "51849bbb-889e-493b-917f-594f04557053",
+          "media_take_id": "c47d7820-0c46-4252-bcef-3025fee1fac3",
+          "resolvedTakeId": "c47d7820-0c46-4252-bcef-3025fee1fac3",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/5cf960a4-3ecf-45af-b0e5-90cae107de78.png",
+          "duration_s": null,
+          "snapshot": {
+            "source": "upload"
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/5cf960a4-3ecf-45af-b0e5-90cae107de78.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "d2e4596e-3903-408d-8cf1-9444a5ae9884",
+      "type": "image-ref",
+      "file_id": "b6c45d61-a219-4be7-85d6-4451abc28eb4",
+      "parent_id": null,
+      "x": -200,
+      "y": 349,
+      "w": null,
+      "h": null,
+      "title": "Seo-ah",
+      "best_take": 0,
+      "data": {
+        "source": "upload"
+      },
+      "takes": [
+        {
+          "id": "34303ad3-517d-4bae-a9f7-40f04bce99c3",
+          "node_id": "d2e4596e-3903-408d-8cf1-9444a5ae9884",
+          "position": 0,
+          "job_id": null,
+          "file_id": "b6c45d61-a219-4be7-85d6-4451abc28eb4",
+          "media_take_id": "6733ab7b-fd1e-4c50-82d2-009ee69977e4",
+          "resolvedTakeId": "6733ab7b-fd1e-4c50-82d2-009ee69977e4",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/76dde89d-e3e9-419f-acf5-1a3428cdd753.png",
+          "duration_s": null,
+          "snapshot": {
+            "source": "upload"
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/dc666be7-d144-48d5-979a-b58fa502407e/tpl/76dde89d-e3e9-419f-acf5-1a3428cdd753.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "2e39c011-27f5-4aff-be18-7ccc5d021c61",
+      "position": 1,
+      "source_id": "d2e4596e-3903-408d-8cf1-9444a5ae9884",
+      "target_id": "d224d5fa-29f4-445a-9fea-63dffa6707ea"
+    },
+    {
+      "id": "6691c1f8-9887-4917-9b5a-41acf8c2777e",
+      "position": 2,
+      "source_id": "945adfda-0406-4ffb-9cf6-12c81d1495af",
+      "target_id": "d224d5fa-29f4-445a-9fea-63dffa6707ea"
+    },
+    {
+      "id": "de7db668-4127-4b5a-ba4e-e16eee39b93d",
+      "position": 3,
+      "source_id": "2e08b107-07b2-43f0-a389-6f8afcdaf5c6",
+      "target_id": "d224d5fa-29f4-445a-9fea-63dffa6707ea"
+    }
+  ],
+  "theater": null,
+  "promptGate": null
+}

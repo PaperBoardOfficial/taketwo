@@ -1,0 +1,170 @@
+{
+  "id": "2104558006818296006",
+  "date": "2026-09-28",
+  "profile_date": "2026-09-28T13:05:04.000Z",
+  "title": "This would take Pixar a year to animate. With AI, it took me 1 Hours by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2104558006818296006",
+      "source": "https://x.com/abxxai/status/2104558006818296006",
+      "createdAt": "Mon Sep 28 13:05:04 +0000 2026",
+      "text": "This would take Pixar a year to animate. With AI, it took me 1 Hours\n\nMade in: Pollo MCP @itsPolloAI\n\nFull free workflow Below👇 https://t.co/sbhkgEYPd3",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/sbhkgEYPd3",
+        "expandedUrl": "https://x.com/abxxai/status/2104558006818296006/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2104557976753451008/img/jKXSkO70LWSiXySc.jpg",
+        "displayUrl": "pic.x.com/sbhkgEYPd3",
+        "indices": [
+          128,
+          151
+        ],
+        "alt": null,
+        "width": 3840,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 15066,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104557976753451008/vid/avc1/1920x1080/zUY8aiDqKChhZP6V.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104557976753451008/vid/avc1/1280x720/u21-2yXjfBWrgjUp.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104557976753451008/vid/avc1/640x360/QxF6DxSbDbVdL_vm.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104557976753451008/vid/avc1/480x270/JOs86ZFsaqnxT8WT.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2104557976753451008/pl/ZkeNyxqhKE8bIsLo.m3u8?tag=16&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "12b4a25a740a00e370c21fcb3a1a1d17431ac66e4f337a5a119c58d264ac0754"
+    },
+    {
+      "id": "2104558025143099478",
+      "source": "https://x.com/abxxai/status/2104558025143099478",
+      "createdAt": "Mon Sep 28 13:05:08 +0000 2026",
+      "text": "1/ Character sheet\n\nPrompt:\nStylized cartoon ostrich, Pixar/DreamWorks 3D style. Round fluffy body with black-and-white feathered plumage, big goofy oversized googly eyes, an orange beak with a comedic surprised expression, a long slender bare pink neck, and very long thin pink legs. Exaggerated, expressive, lovable and slightly panicked. Consistent design, full-body, neutral A-pose reference, clean bright lighting.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HTTkXutaQAAMqFO.jpg",
+          "url": "https://t.co/QMgcYBGqDs",
+          "displayUrl": "pic.x.com/QMgcYBGqDs",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2104558025143099478/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 900,
+          "largeWidth": 1448,
+          "largeHeight": 1086
+        }
+      ],
+      "video": {},
+      "sha256": "d4540de6eb10bed77033f15a83adab4d3cbaf6c7bdfcd264415dd4d1b895f176"
+    },
+    {
+      "id": "2104558055526641774",
+      "source": "https://x.com/abxxai/status/2104558055526641774",
+      "createdAt": "Mon Sep 28 13:05:15 +0000 2026",
+      "text": "2/ Location sheet\n\nPrompt:\nVast Sahara-style desert of rolling golden sand dunes stretching to the horizon under a clear, deep-blue cloudless midday sky. Warm high-key sunlight from upper-left, soft long shadows on the sand, fine wind-rippled dune textures. Pixar / DreamWorks stylized 3D animation look — clean, saturated, cinematic. Empty, wide-open, no vegetation, no structures. Palette: warm amber sand (#E3A857) against bright sky blue.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HTTkZfibkAAOc4V.jpg",
+          "url": "https://t.co/kdM7OFhESl",
+          "displayUrl": "pic.x.com/kdM7OFhESl",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2104558055526641774/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 600,
+          "largeWidth": 1774,
+          "largeHeight": 887
+        }
+      ],
+      "video": {},
+      "sha256": "61e3148da14489064688f68ec4dc04577c8bca9f86a59d7730957d1513398960"
+    },
+    {
+      "id": "2104558072433955102",
+      "source": "https://x.com/abxxai/status/2104558072433955102",
+      "createdAt": "Mon Sep 28 13:05:19 +0000 2026",
+      "text": "3/ 2nd charcter sheet\n\nPrompt:\n\nStylized cartoon leopard/cheetah, Pixar/DreamWorks 3D style. Sleek muscular tan-orange body with black rosette spots, sharp focused predatory eyes, a fierce toothy grin, long tail. Athletic, aggressive, comedic-villain energy. Consistent design, full-body, neutral reference pose, clean bright lighting.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HTTkacDa4AAu4cq.jpg",
+          "url": "https://t.co/4ORoB4JMjz",
+          "displayUrl": "pic.x.com/4ORoB4JMjz",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2104558072433955102/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 800,
+          "largeWidth": 1536,
+          "largeHeight": 1024
+        }
+      ],
+      "video": {},
+      "sha256": "58dec7824217304c46d64c83ab7d0cb775b45d42c9df2945141f5eb272d59beb"
+    },
+    {
+      "id": "2104558086438650326",
+      "source": "https://x.com/abxxai/status/2104558086438650326",
+      "createdAt": "Mon Sep 28 13:05:23 +0000 2026",
+      "text": "Seedance 2.5 prompt\n\nSCENE CONTEXT\nA 15-second Pixar-quality 3D animated comedy short, told in 9 fast shots. A goofy cartoon ostrich sprints across golden desert dunes with a smug spotted leopard chasing it. Just as the leopard catches up, the ostrich panics and dives its head into the sand, leaving only its round fluffy feather body sticking up. The leopard pounces in slow motion, lands on the springy feathers and gets bounced high into the sky until it becomes a tiny speck. The ostrich pulls its head out of the sand, shakes it off, blinks at camera and zips away. Pure visual comedy, no dialogue.\nACTIVE REFERENCES\n@[Image 1](image_1) = DESERT: the location, 100% matches the reference. Rolling golden Sahara dunes, wind-rippled sand, deep cloudless blue sky, bright sun. STYLE REFERENCE ONLY, not a fixed keyframe; model extends the world freely, never reproduced 1:1.\n@[Image 2](image_2) = OSTRICH: the hero, 100% matches the reference. Pink bare head and long pink neck, huge round blue eyes with heavy lids, spiky black hair tuft on top, wide orange beak with pink tongue, round fluffy black body, cream-white wing and tail plumes, long pink legs, chunky pink feet. Identical every frame, no morphing, no drift.\n@[Image 3](image_3) = LEOPARD: the chaser, 100% matches the reference. Golden-orange fur with black rosette spots, cream muzzle chest and belly, yellow eyes under furrowed brows, dark ear backs, toothy grin, long spotted tail with a dark tip, big clawed paws. Identical every frame, no morphing, no drift.\nLOCATION MAP\nOne flat open stretch of sand between rows of dunes.\nForeground: fine wind-rippled sand, footprints and sand spray.\nMidground: the chase path, a long straight run across the flat sand.\nBackground: smooth dune crests with sharp shadowed ridges fading to a pale horizon under saturated blue sky.\nSun sits high behind the camera-left side, throwing long hard shadows to frame right.\nSCALE LOCK\nOstrich stands roughly 2.4 m tall. Leopard is roughly 0.8 m at the shoulder, about a third of the ostrich's height. When the ostrich's head is buried, its round body mound is about the leopard's body length. Proportions stay constant in every shot.\nFIRST FRAME / BLOCKING\nNon-empty opening frame: rear view of @OSTRICH mid-sprint, centered, running away from camera toward the dunes, legs at full stride, feathers bouncing, head turned slightly back with a nervous eye. Its long cartoon shadow stretches across the sand to frame right. Sand kicks off its feet. Nothing is frozen. Rule of thirds, horizon on the lower third.\nFORMAT MODE\nTimed multishot, 9 shots with HARD CUTs at 0:01.5, 0:02.5, 0:03.5, 0:04.5, 0:06.5, 0:07.5, 0:09.5 and 0:12.5. Each shot is one speed start to finish. Shot 7 is full slow motion, every other shot real time. Same characters, same desert, same sun direction across every cut.\nCAMERA\nSHOT 1 (0:00–0:01.5): wide at 63° FOV, low tracking follow directly behind the ostrich at running speed, about 60 km/h, slight bounce.\nSHOT 2 (0:01.5–0:02.5): medium at 47° FOV, low side tracking alongside @LEOPARD running left to right, dust trail billowing behind it, the leopard glancing at camera with a sly look.\nSHOT 3 (0:02.5–0:03.5): wide at 84° FOV, camera fixed low on the sand pointing up; the ostrich runs straight over the lens, its fluffy belly and blurred legs passing overhead against the blue sky, sand flicking toward the lens.\nSHOT 4 (0:03.5–0:04.5): close-up at 29° FOV, head-on tracking backward in front of @LEOPARD's face, dust streaming past both sides of frame.\nSHOT 5 (0:04.5–0:06.5): wide at 63° FOV, static low front view; the ostrich runs toward camera on the right of frame, the leopard closes in behind it on the left inside a big rolling dust trail.\nSHOT 6 (0:06.5–0:07.5): wide at 63° FOV, same front view; the ostrich skids and plunges its head into the sand.\nSHOT 7 (0:07.5–0:09.5): medium-wide at 47° FOV, slow motion, camera slowly drifting sideways around the impact.\nSHOT 8 (0:09.5–0:12.5): wide at 84° FOV, fully static locked-off view of empty dunes and big open sky, horizon on the lower third.\nSHOT 9 (0:12.5–0:15): medium-wide at 47° FOV, static front view of the ostrich, centered.\nNo drift mid-segment on the static shots. Camera on the shadow side, operator axis low and close to the sand. Wide tonal latitude, soft highlight roll-off.\nOPTICS\n180° shutter motion blur on the fast shots, strong blur on the legs in Shot 3, clean deep focus on the faces in Shots 4, 5 and 9. Prime-lens character.\nACTION\nSHOT 1: @OSTRICH sprints away across the sand, wings flapping loosely, neck pumping, sand spraying off each footfall.\nSHOT 2: @LEOPARD bounds forward in long relaxed strides, tail high and curled, a cocky smirk on its face, sand spraying from its paws.\nSHOT 3: the ostrich's pink legs hammer the sand right beside the lens and its feathered belly sweeps overhead, the running shadow sliding across the ground at frame right.\nSHOT 4: the leopard's face fills the frame, eyes narrowed, a wide toothy grin spreading slowly, ready to strike.\nSHOT 5: the ostrich runs toward camera, glances back over its shoulder, sees the leopard gaining and lets out a panicked squawk with beak wide open and eyes bulging.\nSHOT 6: the ostrich slams on the brakes, skids in a spray of sand and dives its head straight down into the sand up to the neck. Only its round fluffy black and cream feather body sticks up, legs planted, tail plumes quivering.\nSHOT 7 (slow motion): the leopard leaps through the dust, claws out, and lands belly first on the ostrich's round feather body. The feathers squash down deep like a trampoline, a giant ring of sand explodes outward in all directions, and the feathers spring back up, flinging the leopard upward.\nSHOT 8: from behind a dune the leopard shoots straight up into the sky, stretched long and spinning, legs flailing, getting smaller and smaller until it is a tiny speck high in the blue sky. A small puff of dust settles on the sand below.\nSHOT 9: the ostrich stands on a small sand mound and pulls its head up out of the sand. Sand pours off its head and neck in streams, its eyes are closed with a calm, pleased little smile. It gives a quick head shake, sand flying off, then its eyes pop wide open and stare straight at camera in a blank surprised look. A beat later it zips off frame left in a blur, leaving a fresh line of footprints and a hanging trail of sand.\nPERFORMANCE\n@OSTRICH: broad cartoon acting. Nervous glances back, then eyes bulging with visible whites and beak hanging open in Shot 5. In Shot 9 a calm eyes-closed smile while sand pours off, then the sudden wide-eyed blank stare, then the snap exit.\n@LEOPARD: cocky comedic villain. Relaxed confident stride, narrowed eyes and a slow smug grin, then eyes popping wide and mouth dropping open in shock as it bounces off and flies away.\nSquash and stretch on every big move, snappy feature-animation timing with clear anticipation, action and follow-through, crisp readable silhouettes in every pose.\nPHYSICS\nSand behaves like fine dry granules: every footfall kicks up a spray that arcs and falls back, dust trails billow and thin out behind the runners. Mass and inertia carry through every stride, the skid and the pounce. The ostrich's feather body compresses and rebounds with real springy weight. Sand pours off the ostrich's head in thick streams and falls back to the ground. Footprints stay pressed in the sand. Correct contact shadows under both animals while grounded. Nothing floats while grounded.\nLIGHTING\nBright high-key midday sun from camera-left behind, warm key light on the animals, soft blue sky fill from above, clean rim light along the feathers and fur. Long hard shadows stretching across the sand to frame right. Backlit dust glowing warm in the sun. Faint atmospheric haze at the horizon. WB locked 5600K.\nCOLOR GRADE\nWarm honey-gold sand glowing in direct sun and deepening to soft tan in the shadowed dune faces. Clean saturated sky blue overhead, paler at the horizon. The ostrich's pink skin and orange beak pop against the sand, its black and cream feathers reading crisp. The leopard's golden spotted coat sits close to the sand tones with cream fur catching the light. Dust clouds take a warm golden glow. Color tied to source and surface, not a flat list.\nAUDIO\nFast playful orchestral chase score with rapid xylophone runs, pizzicato strings and bouncy brass from 0:00, building speed through Shot 5. Cartoon SFX on top: quick pattering footsteps and sand crunches in Shots 1 to 3, a soft sly leopard purr-growl in Shot 4, a panicked ostrich squawk in Shot 5, a sliding skid and a deep sandy thunk as the head goes in at Shot 6. Music drops out for the slow motion in Shot 7 with a long stretched whoosh and a big soft boing as the feathers bounce. Shot 8: a rising slide-whistle as the leopard flies up, ending in a tiny twinkle ping when it becomes a speck. Shot 9: sand pouring hiss, a quick head-shake rattle, a cartoon blink sound, then a peel-out zip as the ostrich runs off. The score returns with a playful ta-da sting on the exit, then soft desert wind to the end. No dialogue, no subtitles.\nSTYLE\nPixar-level feature-film 3D animation, theatrical render quality, soft global illumination, physically based materials, individually groomed feathers and fur with fine strand detail, rich sand and dust simulation, tasteful motion blur, clean saturated color, polished family-comedy look.\nOUTPUT SETTINGS\nSeedance 2.5, 1080p, 1920x1080, 16:9, 15 seconds, 30 fps.\nPOSITIVE LOCKS\n@OSTRICH stays 100% matched to @[Image 2](image_2) in every shot: pink head and neck, big blue eyes, black hair tuft, orange beak, black and cream plumage, pink legs. @LEOPARD stays 100% matched to @[Image 3](image_3): golden coat with black rosettes, cream belly, yellow eyes, dark-tipped tail. Same designs, colors and proportions across every cut. The ostrich stays roughly three times the leopard's height. Same desert, same sun direction and same shadow direction across every cut. The ostrich's head stays fully buried in the sand from Shot 6 through Shot 7. The leopard flies away and stays gone after Shot 8; only the ostrich appears in Shot 9. Footprints and sand disturbance stay visible after the exit. Eyes stay natural cartoon eyes, no eye glow. Contact shadows read clearly whenever feet touch sand. The desert stays empty: only sand, sky and the two animals. No logos, no UI, no on-screen text, no subtitles, no watermark.",
+      "photos": [],
+      "video": {},
+      "sha256": "38942327dcce1ca69bb55df553570363d3e3ce6cecad113857394c1fec7474eb"
+    },
+    {
+      "id": "2104558098719670536",
+      "source": "https://x.com/abxxai/status/2104558098719670536",
+      "createdAt": "Mon Sep 28 13:05:26 +0000 2026",
+      "text": "I hope you've found this thread helpful.\n\nFollow me @abxxai for more.\n\nLike &amp; Repost the post to help others:",
+      "photos": [],
+      "video": {},
+      "sha256": "729ce9c26a7f0b6da88154c3949f6125c148c7f83dfa81905d8526da8d3b4899"
+    },
+    {
+      "id": "2104810381713756510",
+      "source": "https://x.com/abxxai/status/2104810381713756510",
+      "createdAt": "Tue Sep 29 05:47:55 +0000 2026",
+      "text": "@itsPolloAI Set up your Pollo MCP now: https://t.co/PTNwn44BBk",
+      "photos": [],
+      "video": {},
+      "sha256": "c471ac73db373c17d17a5b94260718954996b5f62a30aa94cf7fd42277c90998"
+    }
+  ],
+  "raw_sha256": "3b6f3ed596cb15b3cd4652e455d3ad55956a87f585cef377f160d8eb7feb11f7"
+}

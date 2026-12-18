@@ -1,0 +1,60 @@
+{
+  "id": "2105645670682259817",
+  "date": "2026-10-01",
+  "profile_date": "2026-10-01T13:07:03.000Z",
+  "title": "studios need 5 years and 500 devs for this.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2105645670682259817",
+      "source": "https://x.com/abxxai/status/2105645670682259817",
+      "createdAt": "Thu Oct 01 13:07:03 +0000 2026",
+      "text": "studios need 5 years and 500 devs for this..\ni needed @FishCreativeHQ and one prompt\n\nPrompt:\nhird-person fantasy action-adventure game with dragon-riding flight, aerial stunts, freefall gliding, spear combat, environmental destruction and seamless transitions between flying, on-foot gameplay and scripted events.\n\nEnvironment: A sky archipelago at golden hour. Massive floating stone islands drift above an endless sea of clouds. Ancient cities are carved into the islands, waterfalls pour off their edges and dissolve into mist, and enormous iron chains link the islands together. An enemy war galleon sails between them: a wooden sky-ship with canvas sails, brass fittings and harpoon ballistas along its deck. Below everything, the cloud sea hides something colossal.\n\nVisual style: Photorealistic Unreal Engine 5 gameplay, premium AAA PS5 presentation. Realistic volumetric clouds, warm golden-hour global illumination, wing-tip vapor trails, physically accurate wood, metal and leather materials, realistic cloth and hair physics, detailed dragon animation, mist and waterfall particles, dynamic shadows, a smooth 60fps feel and restrained motion blur.\n\nPlayer character: A young dragon rider in weathered leather flight gear with brass goggles pushed onto the forehead, a long red scarf, climbing harness straps and a glider cloak that unfolds from the arms into wing membranes. A short spear with a leaf-shaped steel blade is strapped to the back. The dragon is sleek and storm-gray, with glowing blue veins across its wings and a leather saddle.\n\nGameplay camera: Responsive third-person chase camera behind the rider during flight and over-the-shoulder on foot. It widens for big sky reveals, tightens during freefall and deck combat, and makes brief cinematic moves for major moments before smoothly returning control.\n\nGameplay UI: A minimal fixed interface. Health and stamina sit in the upper-left corner, with a small dragon-bond meter beneath them. A circular compass with an objective marker sits in the upper-right corner. Contextual prompts such as JUMP, GLIDE and MOUNT appear briefly. Ability icons sit in the lower-right corner. The UI stays perfectly anchored at all times.\n\nCore gameplay progression: The player flies the dragon through the floating islands, dodges harpoon fire through a maze of giant chains, jumps off the dragon mid-flight, glides down onto the enemy galleon, fights the crew with the spear, cuts loose the mainsail, runs off the tilting deck, is caught mid-air by the dragon and faces a colossal sky leviathan rising from the clouds.\n\nAudio design: A soaring orchestral score with choir, mixed with rushing wind, dragon wingbeats, dragon roars, creaking ship timber, snapping canvas, ballista twangs, spear clashes, waterfalls, chain rattles, a deep whale-like leviathan call and UI feedback sounds.\n\nNegative guidance: No subtitles, no dialogue, no logos, no excessive HUD, no first-person view, no guns, no modern technology, no gore, no blood, no broken anatomy, no inconsistent clothing, no random camera teleportation, no excessive motion blur, no cartoon graphics, no turn-based combat, no cinematic black bars.\n\n[00:00-00:04] DRAGON FLIGHT: Start directly in third-person gameplay behind the rider on the dragon's back, diving between two floating islands as waterfalls pour past on both sides. The camera briefly widens to reveal the whole archipelago glowing in golden light with the galleon sailing ahead, then snaps back behind the rider. SFX: roaring wind, heavy wingbeats, distant waterfalls, score building.\n\n[00:04-00:08] CHAIN MAZE: A DODGE prompt flashes as harpoon bolts streak from the galleon. The dragon barrel-rolls through a narrow gap between two giant chains. One harpoon snaps a chain, and it whips away and tears a chunk of rock off an island edge. The debris falls into the clouds below. SFX: ballista twangs, bolts whistling past, a chain snapping, falling stone.\n\n[00:08-00:11] LEAP OF FAITH: The dragon swoops above the galleon and a JUMP prompt appears. The rider unclips the harness, stands on the saddle and leaps off into open sky. The camera follows in freefall with the ship below and the cloud sea far beneath it. A GLIDE prompt appears and the glider cloak snaps open. SFX: wind suddenly louder, a harness click, fabric snapping open.\n\n[00:11-00:15] DECK LANDING: The rider glides in low over the sails, drops onto the deck and rolls, sliding the spear off their back in one motion. Three crew members with short swords surround them. At 0:14 the rider holds a low spear stance while the deck sways and the sails flap overhead. SFX: glide whoosh, a heavy deck landing, a spear being drawn, creaking timber.\n\n[00:15-00:18] DECK COMBAT: A spear sweep knocks two crew members flat onto the deck. The rider vaults over the third using the spear, kicks the ballista, and it spins around and fires a harpoon into the main mast. There is no blood. SFX: spear whoosh, bodies hitting wood, a ballista firing, the mast cracking.\n\n[00:18-00:21] CUT THE SAIL: The rider slashes the main rope. The giant mainsail tears loose and billows away into the sky, and the galleon lists hard to one side. The rider sprints up the steeply tilting deck as barrels roll past. SFX: a rope snapping, tearing canvas, groaning hull, rolling barrels.\n\n[00:21-00:24] DRAGON CATCH: The rider runs off the high edge of the tilting deck into open air. A MOUNT prompt flashes, and the dragon swoops up from below and catches them in the saddle mid-fall. The dragon-bond meter pulses. SFX: a leap into wind, a dragon screech, the saddle impact, a UI chime.\n\n[00:24-00:28] SOMETHING RISES: The cloud sea below bulges and splits. A colossal sky leviathan, a whale-serpent hundreds of meters long with stone-like plates and glowing turquoise patterns, rises out of the clouds and snaps the galleon in half as it surfaces. The crew glide away on small cloth wings. Its eye opens beside the dragon, larger than the dragon itself. A boss health bar appears across the top of the screen, and the camera widens into full boss framing. SFX: a deep whale-like call, splintering timber, a massive displacement of wind, the boss music hit.\n\n[00:28-00:30] YOUR TURN: The dragon roars back and its wing veins blaze brighter blue. The rider raises the spear and dives straight toward the leviathan's glowing weak point as the camera settles behind them and the ability icons light up. End on active flight, not a cinematic pose. SFX: a dragon roar, a wind surge, spear resonance, ability chimes, final orchestral rise.\n\nThe whole video must feel like real playable AAA third-person gameplay, not a movie trailer. It moves seamlessly from flight to freefall, deck combat and back to flight, with no fades, cuts or loading screens. The geography stays readable: islands, galleon, then the cloud sea below. Keep the same rider, clothing, spear, dragon, UI and golden-hour lighting throughout. The leviathan must feel impossibly huge, with slow, heavy movement and real wind displacement.",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/m233NYUeB9",
+        "expandedUrl": "https://x.com/abxxai/status/2105645670682259817/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2105645614373761024/img/Wt5dFcyf9-8eU4jF.jpg",
+        "displayUrl": "pic.x.com/m233NYUeB9",
+        "indices": [
+          0,
+          0
+        ],
+        "alt": null,
+        "width": 1280,
+        "height": 720,
+        "largeWidth": 1280,
+        "largeHeight": 720,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 30080,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105645614373761024/vid/avc1/1280x720/m1e0LbpHnTHts3jn.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105645614373761024/vid/avc1/640x360/xWlW_HKv8TvF4b-O.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2105645614373761024/vid/avc1/480x270/USd31FfkSTaZhg0n.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2105645614373761024/pl/K82HxMpPUw5WYrJh.m3u8?tag=16&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "f5b8dc88c7ba9d63d5e05ca99bb895dd603d88278a5c4677e9851d9353b94acc"
+    }
+  ],
+  "raw_sha256": "d378182aef54ec3c511e7c20e2a5949dc244b95de2cfb82a7ec262ab0ef92b62"
+}

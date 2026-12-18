@@ -1,0 +1,1139 @@
+{
+  "template": {
+    "id": "41dedf26-a5b2-40d3-b4b4-3eea189480d0",
+    "project_id": "0a14330c-2036-4f42-b0e7-ecbb6357fe43",
+    "title": "Titan Archer vs Sea Kaiju",
+    "description": "",
+    "categories": [
+      "short_film"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/36be39cb-a1da-41a1-916b-69ae2bad71da.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 2724,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": {
+      "url": "https://x.com/EHuanglu/status/2106232859786928321",
+      "authorName": "el.cine",
+      "authorHandle": "EHuanglu",
+      "authorAvatarUrl": "https://pbs.twimg.com/profile_images/1793460098867838976/hoeoWt9M_400x400.jpg",
+      "viewCount": 1102924
+    }
+  },
+  "nodes": [
+    {
+      "id": "ee52388d-684a-4dc4-a23f-a5a283bd8c40",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 76,
+      "y": 48,
+      "w": 1028,
+      "h": 346,
+      "title": "01 · CHARACTERS",
+      "best_take": 0,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "e019e05a-8282-4cf2-ba76-094d8ef72b75"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "02866efa-c6e5-4244-a222-a6f655c9c69a",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 76,
+      "y": 454,
+      "w": 528,
+      "h": 346,
+      "title": "02 · PROPS",
+      "best_take": 0,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "fb495600-9aa0-4552-b259-83a15cc46d7d"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "8eadb2b7-2203-4bfa-90f5-63156d66f863",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 76,
+      "y": 860,
+      "w": 1028,
+      "h": 346,
+      "title": "03 · ENVIRONMENTS",
+      "best_take": 0,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "b6dd7d80-132e-4b8b-8d81-c7d2e4e04c98"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "011b27c0-a278-4f6d-8c75-6e617ea31867",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 1315,
+      "y": 35,
+      "w": 478,
+      "h": 686,
+      "title": "04 · VIDEO SEQUENCES",
+      "best_take": 0,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "252a5bf9-a784-4a0e-b702-bcadd3e92bed"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "83dca3e9-8714-48bc-b67b-c3a72e29f8ea",
+      "type": "image-ref",
+      "file_id": "b01660f6-1edb-4a61-b2ba-b64968852f13",
+      "parent_id": "ee52388d-684a-4dc4-a23f-a5a283bd8c40",
+      "x": 24,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "01 · TITAN",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-cf99d7fa7bfb3d31"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "ef3612b1-22ea-4f9b-9fc1-9034a71a9ecd"
+      },
+      "takes": [
+        {
+          "id": "c109f356-956f-4a66-b205-662e70228187",
+          "node_id": "83dca3e9-8714-48bc-b67b-c3a72e29f8ea",
+          "position": 0,
+          "job_id": null,
+          "file_id": "b01660f6-1edb-4a61-b2ba-b64968852f13",
+          "media_take_id": "8f7d6767-a27f-4dd2-96bb-bc0722d45907",
+          "resolvedTakeId": "8f7d6767-a27f-4dd2-96bb-bc0722d45907",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-cf99d7fa7bfb3d31"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "d68392f7-eaef-47e4-9e1e-e97438e5dc1d",
+      "type": "image-ref",
+      "file_id": "81396441-313f-4e9f-b804-8a197904f4d0",
+      "parent_id": "ee52388d-684a-4dc4-a23f-a5a283bd8c40",
+      "x": 524,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "02 · KAIJU",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-e124be558d741cd4"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "55ae09fe-fb68-4cc8-8b87-94e0a98b8af5"
+      },
+      "takes": [
+        {
+          "id": "a396673a-3791-4279-9b31-5fb97b17eff7",
+          "node_id": "d68392f7-eaef-47e4-9e1e-e97438e5dc1d",
+          "position": 0,
+          "job_id": null,
+          "file_id": "81396441-313f-4e9f-b804-8a197904f4d0",
+          "media_take_id": "3473144e-0196-4018-bb0d-e67bafd82f56",
+          "resolvedTakeId": "3473144e-0196-4018-bb0d-e67bafd82f56",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-e124be558d741cd4"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "055b1395-09f3-4a7a-a5bc-a94475d2992d",
+      "type": "image-ref",
+      "file_id": "af452e05-244a-42d7-8aae-0d9f6f7d9522",
+      "parent_id": "02866efa-c6e5-4244-a222-a6f655c9c69a",
+      "x": 24,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "03 · HARPOON",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-941541eb528fa149"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "object",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "731307d8-aca0-47de-9d23-9b67ce770da8"
+      },
+      "takes": [
+        {
+          "id": "62135958-7e0e-4671-80d0-c36cc9156ff4",
+          "node_id": "055b1395-09f3-4a7a-a5bc-a94475d2992d",
+          "position": 0,
+          "job_id": null,
+          "file_id": "af452e05-244a-42d7-8aae-0d9f6f7d9522",
+          "media_take_id": "898bb6b8-7ec9-4e25-90bb-51f8868c5635",
+          "resolvedTakeId": "898bb6b8-7ec9-4e25-90bb-51f8868c5635",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-941541eb528fa149"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "f306d081-011f-4f72-8624-18ca27d0ea69",
+      "type": "image-ref",
+      "file_id": "c21c089e-d49c-4926-b0bc-ca93f830d684",
+      "parent_id": "8eadb2b7-2203-4bfa-90f5-63156d66f863",
+      "x": 24,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "04 · OCEAN",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-6b643b1a01614178"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "617a7831-367b-4075-a2e4-34cb3a224f06"
+      },
+      "takes": [
+        {
+          "id": "0a9c85c7-0188-47c8-ba42-8aab0c8230b6",
+          "node_id": "f306d081-011f-4f72-8624-18ca27d0ea69",
+          "position": 0,
+          "job_id": null,
+          "file_id": "c21c089e-d49c-4926-b0bc-ca93f830d684",
+          "media_take_id": "fd2ae7f9-8442-4dea-9b6f-8c86130ec481",
+          "resolvedTakeId": "fd2ae7f9-8442-4dea-9b6f-8c86130ec481",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-6b643b1a01614178"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "c40887ec-ea2d-441d-8d94-4d8960f62cb3",
+      "type": "image-ref",
+      "file_id": "c28b6b8d-b8ef-432a-be6c-49a90383647a",
+      "parent_id": "8eadb2b7-2203-4bfa-90f5-63156d66f863",
+      "x": 524,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "05 · TRENCH",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-fe14ffab3cee5543"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "fbbb4e0c-a6cd-4ab9-b846-624395dd257b"
+      },
+      "takes": [
+        {
+          "id": "aad97e5f-7b2c-453b-ba38-178373c02361",
+          "node_id": "c40887ec-ea2d-441d-8d94-4d8960f62cb3",
+          "position": 0,
+          "job_id": null,
+          "file_id": "c28b6b8d-b8ef-432a-be6c-49a90383647a",
+          "media_take_id": "5c2e4c32-ca57-46a5-a54c-b0be2f2f8b7a",
+          "resolvedTakeId": "5c2e4c32-ca57-46a5-a54c-b0be2f2f8b7a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-fe14ffab3cee5543"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "817f7e72-e37c-438e-803f-2f21f614e1ca",
+      "type": "video-gen",
+      "file_id": "20fd8cea-393f-4187-868a-d4ad46849b2b",
+      "parent_id": "011b27c0-a278-4f6d-8c75-6e617ea31867",
+      "x": 24,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "GEN 1 · The Shot (1–12) — 20s",
+      "best_take": 4,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-84082a6e9741d01e"
+        },
+        "source": null,
+        "modelId": "seedance-2.5",
+        "folderId": null,
+        "durationS": 16,
+        "resolution": "480p",
+        "cameraFixed": false,
+        "generateAudio": true,
+        "clonedFromNodeId": "e0166f32-962c-4238-bd2d-4f3b94d01b24"
+      },
+      "takes": [
+        {
+          "id": "f3244684-831d-47b9-88f2-f0a9e7e33ee1",
+          "node_id": "817f7e72-e37c-438e-803f-2f21f614e1ca",
+          "position": 0,
+          "job_id": null,
+          "file_id": "20fd8cea-393f-4187-868a-d4ad46849b2b",
+          "media_take_id": "a49eceaa-7546-47d3-b017-98d0a3c66de7",
+          "resolvedTakeId": "a49eceaa-7546-47d3-b017-98d0a3c66de7",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/24a7633f-05c1-41a2-88a4-2db5df566bf0.jpg",
+          "duration_s": 20,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-19676a54b64a1fad"
+            },
+            "credits": 433,
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "model": "bytedance/seedance-2.5",
+              "ratio": "16:9",
+              "durationS": 20,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "sourceNodeId": "ef3612b1-22ea-4f9b-9fc1-9034a71a9ecd",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "sourceNodeId": "55ae09fe-fb68-4cc8-8b87-94e0a98b8af5",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "sourceNodeId": "731307d8-aca0-47de-9d23-9b67ce770da8",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "sourceNodeId": "617a7831-367b-4075-a2e4-34cb3a224f06",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "sourceNodeId": "fbbb4e0c-a6cd-4ab9-b846-624395dd257b",
+                "takePosition": 0
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/24a7633f-05c1-41a2-88a4-2db5df566bf0.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/8cdb4402-79ea-44fe-8031-c88e5ce8da49.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/260f46f1-537e-4223-9693-3237e6a12f91.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "8a93f6b3-314b-4852-8629-4511f82a0c3a",
+          "node_id": "817f7e72-e37c-438e-803f-2f21f614e1ca",
+          "position": 1,
+          "job_id": null,
+          "file_id": "20fd8cea-393f-4187-868a-d4ad46849b2b",
+          "media_take_id": "21e79cd7-fa26-441c-9099-ebb286b75320",
+          "resolvedTakeId": "21e79cd7-fa26-441c-9099-ebb286b75320",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/a48849bb-4b67-4f11-9956-fb06b7244c85.png",
+          "duration_s": 22.042,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-84082a6e9741d01e"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 20,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "name": "01 · TITAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "name": "02 · KAIJU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "name": "03 · HARPOON"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "name": "04 · OCEAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "name": "05 · TRENCH"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-84082a6e9741d01e"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/a48849bb-4b67-4f11-9956-fb06b7244c85.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/3f8c8fe0-fd7e-494a-90f5-cba35362654d.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/6ca5db97-b782-4b1d-bd36-bf04dcaee82f.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "452a688b-3efe-4221-a7c2-3884e11a81a9",
+          "node_id": "817f7e72-e37c-438e-803f-2f21f614e1ca",
+          "position": 2,
+          "job_id": null,
+          "file_id": "20fd8cea-393f-4187-868a-d4ad46849b2b",
+          "media_take_id": "6e4d6a1c-bd83-4919-bfa3-a68901942a45",
+          "resolvedTakeId": "6e4d6a1c-bd83-4919-bfa3-a68901942a45",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4d43e27b-e98a-49f4-8052-771a73cbee23.jpg",
+          "duration_s": 22.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-84082a6e9741d01e"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 20,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "name": "01 · TITAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "name": "02 · KAIJU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "name": "03 · HARPOON"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "name": "04 · OCEAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "name": "05 · TRENCH"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-84082a6e9741d01e"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4d43e27b-e98a-49f4-8052-771a73cbee23.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/73770e2e-a891-4ce7-a285-444397b3c855.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/f3844175-7566-432a-8e95-75b5307ab86d.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "2975ac0b-cfff-46df-89cb-64f3ae45e448",
+          "node_id": "817f7e72-e37c-438e-803f-2f21f614e1ca",
+          "position": 3,
+          "job_id": null,
+          "file_id": "20fd8cea-393f-4187-868a-d4ad46849b2b",
+          "media_take_id": "cf14fba2-4f62-4e13-8922-a08dd26a344c",
+          "resolvedTakeId": "cf14fba2-4f62-4e13-8922-a08dd26a344c",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/69598194-9105-4037-bdb0-095c68673aa7.png",
+          "duration_s": 22.042,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-84082a6e9741d01e"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 20,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "name": "01 · TITAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "name": "02 · KAIJU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "name": "03 · HARPOON"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "name": "04 · OCEAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "name": "05 · TRENCH"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-84082a6e9741d01e"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/69598194-9105-4037-bdb0-095c68673aa7.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/35084cfb-b424-48cb-9a2c-0f6c921a8b05.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/ab06b798-9238-4744-a319-31f94fefa7dd.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "a453046c-6e12-478c-bb02-1fac266c917b",
+          "node_id": "817f7e72-e37c-438e-803f-2f21f614e1ca",
+          "position": 4,
+          "job_id": null,
+          "file_id": "20fd8cea-393f-4187-868a-d4ad46849b2b",
+          "media_take_id": "36ad81ad-bc74-48c3-bac6-79acff568371",
+          "resolvedTakeId": "36ad81ad-bc74-48c3-bac6-79acff568371",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/6c95e45c-ed20-4a0b-bea5-fd53e926f2a0.png",
+          "duration_s": 15.958333333333334,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-84082a6e9741d01e"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 16,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "name": "01 · TITAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "name": "02 · KAIJU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "name": "03 · HARPOON"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "name": "04 · OCEAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "name": "05 · TRENCH"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-84082a6e9741d01e"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/6c95e45c-ed20-4a0b-bea5-fd53e926f2a0.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/daa9cc85-7282-4e54-a59d-95eef4d8e3d3.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/71268312-fb50-4c37-a674-e4a7e83da024.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "d66d35a6-e360-460e-933c-c670a2b85c31",
+          "node_id": "817f7e72-e37c-438e-803f-2f21f614e1ca",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-84082a6e9741d01e"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "58d8e289-a495-4d21-9ac1-3f90cc99b363",
+      "type": "video-gen",
+      "file_id": "c9aec999-9c52-41e5-a795-5e5ca04973eb",
+      "parent_id": "011b27c0-a278-4f6d-8c75-6e617ea31867",
+      "x": 24,
+      "y": 392,
+      "w": null,
+      "h": null,
+      "title": "GEN 2 · The Strike (13–23) — 26s",
+      "best_take": 3,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-133440bacdf777f1"
+        },
+        "source": null,
+        "modelId": "seedance-2.5",
+        "folderId": null,
+        "durationS": 30,
+        "resolution": "480p",
+        "cameraFixed": false,
+        "generateAudio": true,
+        "clonedFromNodeId": "94dec12f-c53b-44c3-8330-7a3fc1d0df75"
+      },
+      "takes": [
+        {
+          "id": "80959cb7-14c2-484e-a811-f884b31bd1d9",
+          "node_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363",
+          "position": 0,
+          "job_id": null,
+          "file_id": "c9aec999-9c52-41e5-a795-5e5ca04973eb",
+          "media_take_id": "ea9514ad-6edc-45c9-9b4c-ac180c78c09a",
+          "resolvedTakeId": "ea9514ad-6edc-45c9-9b4c-ac180c78c09a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/b0165895-ddcd-4254-a982-35a5737fcb86.jpg",
+          "duration_s": 26,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-38758d0ab68b4ac3"
+            },
+            "credits": 563,
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "model": "bytedance/seedance-2.5",
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "sourceNodeId": "ef3612b1-22ea-4f9b-9fc1-9034a71a9ecd",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "sourceNodeId": "55ae09fe-fb68-4cc8-8b87-94e0a98b8af5",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "sourceNodeId": "731307d8-aca0-47de-9d23-9b67ce770da8",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "sourceNodeId": "617a7831-367b-4075-a2e4-34cb3a224f06",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "sourceNodeId": "fbbb4e0c-a6cd-4ab9-b846-624395dd257b",
+                "takePosition": 0
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/b0165895-ddcd-4254-a982-35a5737fcb86.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/13925b77-9168-4bb2-a5d5-a6b007740cb9.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/9f9949c1-a422-43f6-90bc-1a71b5c89a56.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "7593c7aa-9281-4f46-81f1-a562dc4f5d05",
+          "node_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363",
+          "position": 1,
+          "job_id": null,
+          "file_id": "c9aec999-9c52-41e5-a795-5e5ca04973eb",
+          "media_take_id": "74aa599a-450c-4dde-a709-81191612d938",
+          "resolvedTakeId": "74aa599a-450c-4dde-a709-81191612d938",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/f3851898-06ca-4c1f-9d45-fec31ad188f6.png",
+          "duration_s": 22.042,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-133440bacdf777f1"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "name": "01 · TITAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "name": "02 · KAIJU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "name": "03 · HARPOON"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "name": "04 · OCEAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "name": "05 · TRENCH"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-133440bacdf777f1"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/f3851898-06ca-4c1f-9d45-fec31ad188f6.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/1ca4e11c-218e-42c9-98f1-5886e345414c.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/bde9c3b5-0927-4bca-a140-837c22938b92.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "93d65860-1fe9-4f54-baa6-91e6d00264d1",
+          "node_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363",
+          "position": 2,
+          "job_id": null,
+          "file_id": "c9aec999-9c52-41e5-a795-5e5ca04973eb",
+          "media_take_id": "45111881-75dc-47a3-a952-671a4afea95b",
+          "resolvedTakeId": "45111881-75dc-47a3-a952-671a4afea95b",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/6c9d4474-d9de-4d16-9f94-a6233c3e0adf.png",
+          "duration_s": 22.042,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-133440bacdf777f1"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "name": "01 · TITAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "name": "02 · KAIJU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "name": "03 · HARPOON"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "name": "04 · OCEAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "name": "05 · TRENCH"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-133440bacdf777f1"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/6c9d4474-d9de-4d16-9f94-a6233c3e0adf.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/b59ebbf2-7b0b-40a9-9e64-60404d476698.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/f38cdb97-4b65-47c2-9d79-9f6868753c90.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "00ce32ee-03cb-4b05-8af3-7bed480f8afe",
+          "node_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363",
+          "position": 3,
+          "job_id": null,
+          "file_id": "c9aec999-9c52-41e5-a795-5e5ca04973eb",
+          "media_take_id": "d181b0dd-7cbb-45b6-8bc1-da60877fad51",
+          "resolvedTakeId": "d181b0dd-7cbb-45b6-8bc1-da60877fad51",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/1c90f067-b4eb-45d6-a551-ce734dce8eb0.png",
+          "duration_s": 29.541666666666668,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-133440bacdf777f1"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/490f5852-736d-4226-86a0-34deb574a105.png",
+                "name": "01 · TITAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/4c2df411-a7cb-494c-8276-e07892d7a59b.png",
+                "name": "02 · KAIJU"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/07b38799-0b1d-4b1b-b618-f32922a643f4.png",
+                "name": "03 · HARPOON"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/7fe1db7b-867f-4f1f-88f1-97bca63ebe30.png",
+                "name": "04 · OCEAN"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/2a9991f8-3d69-4f83-ba0a-4318798a292b.png",
+                "name": "05 · TRENCH"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-133440bacdf777f1"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/1c90f067-b4eb-45d6-a551-ce734dce8eb0.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/d926e8aa-bbdb-4cd7-9e1c-1e3b45b6aaa3.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/0a14330c-2036-4f42-b0e7-ecbb6357fe43/tpl/97543fa0-6f73-43e6-9cc3-59bf3d27fbcc.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "6c8eec80-02f1-4a85-af4b-631187ac57e1",
+          "node_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-133440bacdf777f1"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "38222a75-3d86-42e2-9b19-4b4c498d50d7",
+      "type": "note",
+      "file_id": null,
+      "parent_id": null,
+      "x": 1380.05551605834,
+      "y": 786.834162774903,
+      "w": 520,
+      "h": 628,
+      "title": "",
+      "best_take": 0,
+      "data": {
+        "text": "GEN 1 + GEN 2 PROMPTS · v1 · 2026-10-02\n\n[GEN 1 — TITAN ARCHER VS SEA KAIJU — THE SHOT (SHOTS 1–12)]\n[GLOBAL] A continuous sequence of about 20 seconds told in 12 numbered shots in order, cuts only between numbered shots. LOOK: photoreal IMAX-scale CGI blockbuster, cold grey-blue storm light under a low overcast sky, enormous sense of scale, heavy ocean spray, electric-blue energy effects, fine film grain; the camera is locked off or on smooth dolly and tracking moves. TITAN: a 120-metre silver knight-like mech archer with a glowing pale blue visor and a huge compound bow whose string glows electric blue when drawn, standing on a coastal cliff above a town (match @Image1 exactly). KAIJU: a 200-metre whale-shaped leviathan with dark green-brown scaly skin and a huge mouth full of long sharp teeth (match @Image2 exactly). HARPOON: a bus-length metal arrow with a four-bladed barbed harpoon head, blue lightning crackling along the shaft (match @Image3 exactly). OCEAN: the stormy open sea with three loaded container ships riding heavy waves, a coastline on the horizon, and a ship's bridge interior with rain-streaked windows (match @Image4 exactly). TRENCH: a deep underwater trench of rock spires and a rocky seabed in blue-green water (match @Image5 exactly). Nothing is ever completely still: waves roll, spray blows, the mech's joints flex and the energy on the HARPOON flickers. Diegetic sound only: hydraulic hums and metal creaks, electric crackle rising to a scream, the bowstring release and a sonic boom, wind, roaring waves, whale calls, the KAIJU's deep roar, ship hulls groaning. No on-screen text, captions, logos or writing anywhere. No background music.\n\nShot 1 — WIDE, locked off low angle from the beach, TITAN standing on the cliff top at frame centre against the overcast sky, the coastline and the town small below: TITAN raises the compound bow and draws the string back in one slow powerful pull, the string lighting up electric blue, the joints hissing.\n\nShot 2 — MEDIUM, locked off at TITAN's shoulder height, TITAN's armored hand and the bowstring filling the frame: the metal fingers settle one by one along the glowing string, each contact sending a small blue spark.\n\nShot 3 — CLOSE-UP, locked off, TITAN's other armored hand gripping the HARPOON's shaft, the sea far below out of focus: the fingers close on the shaft and a single point of blue light wakes at the arrowhead.\n\nShot 4 — EXTREME CLOSE-UP, locked off along the HARPOON's shaft: blue lightning races along the metal and pools in the four-bladed head, brighter and brighter, the crackle rising to a scream, TITAN's armor reflecting the glow.\n\nShot 5 — MEDIUM, locked off front view at the level of TITAN's visor, the glowing HARPOON head pointed straight past the camera toward the sea, TITAN's visor flaring brighter behind the arrowhead.\n\nShot 6 — WIDE, locked off from the beach, TITAN on the cliff: TITAN releases the string, the HARPOON leaves as a streak of blue light, a sonic boom rolls out, dust and spray blast off the cliff and the shockwave races across the water, throwing up a wall-high column of white water beside a container ship in the foreground.\n\nShot 7 — TRACKING, the camera flying alongside the HARPOON above the cloud deck: the HARPOON streaks across the grey sky trailing blue lightning, the clouds tearing apart in the wake.\n\nShot 8 — UNDERWATER WIDE, locked off in blue-green water: a pod of humpback whales glides beneath the surface, light shafts moving over the backs, whale calls echoing.\n\nShot 9 — WIDE, locked off at wave height on the OCEAN, a container ship in the background: the pod of whales breaches together, five whales rising out of the water in a row and crashing back, spray exploding.\n\nShot 10 — WIDE, locked off at wave height, the container ships at the left of frame: the OCEAN heaves and the KAIJU breaches, the enormous toothed jaws rising first, water pouring off the scaly head, the whole whale-shaped body lifting beside the ships and crashing down in a wall of spray, a deep roar.\n\nShot 11 — ORBITAL WIDE, locked off in space, the curve of the Earth filling the lower frame under white cloud: the HARPOON climbs out of the atmosphere as a tiny streak of blue light, leaving a long glowing trail that arcs over the planet.\n\nShot 12 — INTERIOR POV, locked off inside the ship's bridge looking out through the rain-streaked windows: the OCEAN heaves outside and the KAIJU's enormous scaly body passes close across the whole window, fin and flank filling the glass, water sheeting down; the ship rolls hard and the bridge tilts, consoles sliding. End.\n\n==========\n\n[GEN 2 — TITAN ARCHER VS SEA KAIJU — THE STRIKE (SHOTS 13–23)]\n[GLOBAL] A continuous sequence of about 26 seconds told in 11 numbered shots in order, cuts only between numbered shots. OPENING STATE: the HARPOON has been fired from the coast and climbed into orbit; the KAIJU is in the storm sea among the container ships. LOOK: photoreal IMAX-scale CGI blockbuster, cold grey-blue storm light under a low overcast sky, enormous sense of scale, heavy ocean spray, electric-blue energy effects, underwater debris and bubbles, fine film grain; the camera is locked off or on smooth dolly and tracking moves. TITAN: a 120-metre silver knight-like mech archer with a glowing pale blue visor and a huge compound bow (match @Image1 exactly). KAIJU: a 200-metre whale-shaped leviathan with dark green-brown scaly skin and a huge mouth full of long sharp teeth (match @Image2 exactly). HARPOON: a bus-length metal arrow with a four-bladed barbed harpoon head, blue lightning crackling along the shaft, a thin glowing cable trailing from the tail (match @Image3 exactly). OCEAN: the stormy open sea with three loaded container ships riding heavy waves, and a ship's bridge interior with rain-streaked windows (match @Image4 exactly). TRENCH: a deep underwater trench of rock spires and a rocky seabed in blue-green water (match @Image5 exactly). Nothing is ever completely still: waves roll, spray blows, bubbles rise, the energy on the HARPOON flickers. Diegetic sound only: re-entry roar, wind, waves, muffled underwater roars, the HARPOON's electric scream, a huge impact thud, cable tension squeal, high-voltage crackle, water explosions, steel hulls tearing. No on-screen text, captions, logos or writing anywhere. No background music.\n\nShot 13 — WIDE, locked off from orbit, the Earth's curve and cloud below: the HARPOON re-enters the atmosphere nose first, a fiery orange plasma trail behind the blue-lit head, diving toward the storm.\n\nShot 14 — UNDERWATER WIDE, slow dolly in the TRENCH, light shafts from above: the KAIJU swims between the rock spires, the long scaly body passing the camera, pectoral fins sweeping.\n\nShot 15 — TRACKING, the camera diving beside the HARPOON through the cloud deck: the HARPOON punches down through the clouds, the fiery trail fading to blue lightning, the storm OCEAN opening up below.\n\nShot 16 — UNDERWATER MEDIUM, locked off in the TRENCH: the KAIJU lunges with the jaws wide open at a pair of humpback whales, teeth bared, the whales scattering in a burst of bubbles.\n\nShot 17 — WIDE, locked off at wave height on the OCEAN, container ships on both sides of frame: the HARPOON hits the sea between the ships and a column of white water explodes straight up, higher than the ships' bridges.\n\nShot 18 — UNDERWATER WIDE, locked off in the TRENCH: a blinding blue-white flash, and the HARPOON drives straight down through the water and punches into the KAIJU's flank, the four blades biting, lightning spreading across the scales, the thin cable glowing in a straight line up toward the surface, the KAIJU convulsing with a muffled roar.\n\nShot 19 — UNDERWATER CLOSE-UP, locked off on the TRENCH floor: the HARPOON's barbed anchor spike slams into the rocky seabed and locks, rock shattering, debris and sand blasting outward, the cable going taut with a deep metallic clang.\n\nShot 20 — UNDERWATER WIDE, locked off in the TRENCH: the cable snaps tight between the seabed and the KAIJU, high-voltage lightning crawls along the cable and across the KAIJU's whole body, the KAIJU thrashing, pectoral fins beating, the tail smashing into a rock spire that crumbles.\n\nShot 21 — WIDE, locked off at wave height on the OCEAN, container ships at left and right: the sea in the middle rises into a huge rounded dome of water, swelling higher, spray streaming off the crest.\n\nShot 22 — WIDE, locked off at wave height, the same framing: the dome bursts and the KAIJU is yanked bodily out of the OCEAN by the glowing cable, the whole 200-metre body hanging in the air between the ships, water pouring off the scales, the jaws open in a roar, the cable a straight blue line down into the sea.\n\nShot 23 — WIDE, locked off low from the water, a loaded container ship in the near foreground: the KAIJU crashes down across the container ship, the hull buckling and tearing, thousands of coloured containers blasting into the air in a colossal explosion of white water that fills the frame. End.",
+        "clonedFromNodeId": "1a64f2c1-26ce-4402-8dd4-b1676ec9fb26"
+      },
+      "takes": [],
+      "shots": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "8791123b-5086-4eb3-9650-012a12b19db7",
+      "position": 1,
+      "source_id": "83dca3e9-8714-48bc-b67b-c3a72e29f8ea",
+      "target_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363"
+    },
+    {
+      "id": "4dba6563-6520-4ac9-a4b7-1f762ab0ae29",
+      "position": 2,
+      "source_id": "d68392f7-eaef-47e4-9e1e-e97438e5dc1d",
+      "target_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363"
+    },
+    {
+      "id": "e996490b-51e4-4795-a753-81a7848eded5",
+      "position": 3,
+      "source_id": "055b1395-09f3-4a7a-a5bc-a94475d2992d",
+      "target_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363"
+    },
+    {
+      "id": "2dd75547-197a-4486-806c-9a24e65d5310",
+      "position": 4,
+      "source_id": "f306d081-011f-4f72-8624-18ca27d0ea69",
+      "target_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363"
+    },
+    {
+      "id": "7c8545e1-95e2-495c-a0b4-048a045d3a95",
+      "position": 5,
+      "source_id": "c40887ec-ea2d-441d-8d94-4d8960f62cb3",
+      "target_id": "58d8e289-a495-4d21-9ac1-3f90cc99b363"
+    },
+    {
+      "id": "05dbd02c-867a-4b97-953f-6e56955a76de",
+      "position": 1,
+      "source_id": "83dca3e9-8714-48bc-b67b-c3a72e29f8ea",
+      "target_id": "817f7e72-e37c-438e-803f-2f21f614e1ca"
+    },
+    {
+      "id": "c9d7f0fb-5e14-411d-9f9e-a8f4d79dd8a6",
+      "position": 2,
+      "source_id": "d68392f7-eaef-47e4-9e1e-e97438e5dc1d",
+      "target_id": "817f7e72-e37c-438e-803f-2f21f614e1ca"
+    },
+    {
+      "id": "924889bf-4208-4b29-b7ec-6705fa484596",
+      "position": 3,
+      "source_id": "055b1395-09f3-4a7a-a5bc-a94475d2992d",
+      "target_id": "817f7e72-e37c-438e-803f-2f21f614e1ca"
+    },
+    {
+      "id": "d6534607-e6b1-464a-8576-774d2af9121b",
+      "position": 4,
+      "source_id": "f306d081-011f-4f72-8624-18ca27d0ea69",
+      "target_id": "817f7e72-e37c-438e-803f-2f21f614e1ca"
+    },
+    {
+      "id": "b5cf31ac-bea1-43a5-8129-020413547c93",
+      "position": 5,
+      "source_id": "c40887ec-ea2d-441d-8d94-4d8960f62cb3",
+      "target_id": "817f7e72-e37c-438e-803f-2f21f614e1ca"
+    }
+  ],
+  "theater": null,
+  "promptGate": null
+}

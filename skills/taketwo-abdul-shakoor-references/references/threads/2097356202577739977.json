@@ -1,0 +1,200 @@
+{
+  "id": "2097356202577739977",
+  "date": "2026-09-08",
+  "profile_date": "2026-09-08T16:07:40.000Z",
+  "title": "yeah.. i just recreated the STORM music video by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2097356202577739977",
+      "source": "https://x.com/abxxai/status/2097356202577739977",
+      "createdAt": "Tue Sep 08 16:07:40 +0000 2026",
+      "text": "yeah.. i just recreated the STORM music video\n\nno camera, no cast, no set\n\n@higgsfield Genjutsu... exact workflow below👇 https://t.co/Z91kS5xHMg",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/Z91kS5xHMg",
+        "expandedUrl": "https://x.com/abxxai/status/2097356202577739977/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2097356134709698560/img/a8HugQkDAiT7_l_E.jpg",
+        "displayUrl": "pic.x.com/Z91kS5xHMg",
+        "indices": [
+          121,
+          144
+        ],
+        "alt": null,
+        "width": 2160,
+        "height": 2880,
+        "largeWidth": 1536,
+        "largeHeight": 2048,
+        "aspectRatio": [
+          3,
+          4
+        ],
+        "durationMs": 30066,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097356134709698560/vid/avc1/1080x1440/vj9eyBqn3XixwKjp.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097356134709698560/vid/avc1/720x960/f5tzDqt0u5ATp926.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097356134709698560/vid/avc1/480x640/uPPKZHL5MJXRVEQh.mp4?tag=16",
+            "bitrate": 950000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097356134709698560/vid/avc1/320x426/o5AeTEqGO7wlkwpE.mp4?tag=16",
+            "bitrate": 632000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2097356134709698560/pl/MZvRVgG1lKMoVRlh.m3u8?tag=16&v=334",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "2c0f5fea9170f3707b3e3856bc16b1844ccf41b4ede4cffd797da680c0a20f6d"
+    },
+    {
+      "id": "2097356214518825257",
+      "source": "https://x.com/abxxai/status/2097356214518825257",
+      "createdAt": "Tue Sep 08 16:07:43 +0000 2026",
+      "text": "source is GENER8ION - STORM starring Yung Lean\n\nGenjutsu takes a 3 to 30 second clip and keeps the motion, camera and timing.. then rebuilds the people inside it\n\nthat is the whole trick",
+      "photos": [],
+      "video": {},
+      "sha256": "32256c6095116f778a430bd8ad74e324771c2c63b280f2d45fa879a9bbdd8a7c"
+    },
+    {
+      "id": "2097356233481355499",
+      "source": "https://x.com/abxxai/status/2097356233481355499",
+      "createdAt": "Tue Sep 08 16:07:47 +0000 2026",
+      "text": "image 1 =  the guy in the center\n\nPrompt:\n\nPhotorealistic elite boarding-school student roster sheet, 8 teenage male students standing full-body in identical black blazers, white shirts, navy striped ties, black trousers and school crest. Different faces, hairstyles and personalities. Dark navy academic design, grey studio background, thin vertical dividers. Small front/profile headshots and student info cards below each person, uniform detail panels and academy building image along the bottom. Prestigious British academy aesthetic, realistic photography, symmetrical editorial layout, 4:3.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HRtOYP7bQAE_Qe0.jpg",
+          "url": "https://t.co/F0cl3fkzTQ",
+          "displayUrl": "pic.x.com/F0cl3fkzTQ",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2097356233481355499/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 800,
+          "largeWidth": 1536,
+          "largeHeight": 1024
+        }
+      ],
+      "video": {},
+      "sha256": "ec92be5ecfc795e6dc816942d5161c9c11b039e9732bd360c35903bf5bcb94a6"
+    },
+    {
+      "id": "2097356250157821978",
+      "source": "https://x.com/abxxai/status/2097356250157821978",
+      "createdAt": "Tue Sep 08 16:07:51 +0000 2026",
+      "text": "image_2 = the entire crowd\n\nPrompt:\n\nPhotorealistic male character reference sheet of the exact same man in every panel. Handsome dark-haired man, short neat hair, light trimmed beard, brown eyes, white dress shirt with rolled sleeves, navy striped tie, black tailored trousers, black leather watch. Views: Front, Three-Quarter Left, Side, Back. Bottom row: Front Face Close-up, Left Profile, Right Profile, Eye Detail, Collar and Tie Detail, Sleeve and Watch Detail. Dark charcoal studio background, thin borders, centered serif labels, realistic skin and fabric texture, consistent identity and lighting, 3:2.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HRtOZOtbYAAYhu9.jpg",
+          "url": "https://t.co/HxpFfBAN1c",
+          "displayUrl": "pic.x.com/HxpFfBAN1c",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2097356250157821978/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 900,
+          "largeWidth": 1448,
+          "largeHeight": 1086
+        }
+      ],
+      "video": {},
+      "sha256": "aea8319a8167a9cba247efb790ace9abeebebc5fd216c863eabcca966f7cad85"
+    },
+    {
+      "id": "2097356330759758264",
+      "source": "https://x.com/abxxai/status/2097356330759758264",
+      "createdAt": "Tue Sep 08 16:08:10 +0000 2026",
+      "text": "upload the clip\n\nneeds a crowd with ONE clear main character in the center\n\nthat center person is your anchor.. everything else gets cloned around him https://t.co/AjcZ7nMEGY",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/AjcZ7nMEGY",
+        "expandedUrl": "https://x.com/abxxai/status/2097356330759758264/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2097356263575498752/img/1DEkyeejV5wMYRRx.jpg",
+        "displayUrl": "pic.x.com/AjcZ7nMEGY",
+        "indices": [
+          151,
+          174
+        ],
+        "alt": null,
+        "width": 3840,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 31866,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097356263575498752/vid/avc1/1920x1080/Ws1_7jk227W96S6V.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097356263575498752/vid/avc1/1280x720/NazorEpvkk30Ejn-.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097356263575498752/vid/avc1/640x360/wVyGLNh_d7bywIdC.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2097356263575498752/vid/avc1/480x270/k6gc2ryE4yIijLTZ.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2097356263575498752/pl/fW9cdWTvRFMbYrE2.m3u8?tag=16&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "33736a12758c0c764680ca625a2b65f10ecc970450bd4a5df2b74b2be7ccce3e"
+    },
+    {
+      "id": "2097356343124677094",
+      "source": "https://x.com/abxxai/status/2097356343124677094",
+      "createdAt": "Tue Sep 08 16:08:13 +0000 2026",
+      "text": "Genjutsu Prompt:\n\nCHARACTER REPLACEMENT TASK\n\n1. CENTER CHARACTER: Replace ONLY the single main character standing in the exact center of the group with the character from @[Image 1](image_1). The center position, body placement, scale, pose, movement, and screen position must remain consistent with the original video.\n\n2. SURROUNDING CHARACTERS: Replace EVERY OTHER PERSON surrounding the center character with the character from @[Image 2](image_2). This includes ALL visible people around the center character: front row, left and right sides, middle rows, and background. Do NOT leave any of the original surrounding people unchanged. Every surrounding person becomes the same @[Image 2](image_2) character, repeated as identical copies.\n\n3. IDENTITY LOCK: Keep each replacement character's face, hairstyle, skin tone, body proportions, outfit, and color palette exactly as shown in the reference images, in every single frame. No morphing, no identity drift, no blending between image_1 and image_2.\n\n4. MOTION AND TIMING: Preserve the original choreography frame by frame. Each replaced character follows the exact same body movement, limb motion, head turn, facing direction, walking speed, and timing as the original person they replace. Do not add, remove, or re-time any motion.\n\n5. CAMERA AND FRAMING: Keep the original camera angle, camera movement, focal length, depth of field, and shot duration unchanged. Do not re-frame, crop, zoom, or stabilize.\n\n6. ENVIRONMENT: Keep the background, set, props, floor, and all non-human elements 100% identical to the original video. Only the people are replaced.\n\n7. LIGHTING INTEGRATION: Match the original lighting direction, intensity, color temperature, shadows, and reflections onto the new characters. Contact shadows and ground contact must stay physically correct, so the characters look natively filmed in the scene, not pasted on.\n\n8. SCALE AND DEPTH: Respect the original perspective. Characters further from camera stay smaller, and the occlusion order stays the same. Nobody floats, overlaps incorrectly, or changes height relative to the original person.\n\nAVOID: extra people added, people removed, duplicated or missing limbs, warped faces, flickering identity, style change, cartoon or filter look, watermark, text overlay, background alteration, slow motion or speed ramp.\n\nOUTPUT: same resolution, same aspect ratio, same frame rate, same length as the source.",
+      "photos": [],
+      "video": {},
+      "sha256": "bd7eb716e5e279de136f8bf00ec7e57e4b7eb09f2bdc5ebb05e25be570cc83c7"
+    },
+    {
+      "id": "2097356355606904849",
+      "source": "https://x.com/abxxai/status/2097356355606904849",
+      "createdAt": "Tue Sep 08 16:08:16 +0000 2026",
+      "text": "I hope you've found this thread helpful.\n\nFollow me @abxxai for more.\n\nLike &amp; Repost the post to help others:",
+      "photos": [],
+      "video": {},
+      "sha256": "729ce9c26a7f0b6da88154c3949f6125c148c7f83dfa81905d8526da8d3b4899"
+    }
+  ],
+  "raw_sha256": "d30b32e056e8d4c06798a09564e253c1b4672b992835493781faa08b0c130cd6"
+}

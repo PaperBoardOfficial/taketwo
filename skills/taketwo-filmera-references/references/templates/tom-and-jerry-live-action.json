@@ -1,0 +1,569 @@
+{
+  "template": {
+    "id": "da4b919e-db9a-4967-b22a-9fa501604698",
+    "project_id": "1e0d1e62-9cb4-4751-a23b-209ddddbbbc9",
+    "title": "Tom and Jerry | Live Action",
+    "description": "",
+    "categories": [
+      "trending",
+      "animation"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/a124e19e-3c3a-44c7-bbe8-cbc7a7779592.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 1073,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": null
+  },
+  "nodes": [
+    {
+      "id": "43a235aa-e4cc-40b3-be8e-4c414766651c",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 976.675960805813,
+      "y": -121,
+      "w": 508.324039194187,
+      "h": 724,
+      "title": "01 — REFERENCES",
+      "best_take": 0,
+      "data": {
+        "color": "#7fc9a8"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "5411d5cf-a411-44cd-b370-968e13ca8a23",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 1583.75,
+      "y": 75.470988213962,
+      "w": 480,
+      "h": 321.042474204942,
+      "title": "02 — VIDEO · 30s · 13 SHOTS",
+      "best_take": 0,
+      "data": {
+        "collapsed": false
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "b067ebd7-9154-4576-a7ed-4ae2f2688ba8",
+      "type": "image-ref",
+      "file_id": "b54d3f87-d856-41db-aae5-429d675b479d",
+      "parent_id": "43a235aa-e4cc-40b3-be8e-4c414766651c",
+      "x": 24,
+      "y": 54.5134624189037,
+      "w": null,
+      "h": null,
+      "title": "REF 01 — MILO · Cat",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-06e83ee41a655232"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "6e285ebc-d9f1-49e4-b97c-1d88ffb969de",
+          "node_id": "b067ebd7-9154-4576-a7ed-4ae2f2688ba8",
+          "position": 0,
+          "job_id": null,
+          "file_id": "b54d3f87-d856-41db-aae5-429d675b479d",
+          "media_take_id": "94068de8-9553-4a69-b3af-de64a549168a",
+          "resolvedTakeId": "94068de8-9553-4a69-b3af-de64a549168a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/b6e9c28f-079b-42ef-bfff-ad5aa44b43d9.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-06e83ee41a655232"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/b6e9c28f-079b-42ef-bfff-ad5aa44b43d9.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "be7768c1-21a8-4010-bd98-990b2e77f854",
+      "type": "image-ref",
+      "file_id": "762e3f81-6f42-43bc-8d88-5cc89f5230d3",
+      "parent_id": "43a235aa-e4cc-40b3-be8e-4c414766651c",
+      "x": 278.806071630245,
+      "y": 54.5134624189037,
+      "w": null,
+      "h": null,
+      "title": "REF 02 — FINN · Mouse",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-4e035513439188cb"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "b78976dd-68a5-4a72-8e09-f1716fcab12d",
+          "node_id": "be7768c1-21a8-4010-bd98-990b2e77f854",
+          "position": 0,
+          "job_id": null,
+          "file_id": "762e3f81-6f42-43bc-8d88-5cc89f5230d3",
+          "media_take_id": "098cffb7-6a94-4b6f-b7ee-5738c3c10b49",
+          "resolvedTakeId": "098cffb7-6a94-4b6f-b7ee-5738c3c10b49",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/5a5fdc4b-e79e-4d8f-ab78-5654ef96be06.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-4e035513439188cb"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/5a5fdc4b-e79e-4d8f-ab78-5654ef96be06.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "b4265262-72e7-4f75-b911-84357c85949d",
+      "type": "image-ref",
+      "file_id": "850f1906-8c3c-4b60-a7ad-b3550864d4f8",
+      "parent_id": "43a235aa-e4cc-40b3-be8e-4c414766651c",
+      "x": 24,
+      "y": 268.470988213962,
+      "w": null,
+      "h": null,
+      "title": "REF 03 — Painted Tunnel",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-37d32b4b0ec80d5d"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "721ab4ff-abf3-408a-9ca3-4477f308740d",
+          "node_id": "b4265262-72e7-4f75-b911-84357c85949d",
+          "position": 0,
+          "job_id": null,
+          "file_id": "850f1906-8c3c-4b60-a7ad-b3550864d4f8",
+          "media_take_id": "0bcb9273-ca59-48b1-9d01-eed0525e854e",
+          "resolvedTakeId": "0bcb9273-ca59-48b1-9d01-eed0525e854e",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/103eaf5a-532b-49c5-8e07-6451bb64dd84.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-37d32b4b0ec80d5d"
+            },
+            "credits": 4,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/103eaf5a-532b-49c5-8e07-6451bb64dd84.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "ba423a95-59d8-4566-8e51-91dd33af3b27",
+      "type": "image-ref",
+      "file_id": "2d279ad1-fae5-4a43-b9a9-e439b3db2788",
+      "parent_id": "43a235aa-e4cc-40b3-be8e-4c414766651c",
+      "x": 278.806071630245,
+      "y": 268.470988213962,
+      "w": null,
+      "h": null,
+      "title": "REF 04 — Road & Boulder",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-553cfc3b9b897dd8"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "9f0e76f7-0719-4604-b5d0-8a6683558ead",
+          "node_id": "ba423a95-59d8-4566-8e51-91dd33af3b27",
+          "position": 0,
+          "job_id": null,
+          "file_id": "2d279ad1-fae5-4a43-b9a9-e439b3db2788",
+          "media_take_id": "4816f8f8-a8b5-43bc-b77e-009f1d9baf8a",
+          "resolvedTakeId": "4816f8f8-a8b5-43bc-b77e-009f1d9baf8a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/e26df308-21f8-49ad-a879-e748cdeacf7d.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-553cfc3b9b897dd8"
+            },
+            "credits": 4,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/e26df308-21f8-49ad-a879-e748cdeacf7d.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "e7f5d280-4df9-47c3-b9bc-42b44b128318",
+      "type": "image-ref",
+      "file_id": "43c83ba5-d146-4edb-b392-7c36d0e79087",
+      "parent_id": "43a235aa-e4cc-40b3-be8e-4c414766651c",
+      "x": 24,
+      "y": 487.089055727847,
+      "w": null,
+      "h": null,
+      "title": "REF 05 — Brushes & Paint",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-2255ab013bf2a1a9"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "object",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "d411111e-dd20-426b-b040-c631d791599d",
+          "node_id": "e7f5d280-4df9-47c3-b9bc-42b44b128318",
+          "position": 0,
+          "job_id": null,
+          "file_id": "43c83ba5-d146-4edb-b392-7c36d0e79087",
+          "media_take_id": "f0121302-a128-43f4-938f-b34843b5b4d1",
+          "resolvedTakeId": "f0121302-a128-43f4-938f-b34843b5b4d1",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/00b3e06f-f420-4534-b0b5-7ff170dc86e4.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-2255ab013bf2a1a9"
+            },
+            "credits": 4,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/00b3e06f-f420-4534-b0b5-7ff170dc86e4.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "52d35ef8-09f1-4445-9404-48e8902788dc",
+      "type": "video-gen",
+      "file_id": "e75a9946-a6c6-4034-8ced-4698c7126025",
+      "parent_id": "5411d5cf-a411-44cd-b370-968e13ca8a23",
+      "x": 90,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "GEN 01 — Painted Tunnel · 30s · 13 Shots",
+      "best_take": 2,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-6220ca468a9af179"
+        },
+        "modelId": "seedance-2.5",
+        "folderId": null,
+        "durationS": 30,
+        "resolution": "480p",
+        "seedLocked": false,
+        "cameraFixed": false,
+        "generateAudio": true
+      },
+      "takes": [
+        {
+          "id": "293afcb3-e9e5-4bad-8e19-a6136ab414eb",
+          "node_id": "52d35ef8-09f1-4445-9404-48e8902788dc",
+          "position": 0,
+          "job_id": null,
+          "file_id": "e75a9946-a6c6-4034-8ced-4698c7126025",
+          "media_take_id": "481edddb-c63e-41c3-a4ea-bb652158d260",
+          "resolvedTakeId": "481edddb-c63e-41c3-a4ea-bb652158d260",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/d05647e9-f486-4fbf-b8ba-0aafa1bc4850.jpg",
+          "duration_s": 30,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-6220ca468a9af179"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/d05647e9-f486-4fbf-b8ba-0aafa1bc4850.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/02e5c9c9-39a0-414d-bf7f-43694e108474.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/72960c26-d064-4bec-b807-c94192549c84.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "39c8ea23-63e4-46ca-a886-c605ab5a3d1b",
+          "node_id": "52d35ef8-09f1-4445-9404-48e8902788dc",
+          "position": 1,
+          "job_id": null,
+          "file_id": "e75a9946-a6c6-4034-8ced-4698c7126025",
+          "media_take_id": "c0b13aee-836a-464c-8599-73c2c9389524",
+          "resolvedTakeId": "c0b13aee-836a-464c-8599-73c2c9389524",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/3594c09a-0a9a-4a5d-a4e7-185d4935fcca.jpg",
+          "duration_s": 30,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-6220ca468a9af179"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/3594c09a-0a9a-4a5d-a4e7-185d4935fcca.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/a54582a8-c6bf-434d-a9f7-4e1cbf72d1a0.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/05408964-8628-4569-bfb8-01a18e0b2003.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "2bb5d6ff-f394-45dc-b99c-bb62a7656002",
+          "node_id": "52d35ef8-09f1-4445-9404-48e8902788dc",
+          "position": 2,
+          "job_id": null,
+          "file_id": "e75a9946-a6c6-4034-8ced-4698c7126025",
+          "media_take_id": "1fd6a627-de90-401b-bb02-6059ed55f5e9",
+          "resolvedTakeId": "1fd6a627-de90-401b-bb02-6059ed55f5e9",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/9b6cb4ac-8583-4e55-9ea5-eae346e7ab0e.png",
+          "duration_s": 30.041666666666668,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-6220ca468a9af179"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 30,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": []
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/9b6cb4ac-8583-4e55-9ea5-eae346e7ab0e.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/1e0d1e62-9cb4-4751-a23b-209ddddbbbc9/tpl/92adb438-99ac-404c-8de2-433899158152.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/1fd6a627-de90-401b-bb02-6059ed55f5e9.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "0c419ddf-a804-466b-8386-948f88cd6da7",
+          "node_id": "52d35ef8-09f1-4445-9404-48e8902788dc",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-6220ca468a9af179"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "5a8f63f7-4f05-40d0-bcd8-c54eb6ee2308",
+      "position": 1,
+      "source_id": "b067ebd7-9154-4576-a7ed-4ae2f2688ba8",
+      "target_id": "52d35ef8-09f1-4445-9404-48e8902788dc"
+    },
+    {
+      "id": "c715db2d-2987-4dfc-874d-a49b2bf71061",
+      "position": 2,
+      "source_id": "be7768c1-21a8-4010-bd98-990b2e77f854",
+      "target_id": "52d35ef8-09f1-4445-9404-48e8902788dc"
+    },
+    {
+      "id": "0175b496-b54b-4f2c-86ac-c89bf110d771",
+      "position": 3,
+      "source_id": "b4265262-72e7-4f75-b911-84357c85949d",
+      "target_id": "52d35ef8-09f1-4445-9404-48e8902788dc"
+    },
+    {
+      "id": "04248627-0e70-40b8-ab01-a2ae25f112f1",
+      "position": 4,
+      "source_id": "ba423a95-59d8-4566-8e51-91dd33af3b27",
+      "target_id": "52d35ef8-09f1-4445-9404-48e8902788dc"
+    },
+    {
+      "id": "153ad433-4186-4adc-9bfd-5e4a7b5f469e",
+      "position": 5,
+      "source_id": "e7f5d280-4df9-47c3-b9bc-42b44b128318",
+      "target_id": "52d35ef8-09f1-4445-9404-48e8902788dc"
+    }
+  ],
+  "theater": null,
+  "promptGate": null
+}

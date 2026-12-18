@@ -1,0 +1,1125 @@
+{
+  "template": {
+    "id": "cfed7ecc-f4bb-460f-b71a-59b216515450",
+    "project_id": "c6031673-6e61-410f-a474-45f2be2ab29f",
+    "title": "Static Shock · Baby and Bichon",
+    "description": "",
+    "categories": [
+      "trending",
+      "short_film"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/c4556015-4175-4893-b455-79ebdd963625.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 157,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": null
+  },
+  "nodes": [
+    {
+      "id": "e5ddc9e8-d838-4949-b2e5-942df6cc17cc",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 0,
+      "y": 0,
+      "w": 528,
+      "h": 656,
+      "title": "01 · CHARACTERS",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "1f377da2-81c8-4cbc-bcf6-5536cfd7278a"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "317608bb-75e1-40bb-87f9-3f16b2ca00df",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 0,
+      "y": 720,
+      "w": 528,
+      "h": 346,
+      "title": "02 · ENVIRONMENTS",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "adaac121-9026-4f4f-b4b2-dd2e1bebf7c9"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "8b0d3bfa-775c-416d-9798-b9fcfbcfb6fa",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 839,
+      "y": 221,
+      "w": 378,
+      "h": 417,
+      "title": "03 · VIDEO SEQUENCES",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "81502615-86eb-4df3-964e-76e6b85fcf1a"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "0e218fe2-16e6-4f0f-b214-cdfeb5786453",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 737,
+      "y": 700,
+      "w": 528,
+      "h": 160,
+      "title": "04 · AUDIO",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "bcb753c9-f84c-4fef-9946-2aa7a30f38f2"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "3455cf30-9a31-4fa6-8a1a-a3930a5377f9",
+      "type": "image-ref",
+      "file_id": "a72ac2ac-e4d1-4b8d-8e7b-ea1416bccf56",
+      "parent_id": "e5ddc9e8-d838-4949-b2e5-942df6cc17cc",
+      "x": 108,
+      "y": 64.5559481743227,
+      "w": null,
+      "h": null,
+      "title": "01 · GIRL",
+      "best_take": 2,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-e3f459453d8c904d"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "9d4990af-8490-4508-ba1a-b107c268fb6d",
+        "excludedRefNodeIds": []
+      },
+      "takes": [
+        {
+          "id": "4f148222-2124-4b4c-b578-36bf4ac66ead",
+          "node_id": "3455cf30-9a31-4fa6-8a1a-a3930a5377f9",
+          "position": 0,
+          "job_id": null,
+          "file_id": "a72ac2ac-e4d1-4b8d-8e7b-ea1416bccf56",
+          "createdBy": null,
+          "media_take_id": "8e58f0ad-cbe5-44e7-8628-a85425e7050a",
+          "resolvedTakeId": "8e58f0ad-cbe5-44e7-8628-a85425e7050a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/7ddd3e31-6d0f-4ec0-b345-864228931754.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-deb641257f696e2f"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/777b869d-6f42-46a0-95c8-a859901ea8bb.png",
+                "name": "Screenshot 2026-10-10 at 16.18",
+                "sourceNodeId": "0d80d337-15d5-479e-a90c-eb5307eb6bd0",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/7ddd3e31-6d0f-4ec0-b345-864228931754.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "4906bfaa-5320-4a4d-a381-68b62300c4ee",
+          "node_id": "3455cf30-9a31-4fa6-8a1a-a3930a5377f9",
+          "position": 1,
+          "job_id": null,
+          "file_id": "a72ac2ac-e4d1-4b8d-8e7b-ea1416bccf56",
+          "createdBy": null,
+          "media_take_id": "f696b5fc-1212-4a96-8173-4c14ebe5b2d2",
+          "resolvedTakeId": "f696b5fc-1212-4a96-8173-4c14ebe5b2d2",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/8b5015c7-0089-4086-88a8-8002a07112e1.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-e3f459453d8c904d"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/777b869d-6f42-46a0-95c8-a859901ea8bb.png",
+                "name": "Screenshot 2026-10-10 at 16.18",
+                "sourceNodeId": "0d80d337-15d5-479e-a90c-eb5307eb6bd0",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/8b5015c7-0089-4086-88a8-8002a07112e1.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "c26af881-b2b7-4305-8db2-011db64e1619",
+          "node_id": "3455cf30-9a31-4fa6-8a1a-a3930a5377f9",
+          "position": 2,
+          "job_id": null,
+          "file_id": "a72ac2ac-e4d1-4b8d-8e7b-ea1416bccf56",
+          "createdBy": null,
+          "media_take_id": "f7a3c5a4-eec7-4ecc-861b-3cbbdbc459dc",
+          "resolvedTakeId": "f7a3c5a4-eec7-4ecc-861b-3cbbdbc459dc",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/da1b7f0d-a7d9-4335-be41-e3752205f567.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-e3f459453d8c904d"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/da1b7f0d-a7d9-4335-be41-e3752205f567.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "f3d4ffa6-7e0f-461e-a581-050ac5b37904",
+      "type": "image-ref",
+      "file_id": "ec12228e-ccdf-4e36-b7b0-7fc8fc3278ea",
+      "parent_id": "e5ddc9e8-d838-4949-b2e5-942df6cc17cc",
+      "x": 108,
+      "y": 362,
+      "w": null,
+      "h": null,
+      "title": "02 · DOG",
+      "best_take": 3,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-45f1decdab70b469"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "f2a5dcc4-c171-4fa1-be85-1d27508d1323",
+        "excludedRefNodeIds": []
+      },
+      "takes": [
+        {
+          "id": "452c5f7d-c400-48af-9da6-109aabee949d",
+          "node_id": "f3d4ffa6-7e0f-461e-a581-050ac5b37904",
+          "position": 0,
+          "job_id": null,
+          "file_id": "ec12228e-ccdf-4e36-b7b0-7fc8fc3278ea",
+          "createdBy": null,
+          "media_take_id": "b1a3c3c7-3c31-4090-bfca-64232618d0b3",
+          "resolvedTakeId": "b1a3c3c7-3c31-4090-bfca-64232618d0b3",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/3e962ceb-f733-47cf-9796-ebb13005d375.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-3613e1cce097db78"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/345e9b29-936d-47f8-a8be-39c6eb296921.png",
+                "name": "Screenshot 2026-10-10 at 16.15",
+                "sourceNodeId": "e8fea73a-7ac9-4646-b869-f9713f927c68",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/3e962ceb-f733-47cf-9796-ebb13005d375.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "c1544a33-fd40-4fb5-bdc5-c5626ef8aa5d",
+          "node_id": "f3d4ffa6-7e0f-461e-a581-050ac5b37904",
+          "position": 1,
+          "job_id": null,
+          "file_id": "ec12228e-ccdf-4e36-b7b0-7fc8fc3278ea",
+          "createdBy": null,
+          "media_take_id": "ea1f568a-edf5-42e0-9e9c-24f3a940dcd4",
+          "resolvedTakeId": "ea1f568a-edf5-42e0-9e9c-24f3a940dcd4",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/e766fd9b-36a5-4adb-87f3-4391b3c8e594.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-45f1decdab70b469"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/345e9b29-936d-47f8-a8be-39c6eb296921.png",
+                "name": "Screenshot 2026-10-10 at 16.15",
+                "sourceNodeId": "e8fea73a-7ac9-4646-b869-f9713f927c68",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/e766fd9b-36a5-4adb-87f3-4391b3c8e594.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "341efe4c-0d26-437d-be43-8e75f74a7863",
+          "node_id": "f3d4ffa6-7e0f-461e-a581-050ac5b37904",
+          "position": 2,
+          "job_id": null,
+          "file_id": "ec12228e-ccdf-4e36-b7b0-7fc8fc3278ea",
+          "createdBy": null,
+          "media_take_id": "05fee4a2-3b7c-4ce9-933e-4801bb061c03",
+          "resolvedTakeId": "05fee4a2-3b7c-4ce9-933e-4801bb061c03",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/3d11a730-9344-43c6-a779-b90a0c8d6e22.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-45f1decdab70b469"
+            },
+            "credits": 4,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/3d11a730-9344-43c6-a779-b90a0c8d6e22.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "7cde270b-94d4-4227-a9e1-a6e0e7886ccd",
+          "node_id": "f3d4ffa6-7e0f-461e-a581-050ac5b37904",
+          "position": 3,
+          "job_id": null,
+          "file_id": "ec12228e-ccdf-4e36-b7b0-7fc8fc3278ea",
+          "createdBy": null,
+          "media_take_id": "cb959fb6-ca50-458a-9887-5f752dc0ae04",
+          "resolvedTakeId": "cb959fb6-ca50-458a-9887-5f752dc0ae04",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/1f20e70d-27af-43a2-bc09-88172c543e8b.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-3954bc18b1b166e0"
+            },
+            "credits": 4,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/1f20e70d-27af-43a2-bc09-88172c543e8b.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "b8300f4c-62dd-4384-a8a0-78d4edd26a1b",
+      "type": "image-ref",
+      "file_id": "959b1530-016f-4af3-8df6-ddf5cac502bb",
+      "parent_id": "317608bb-75e1-40bb-87f9-3f16b2ca00df",
+      "x": 108,
+      "y": 53.2555948174323,
+      "w": null,
+      "h": null,
+      "title": "03 · BEDROOM",
+      "best_take": 2,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-0d6237f699bfa8c0"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "1fe2b39d-3778-4a50-879e-244eea26feaf",
+        "excludedRefNodeIds": []
+      },
+      "takes": [
+        {
+          "id": "cb42ba01-5179-4515-bc6c-5d03122032e2",
+          "node_id": "b8300f4c-62dd-4384-a8a0-78d4edd26a1b",
+          "position": 0,
+          "job_id": null,
+          "file_id": "959b1530-016f-4af3-8df6-ddf5cac502bb",
+          "createdBy": null,
+          "media_take_id": "5274c231-8084-4d17-a7b3-c19b01f1a731",
+          "resolvedTakeId": "5274c231-8084-4d17-a7b3-c19b01f1a731",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/f27e5691-21e9-4f8e-b3ab-2ecdc2f12343.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-e574be75bb87f8e2"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/094cf103-8358-418f-856e-605b249d9c4f.png",
+                "name": "Screenshot 2026-10-10 at 16.20",
+                "sourceNodeId": "d982f4fd-858f-4717-a6fc-cb73f69701e2",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/f27e5691-21e9-4f8e-b3ab-2ecdc2f12343.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "981c2163-8dd6-4fa1-81b9-1402e4732d85",
+          "node_id": "b8300f4c-62dd-4384-a8a0-78d4edd26a1b",
+          "position": 1,
+          "job_id": null,
+          "file_id": "959b1530-016f-4af3-8df6-ddf5cac502bb",
+          "createdBy": null,
+          "media_take_id": "ad0e9202-68fa-4cb5-a932-dcde64e34947",
+          "resolvedTakeId": "ad0e9202-68fa-4cb5-a932-dcde64e34947",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/d69cec79-dba0-449f-b0ad-d62008a0df75.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-0d6237f699bfa8c0"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/094cf103-8358-418f-856e-605b249d9c4f.png",
+                "name": "Screenshot 2026-10-10 at 16.20",
+                "sourceNodeId": "d982f4fd-858f-4717-a6fc-cb73f69701e2",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/d69cec79-dba0-449f-b0ad-d62008a0df75.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "e629d7c3-d425-48a1-8e09-19646fbb412f",
+          "node_id": "b8300f4c-62dd-4384-a8a0-78d4edd26a1b",
+          "position": 2,
+          "job_id": null,
+          "file_id": "959b1530-016f-4af3-8df6-ddf5cac502bb",
+          "createdBy": null,
+          "media_take_id": "38a3016f-c59c-41cb-a712-b35e6b28f981",
+          "resolvedTakeId": "38a3016f-c59c-41cb-a712-b35e6b28f981",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/f3d3034b-1890-48fb-93b4-779484fabdbf.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-0d6237f699bfa8c0"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/f3d3034b-1890-48fb-93b4-779484fabdbf.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600",
+      "type": "video-gen",
+      "file_id": "bf322032-0d06-4a99-adbb-5ae30438262a",
+      "parent_id": "8b0d3bfa-775c-416d-9798-b9fcfbcfb6fa",
+      "x": 85.5,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "GEN 1 · Static Shock — 10s",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "3:4",
+        "prompt": {
+          "prompt_ref": "fm-3e90e6a1f34ac7e7"
+        },
+        "source": null,
+        "modelId": "seedance-2.5-draft",
+        "folderId": null,
+        "durationS": 11,
+        "resolution": "480p",
+        "cameraFixed": false,
+        "generateAudio": true,
+        "clonedFromNodeId": "0ae4f388-4446-4197-a66d-32362f5c4d9f"
+      },
+      "takes": [
+        {
+          "id": "0e4a64f9-1e2a-4060-bb1b-ae9eebe52848",
+          "node_id": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600",
+          "position": 0,
+          "job_id": null,
+          "file_id": "bf322032-0d06-4a99-adbb-5ae30438262a",
+          "createdBy": null,
+          "media_take_id": "5eb65614-b879-40a3-bc98-ec9188bc535b",
+          "resolvedTakeId": "5eb65614-b879-40a3-bc98-ec9188bc535b",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/840b2c08-fd92-4a46-93a6-455c8aca5fba.jpg",
+          "duration_s": 11.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-3e90e6a1f34ac7e7"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "3:4",
+              "durationS": 11,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/b815681b-3b47-474f-9672-d622f6cbf683.png",
+                "name": "GIRL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/fd7cadb9-4753-4bd5-903f-923a6f380c75.png",
+                "name": "DOG"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/a956b951-d453-4276-97d2-4dd8e1d337eb.png",
+                "name": "BEDROOM"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-3e90e6a1f34ac7e7"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/840b2c08-fd92-4a46-93a6-455c8aca5fba.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/0c716553-f27c-44a6-8cf2-63f88f151f34.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/92fa405a-6274-4e87-bb34-567521ae9f8f.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "216edca6-cca0-49f5-8fcf-b2b0ee2a1f83",
+          "node_id": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600",
+          "position": 1,
+          "job_id": null,
+          "file_id": "bf322032-0d06-4a99-adbb-5ae30438262a",
+          "createdBy": null,
+          "media_take_id": "a112bfd9-d0ed-4dbd-8272-0a15fa53e4ec",
+          "resolvedTakeId": "a112bfd9-d0ed-4dbd-8272-0a15fa53e4ec",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/5ab63bfa-16c1-4450-843e-faa4eefcb8cc.jpg",
+          "duration_s": 11.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-3e90e6a1f34ac7e7"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "3:4",
+              "durationS": 11,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/b815681b-3b47-474f-9672-d622f6cbf683.png",
+                "name": "GIRL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/fd7cadb9-4753-4bd5-903f-923a6f380c75.png",
+                "name": "DOG"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/a956b951-d453-4276-97d2-4dd8e1d337eb.png",
+                "name": "BEDROOM"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-3e90e6a1f34ac7e7"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/5ab63bfa-16c1-4450-843e-faa4eefcb8cc.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/58ce7327-72ca-4339-a237-6dd5b39e409c.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/53a32b4b-9382-4c88-a582-95b52d319735.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "9dfb941c-fd2f-43e9-a3f7-e7950f8175eb",
+          "node_id": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600",
+          "position": 2,
+          "job_id": null,
+          "file_id": "bf322032-0d06-4a99-adbb-5ae30438262a",
+          "createdBy": null,
+          "media_take_id": "3deda11d-46d8-4737-b1a6-8d4ba8a0006a",
+          "resolvedTakeId": "3deda11d-46d8-4737-b1a6-8d4ba8a0006a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/2fd7d335-69d8-4396-9d55-a30d233b5850.jpg",
+          "duration_s": 11.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-3e90e6a1f34ac7e7"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "3:4",
+              "durationS": 11,
+              "resolution": "1080p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/b815681b-3b47-474f-9672-d622f6cbf683.png",
+                "name": "GIRL"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/fd7cadb9-4753-4bd5-903f-923a6f380c75.png",
+                "name": "DOG"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/a956b951-d453-4276-97d2-4dd8e1d337eb.png",
+                "name": "BEDROOM"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-3e90e6a1f34ac7e7"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/2fd7d335-69d8-4396-9d55-a30d233b5850.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/100d7fb1-faa7-4d82-ba1a-eabfaef8d43b.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/4226506c-567e-46da-b441-9aceceae9615.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "2043d3ee-7b02-4ba9-b4e1-4266bfddf3f6",
+          "node_id": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-3e90e6a1f34ac7e7"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "e985c13f-86ea-4e05-a607-3000a6fa5e21",
+      "type": "audio-ref",
+      "file_id": "d4802c5d-cb72-46ab-af11-a30a62bba22f",
+      "parent_id": "0e218fe2-16e6-4f0f-b214-cdfeb5786453",
+      "x": 24,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "MUSIC 01 · Static Shock",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-337da4fd094418d1"
+        },
+        "modelId": "music-seed-audio",
+        "audioKind": "music",
+        "audioTask": "music",
+        "clonedFromNodeId": "dccb2a87-6123-4560-9f46-977016efa76d"
+      },
+      "takes": [
+        {
+          "id": "70b1261f-4baa-473f-b2b3-4ba4678278ca",
+          "node_id": "e985c13f-86ea-4e05-a607-3000a6fa5e21",
+          "position": 0,
+          "job_id": null,
+          "file_id": "d4802c5d-cb72-46ab-af11-a30a62bba22f",
+          "createdBy": null,
+          "media_take_id": "1d3b1ada-5703-449c-805a-7034b0f5224c",
+          "resolvedTakeId": "1d3b1ada-5703-449c-805a-7034b0f5224c",
+          "media_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/e9df0ad3-7c66-4ab5-8e93-c8d679d38c37.wav",
+          "poster_url": "",
+          "duration_s": 10,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-337da4fd094418d1"
+            },
+            "credits": 60,
+            "modelId": "music-seed-audio",
+            "settings": {
+              "mode": "music",
+              "task": "music",
+              "durationS": 30
+            }
+          },
+          "status": "ready",
+          "imageUrl": "",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/e9df0ad3-7c66-4ab5-8e93-c8d679d38c37.wav",
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": [
+            0.01,
+            0.02,
+            0.01,
+            0.01,
+            0.16,
+            0.18,
+            0.1,
+            0.1,
+            0.09,
+            0.05,
+            0.04,
+            0.09,
+            0.14,
+            0.07,
+            0.05,
+            0.04,
+            0.02,
+            0.02,
+            0.18,
+            0.22,
+            0.13,
+            0.08,
+            0.06,
+            0.06,
+            0.02,
+            0.02,
+            0.06,
+            0.04,
+            0.02,
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.19,
+            0.24,
+            0.15,
+            0.11,
+            0.08,
+            0.09,
+            0.03,
+            0.03,
+            0.13,
+            0.12,
+            0.09,
+            0.09,
+            0.09,
+            0.07,
+            0.05,
+            0.14,
+            0.24,
+            0.17,
+            0.1,
+            0.1,
+            0.06,
+            0.06,
+            0.2,
+            0.34,
+            0.39,
+            0.27,
+            0.13,
+            0.09,
+            0.08,
+            0.08,
+            0.46,
+            0.42,
+            0.46,
+            0.27,
+            0.17,
+            0.12,
+            0.12,
+            0.08,
+            0.18,
+            0.21,
+            0.11,
+            0.11,
+            0.08,
+            0.06,
+            0.03,
+            0.02,
+            0.02,
+            0.02,
+            0.01,
+            0.01,
+            0.01,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0.1,
+            0.09,
+            0.06,
+            0.04,
+            0.04,
+            0.03,
+            0.07,
+            0.04,
+            0.03,
+            0.14,
+            0.11,
+            0.12,
+            0.07,
+            0.07,
+            0.05,
+            0.08,
+            0.29,
+            0.22,
+            0.13,
+            0.1,
+            0.21,
+            0.17,
+            0.18,
+            0.14,
+            0.08,
+            0.07,
+            0.87
+          ]
+        }
+      ],
+      "shots": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "99194a82-3dbf-49dd-b40e-aebd3b052930",
+      "position": 1,
+      "source_id": "3455cf30-9a31-4fa6-8a1a-a3930a5377f9",
+      "target_id": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600"
+    },
+    {
+      "id": "b29b8e70-a202-4d8a-b99b-0ef67c333322",
+      "position": 2,
+      "source_id": "f3d4ffa6-7e0f-461e-a581-050ac5b37904",
+      "target_id": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600"
+    },
+    {
+      "id": "7224c771-deae-4def-9f8d-0468dfbaf08c",
+      "position": 3,
+      "source_id": "b8300f4c-62dd-4384-a8a0-78d4edd26a1b",
+      "target_id": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600"
+    }
+  ],
+  "theater": {
+    "templateId": "cfed7ecc-f4bb-460f-b71a-59b216515450",
+    "title": "Static Shock · Baby and Bichon",
+    "kindLabel": "Short film",
+    "madeCount": 0,
+    "view": {
+      "shots": [
+        {
+          "nodeId": "2a1f0eaa-75b2-49cc-b10c-3c6ad569a600",
+          "title": "GEN 1 · Static Shock — 10s",
+          "prompt": {
+            "prompt_ref": "fm-3e90e6a1f34ac7e7"
+          },
+          "slotKeys": [
+            "01-girl",
+            "02-dog"
+          ],
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/0c716553-f27c-44a6-8cf2-63f88f151f34.mp4",
+          "posterUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/c6031673-6e61-410f-a474-45f2be2ab29f/tpl/840b2c08-fd92-4a46-93a6-455c8aca5fba.jpg",
+          "durationS": 11,
+          "modelId": "seedance-2.5-draft",
+          "resolution": "480p",
+          "ratio": "3:4",
+          "generateAudio": true,
+          "refCount": 3,
+          "promptChars": 4892
+        }
+      ],
+      "slots": [
+        {
+          "key": "01-girl",
+          "nodeId": "3455cf30-9a31-4fa6-8a1a-a3930a5377f9",
+          "label": "REPLACE THE GIRL",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "",
+          "aiPlaceholder": "Replace the girl",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "character",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        },
+        {
+          "key": "02-dog",
+          "nodeId": "f3d4ffa6-7e0f-461e-a581-050ac5b37904",
+          "label": "REPLACE THE DOG",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "",
+          "aiPlaceholder": "Replace the dog",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "character",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        }
+      ],
+      "refNames": [
+        "01_GIRL",
+        "02_DOG",
+        "03_BEDROOM"
+      ],
+      "changeIdeas": [],
+      "changePlaceholder": "",
+      "changesSub": ""
+    },
+    "signedIn": false,
+    "guest": false,
+    "credits": null
+  },
+  "promptGate": null
+}

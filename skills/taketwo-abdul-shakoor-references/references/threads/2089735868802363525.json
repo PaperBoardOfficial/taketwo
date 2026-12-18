@@ -1,0 +1,60 @@
+{
+  "id": "2089735868802363525",
+  "date": "2026-08-18",
+  "profile_date": "2026-08-18T15:27:11.000Z",
+  "title": "the #1 trend on IG right now.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2089735868802363525",
+      "source": "https://x.com/abxxai/status/2089735868802363525",
+      "createdAt": "Tue Aug 18 15:27:11 +0000 2026",
+      "text": "the #1 trend on IG right now..\n\njust became free to make with AI.\n\nMiniMax H3 did all of it. workflow ↓ https://t.co/X1hcQOKQ8T",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/X1hcQOKQ8T",
+        "expandedUrl": "https://x.com/abxxai/status/2089735868802363525/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2089735832391626752/img/UZxPTItTuc210YTV.jpg",
+        "displayUrl": "pic.x.com/X1hcQOKQ8T",
+        "indices": [
+          104,
+          127
+        ],
+        "alt": null,
+        "width": 3778,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1171,
+        "aspectRatio": [
+          1889,
+          1080
+        ],
+        "durationMs": 12633,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089735832391626752/vid/avc1/1258x720/_xIfXqJyje1I6_WR.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089735832391626752/vid/avc1/628x360/MK2ZpX4S0WAAHizf.mp4?tag=14",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089735832391626752/vid/avc1/472x270/xXxdwYC0OB5noby8.mp4?tag=14",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2089735832391626752/pl/LFKYjfDrnSU6bRDj.m3u8?tag=14&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "e9ae5be789edc890227d2d1d3f0e114780623ffb7f19fa980a50a892c43f7b05"
+    }
+  ],
+  "raw_sha256": "831241ffc5daa1ba9c82c92555deba552c26dbf420e720d801f0643d1710f959"
+}

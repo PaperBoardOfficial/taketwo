@@ -1,0 +1,1049 @@
+{
+  "template": {
+    "id": "64742e4b-0aad-4859-a317-038a8eb47763",
+    "project_id": "b4a90fea-f53a-45cf-8947-9b70a5fccbd8",
+    "title": "Dragon Ride · Golden Gate - Seedance 2.5",
+    "description": "Dragon flies  along a line, in the arrows' direction",
+    "categories": [
+      "short_film"
+    ],
+    "tier": "special",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/5d0bd49a-bd43-4de8-9890-24ed2ff44b99.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 1075,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": {
+      "url": "https://x.com/EHuanglu/status/2089053725814083680",
+      "authorName": "el.cine",
+      "authorHandle": "EHuanglu",
+      "authorAvatarUrl": "https://pbs.twimg.com/profile_images/1793460098867838976/hoeoWt9M_400x400.jpg",
+      "viewCount": 3652829
+    }
+  },
+  "nodes": [
+    {
+      "id": "fd4c2c86-79de-48cd-ae78-c5c449099fc2",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 1777,
+      "y": 178,
+      "w": 640,
+      "h": 437.5,
+      "title": "Section",
+      "best_take": 0,
+      "data": {
+        "color": "#9aa3b2"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 2561,
+      "y": -45,
+      "w": 1059,
+      "h": 972,
+      "title": "Section",
+      "best_take": 0,
+      "data": {},
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+      "type": "image-ref",
+      "file_id": "3a3cc665-e40a-4fdd-964a-7afb27ee7f75",
+      "parent_id": "fd4c2c86-79de-48cd-ae78-c5c449099fc2",
+      "x": 312,
+      "y": 101,
+      "w": null,
+      "h": null,
+      "title": "Golden_Gate_Bridge_as_seen_from_Battery_East 5",
+      "best_take": 0,
+      "data": {
+        "source": "upload"
+      },
+      "takes": [
+        {
+          "id": "7106e574-6a78-4334-9f44-6f42179c4593",
+          "node_id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+          "position": 0,
+          "job_id": null,
+          "file_id": "3a3cc665-e40a-4fdd-964a-7afb27ee7f75",
+          "media_take_id": "e79032b0-520b-4ff1-a0db-2b54f77437ba",
+          "resolvedTakeId": "e79032b0-520b-4ff1-a0db-2b54f77437ba",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+          "duration_s": null,
+          "snapshot": {
+            "source": "upload"
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "65dc7dcd-af87-4188-936f-ce72d39a9c25",
+      "type": "video-gen",
+      "file_id": "659fa1c9-d4fc-4bba-b3d7-c8a5a9e49b90",
+      "parent_id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "x": 35,
+      "y": 21,
+      "w": null,
+      "h": null,
+      "title": " filmera_scene01_take 4",
+      "best_take": 0,
+      "data": {
+        "modelId": "seedance-2.5",
+        "durationS": 30
+      },
+      "takes": [
+        {
+          "id": "b9d443c8-3b29-4f50-a858-c029f8d5fd32",
+          "node_id": "65dc7dcd-af87-4188-936f-ce72d39a9c25",
+          "position": 0,
+          "job_id": null,
+          "file_id": "659fa1c9-d4fc-4bba-b3d7-c8a5a9e49b90",
+          "media_take_id": "8d5a1de4-cd94-43a3-8da9-31f13ce401fb",
+          "resolvedTakeId": "8d5a1de4-cd94-43a3-8da9-31f13ce401fb",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/151656c9-d4f6-452a-946e-32eb1bfa593b.png",
+          "duration_s": 30.078548752834468,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-a3c3e3b3dbc26bf9"
+            },
+            "source": "media",
+            "modelId": "seedance-2.5",
+            "settings": {
+              "durationS": 30
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+                "name": "181002113456-01-golden-gate-bridge-restricted-2"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+                "name": "Drogon Character Sheet"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East 5"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/151656c9-d4f6-452a-946e-32eb1bfa593b.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/12e0a9cb-3dd9-4741-aafc-d97d555065de.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/6cac446b-d642-4445-80d5-c312d40999a0.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "ebf16cbd-9144-472e-a467-67fa2e68e7a7",
+          "node_id": "65dc7dcd-af87-4188-936f-ce72d39a9c25",
+          "position": 0,
+          "prompt": "",
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "0bbf2796-f35e-47c2-ba53-0460c750adfd",
+      "type": "video-gen",
+      "file_id": "2101b2ea-a7e0-4862-ba45-897de85f14da",
+      "parent_id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "x": 714,
+      "y": 14,
+      "w": null,
+      "h": null,
+      "title": "filmera_scene01_take 5",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-65b309ae5932225c"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 30
+      },
+      "takes": [
+        {
+          "id": "c56c6871-ea1d-49a4-845d-7973182405db",
+          "node_id": "0bbf2796-f35e-47c2-ba53-0460c750adfd",
+          "position": 0,
+          "job_id": null,
+          "file_id": "2101b2ea-a7e0-4862-ba45-897de85f14da",
+          "media_take_id": "01bd1a62-a17e-4a5a-bb3d-1e93651eb257",
+          "resolvedTakeId": "01bd1a62-a17e-4a5a-bb3d-1e93651eb257",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/6c48fd7a-0787-4389-b4d5-eba81f4854a2.png",
+          "duration_s": 30.078548752834468,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-65b309ae5932225c"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "durationS": 30
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+                "name": "181002113456-01-golden-gate-bridge-restricted-2"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+                "name": "Drogon Character Sheet"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East 5"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/6c48fd7a-0787-4389-b4d5-eba81f4854a2.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/e3d1c8d0-f807-426f-9327-6e4af87b5f18.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/300269b0-dfaf-431d-8741-bd5c00da1735.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "0686472e-3e9b-4328-9649-1c9635ea6d3b",
+          "node_id": "0bbf2796-f35e-47c2-ba53-0460c750adfd",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-65b309ae5932225c"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "65615b73-410e-4797-8e56-3bb52268928b",
+      "type": "video-gen",
+      "file_id": "42d1633a-ab0d-47be-b0de-800550b532ef",
+      "parent_id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "x": 377,
+      "y": 707,
+      "w": null,
+      "h": null,
+      "title": "filmera_scene01_take 6",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-65b309ae5932225c"
+        },
+        "modelId": "seedance-2.5"
+      },
+      "takes": [
+        {
+          "id": "5c483414-b2e9-4e6b-9368-d3012a4dccc8",
+          "node_id": "65615b73-410e-4797-8e56-3bb52268928b",
+          "position": 0,
+          "job_id": null,
+          "file_id": "42d1633a-ab0d-47be-b0de-800550b532ef",
+          "media_take_id": "1f100430-5e48-437a-a27f-b47972a1811a",
+          "resolvedTakeId": "1f100430-5e48-437a-a27f-b47972a1811a",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/3d0f7fb3-b872-41dd-a878-d2208760c25a.png",
+          "duration_s": 30.078548752834468,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-65b309ae5932225c"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {},
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+                "name": "181002113456-01-golden-gate-bridge-restricted-2"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East 5"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+                "name": "Drogon Character Sheet"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/3d0f7fb3-b872-41dd-a878-d2208760c25a.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/e7d44f94-c890-4b7b-be82-fac1ddf66201.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/692a641c-68bd-4124-b8a7-af5a38371405.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "0432b3f5-1d35-430e-9eca-1250e2d78d35",
+          "node_id": "65615b73-410e-4797-8e56-3bb52268928b",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-65b309ae5932225c"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "9b7ec5cb-4135-453e-8e27-0bc7cf7e98f7",
+      "type": "video-gen",
+      "file_id": "74dfd2e1-c362-4a02-b747-d3b642d3ede6",
+      "parent_id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "x": 377,
+      "y": 489,
+      "w": null,
+      "h": null,
+      "title": "filmera_scene01_take 7",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-65b309ae5932225c"
+        },
+        "modelId": "seedance-2.5"
+      },
+      "takes": [
+        {
+          "id": "deb2fac2-f438-4223-9103-b2121737daf8",
+          "node_id": "9b7ec5cb-4135-453e-8e27-0bc7cf7e98f7",
+          "position": 0,
+          "job_id": null,
+          "file_id": "74dfd2e1-c362-4a02-b747-d3b642d3ede6",
+          "media_take_id": "c851cd7e-614e-44bc-8f98-578d7d34104b",
+          "resolvedTakeId": "c851cd7e-614e-44bc-8f98-578d7d34104b",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d014a78c-7f7b-4d1d-9af7-302b70df44e8.png",
+          "duration_s": 30.078548752834468,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-65b309ae5932225c"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {},
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+                "name": "181002113456-01-golden-gate-bridge-restricted-2"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+                "name": "Drogon Character Sheet"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East 5"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d014a78c-7f7b-4d1d-9af7-302b70df44e8.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/56434344-fb3b-4363-9444-2e504340fe20.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/55aad7f5-20e1-46d0-9752-16c1fac7dc07.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "061db9e8-e5a3-4f80-8bb1-55d08456b120",
+          "node_id": "9b7ec5cb-4135-453e-8e27-0bc7cf7e98f7",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-65b309ae5932225c"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "600d9c75-1f96-48f7-a4a3-0c367447245f",
+      "type": "video-gen",
+      "file_id": "fd613178-99d0-4e47-a5d4-0969eed13d0c",
+      "parent_id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "x": 35,
+      "y": 713,
+      "w": null,
+      "h": null,
+      "title": "filmera_scene01_take 8",
+      "best_take": 0,
+      "data": {
+        "modelId": "seedance-2.5",
+        "durationS": 30
+      },
+      "takes": [
+        {
+          "id": "3798ccc8-eb3b-41c9-a1cf-46c513d5e381",
+          "node_id": "600d9c75-1f96-48f7-a4a3-0c367447245f",
+          "position": 0,
+          "job_id": null,
+          "file_id": "fd613178-99d0-4e47-a5d4-0969eed13d0c",
+          "media_take_id": "254513bb-8719-41ae-99c5-64f8d075e77b",
+          "resolvedTakeId": "254513bb-8719-41ae-99c5-64f8d075e77b",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/3c439efc-21d9-46df-87f5-23f0d4fb1438.png",
+          "duration_s": 30.078548752834468,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-65b309ae5932225c"
+            },
+            "source": "media",
+            "modelId": "seedance-2.5",
+            "settings": {
+              "durationS": 30
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+                "name": "181002113456-01-golden-gate-bridge-restricted-2"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+                "name": "Drogon Character Sheet"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East 5"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/3c439efc-21d9-46df-87f5-23f0d4fb1438.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4780ceae-544d-4eee-bdc0-a562bd8542da.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/b965fe0d-5889-4f03-865b-d1742637a84f.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "1d9956b0-9161-4efd-a3f4-813776272676",
+      "type": "video-gen",
+      "file_id": "b06de63e-5bff-4cf7-a6ba-7cf0a59b26b2",
+      "parent_id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "x": 377,
+      "y": 21,
+      "w": null,
+      "h": null,
+      "title": "filmera_scene01_take 9",
+      "best_take": 0,
+      "data": {
+        "modelId": "seedance-2.5",
+        "durationS": 30
+      },
+      "takes": [
+        {
+          "id": "dc068e09-c8ed-4697-afc6-88c6543d4275",
+          "node_id": "1d9956b0-9161-4efd-a3f4-813776272676",
+          "position": 0,
+          "job_id": null,
+          "file_id": "b06de63e-5bff-4cf7-a6ba-7cf0a59b26b2",
+          "media_take_id": "9f8cfc38-b491-4ecd-90c8-2e14fddbf61d",
+          "resolvedTakeId": "9f8cfc38-b491-4ecd-90c8-2e14fddbf61d",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/8876ba50-edfe-40f6-b887-7f0125e5607b.png",
+          "duration_s": 30.078548752834468,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-65b309ae5932225c"
+            },
+            "source": "media",
+            "modelId": "seedance-2.5",
+            "settings": {
+              "durationS": 30
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+                "name": "181002113456-01-golden-gate-bridge-restricted-2"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+                "name": "Drogon Character Sheet"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East 5"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/8876ba50-edfe-40f6-b887-7f0125e5607b.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/2423c9df-bcb8-4c6e-981a-a102e4024dc6.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/8488bd2b-a4f4-472e-88ca-4b06f1c84fec.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "f999e724-c0de-4c05-a06f-8c8a3af7d74b",
+      "type": "video-gen",
+      "file_id": "01cb2c43-6568-40ad-b34e-b8aaa77629f9",
+      "parent_id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "x": 35,
+      "y": 244,
+      "w": null,
+      "h": null,
+      "title": "filmera_scene01_take 10",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-3a953051bdfc017d"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 30
+      },
+      "takes": [
+        {
+          "id": "0e62dae9-ac0b-4ac5-a9b6-d217eb6f60ec",
+          "node_id": "f999e724-c0de-4c05-a06f-8c8a3af7d74b",
+          "position": 0,
+          "job_id": null,
+          "file_id": "01cb2c43-6568-40ad-b34e-b8aaa77629f9",
+          "media_take_id": "2b5c0bb5-cbf0-471a-aa28-4a6842df0d84",
+          "resolvedTakeId": "2b5c0bb5-cbf0-471a-aa28-4a6842df0d84",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/c91ef0f5-aaf3-414b-bb31-be05c8cdbfc0.png",
+          "duration_s": 30.078548752834468,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-3a953051bdfc017d"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "durationS": 30
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+                "name": "181002113456-01-golden-gate-bridge-restricted-2"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+                "name": "Drogon Character Sheet"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East 5"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/c91ef0f5-aaf3-414b-bb31-be05c8cdbfc0.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/9bc85408-c368-4d6f-b8ea-b7969afd5484.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/7799c758-3d0d-4ada-b9ce-949ebd1efce2.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "360c687d-cecd-4523-a428-0e53e6877cfc",
+          "node_id": "f999e724-c0de-4c05-a06f-8c8a3af7d74b",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-3a953051bdfc017d"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "b9c15aa4-0453-445a-8345-d0ee0e29e667",
+      "type": "video-gen",
+      "file_id": "29c06a82-ff69-4923-a200-3cec24e2400b",
+      "parent_id": "91588157-98f2-42d0-b546-ad19055ff120",
+      "x": 377,
+      "y": 253,
+      "w": null,
+      "h": null,
+      "title": "filmera_scene01_take 11",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-65b309ae5932225c"
+        },
+        "modelId": "seedance-2.5",
+        "durationS": 30
+      },
+      "takes": [
+        {
+          "id": "496680b7-de68-4fe9-98a5-ee5f2b555617",
+          "node_id": "b9c15aa4-0453-445a-8345-d0ee0e29e667",
+          "position": 0,
+          "job_id": null,
+          "file_id": "29c06a82-ff69-4923-a200-3cec24e2400b",
+          "media_take_id": "6cb83e02-b3e6-4e04-aae9-838ac33f0a6e",
+          "resolvedTakeId": "6cb83e02-b3e6-4e04-aae9-838ac33f0a6e",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d5260e25-4ac8-49c4-bc1d-26c86a0a516b.png",
+          "duration_s": 30.078548752834468,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-65b309ae5932225c"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "durationS": 30
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+                "name": "181002113456-01-golden-gate-bridge-restricted-2"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+                "name": "Drogon Character Sheet"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/23927e86-7ba9-4fac-9344-5f638a7a6afa.jpg",
+                "name": "Golden_Gate_Bridge_as_seen_from_Battery_East 5"
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d5260e25-4ac8-49c4-bc1d-26c86a0a516b.png",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/1b991781-d3e4-4e3d-83b2-10202af416e5.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/lastframe/f197a088-f504-4fcf-88bf-3d4c5e7f0da6.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "89dabd24-bf0b-4835-81c6-4866fd42712f",
+          "node_id": "b9c15aa4-0453-445a-8345-d0ee0e29e667",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-65b309ae5932225c"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "type": "image-ref",
+      "file_id": "25088606-1df6-46fe-aea3-8172d0a08d80",
+      "parent_id": "fd4c2c86-79de-48cd-ae78-c5c449099fc2",
+      "x": 46,
+      "y": 69,
+      "w": null,
+      "h": null,
+      "title": "Drogon Character Sheet",
+      "best_take": 0,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-b68b226b84b033b1"
+        },
+        "modelId": "gpt-image-2",
+        "quality": "medium"
+      },
+      "takes": [
+        {
+          "id": "93196d5e-0064-4b7c-9397-2417d997de27",
+          "node_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+          "position": 0,
+          "job_id": null,
+          "file_id": "25088606-1df6-46fe-aea3-8172d0a08d80",
+          "media_take_id": "854bd122-8a2c-49ef-99e5-b0ac7d9b7233",
+          "resolvedTakeId": "854bd122-8a2c-49ef-99e5-b0ac7d9b7233",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-b68b226b84b033b1"
+            },
+            "modelId": "gpt-image-2",
+            "attachments": [],
+            "imageSettings": {
+              "quality": "medium"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/4dbbaf47-03ec-41a0-b90f-f2f810fa7533.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "type": "image-ref",
+      "file_id": "ab2fd009-0fa7-4429-a409-53a70231e145",
+      "parent_id": "fd4c2c86-79de-48cd-ae78-c5c449099fc2",
+      "x": 46,
+      "y": 246,
+      "w": null,
+      "h": null,
+      "title": "Golden_Gate_Bridge_as_seen_from_Battery_East",
+      "best_take": 0,
+      "data": {
+        "source": "upload"
+      },
+      "takes": [
+        {
+          "id": "886e6aa1-3a09-48e1-8a08-9bed193796d4",
+          "node_id": "5b554648-39d1-4265-bfad-b55201863b55",
+          "position": 0,
+          "job_id": null,
+          "file_id": "ab2fd009-0fa7-4429-a409-53a70231e145",
+          "media_take_id": "2f12ef4a-4e16-4e0a-87f8-be0a700a1c1e",
+          "resolvedTakeId": "2f12ef4a-4e16-4e0a-87f8-be0a700a1c1e",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+          "duration_s": null,
+          "snapshot": {
+            "source": "upload"
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/d3303deb-0f15-481e-9f34-743dece4b126.jpg",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "5074f731-4463-4f61-b646-20e738e6eac6",
+      "type": "image-ref",
+      "file_id": "0d09d158-9b85-4640-9770-02a8339e8bdb",
+      "parent_id": "fd4c2c86-79de-48cd-ae78-c5c449099fc2",
+      "x": 312,
+      "y": 252,
+      "w": null,
+      "h": null,
+      "title": "181002113456-01-golden-gate-bridge-restricted-2",
+      "best_take": 0,
+      "data": {
+        "source": "upload"
+      },
+      "takes": [
+        {
+          "id": "86a614cb-c511-40ac-bbd5-dff46eed918a",
+          "node_id": "5074f731-4463-4f61-b646-20e738e6eac6",
+          "position": 0,
+          "job_id": null,
+          "file_id": "0d09d158-9b85-4640-9770-02a8339e8bdb",
+          "media_take_id": "a28649cd-9dd3-40a8-b914-20c8840671b2",
+          "resolvedTakeId": "a28649cd-9dd3-40a8-b914-20c8840671b2",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+          "duration_s": null,
+          "snapshot": {
+            "source": "upload"
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/b4a90fea-f53a-45cf-8947-9b70a5fccbd8/tpl/141523f7-4a41-464f-bd00-45ebed0e8233.jpg",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "12f0ab15-a146-43c6-bc11-4060cd61bbeb",
+      "position": 1,
+      "source_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "target_id": "0bbf2796-f35e-47c2-ba53-0460c750adfd"
+    },
+    {
+      "id": "5a2eb67b-36dd-4cb8-9faa-614240b56577",
+      "position": 2,
+      "source_id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "target_id": "0bbf2796-f35e-47c2-ba53-0460c750adfd"
+    },
+    {
+      "id": "660c27d0-dbea-4ace-bf90-9fc744ae1422",
+      "position": 3,
+      "source_id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+      "target_id": "0bbf2796-f35e-47c2-ba53-0460c750adfd"
+    },
+    {
+      "id": "f68cb06b-702f-457b-8b15-8f2e74e26ed7",
+      "position": 4,
+      "source_id": "5074f731-4463-4f61-b646-20e738e6eac6",
+      "target_id": "0bbf2796-f35e-47c2-ba53-0460c750adfd"
+    },
+    {
+      "id": "97fc7ad3-7bcc-43cc-8329-ceaf93c92406",
+      "position": 1,
+      "source_id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+      "target_id": "1d9956b0-9161-4efd-a3f4-813776272676"
+    },
+    {
+      "id": "a44c4aeb-e271-45e4-85ab-12d0a561edb6",
+      "position": 2,
+      "source_id": "5074f731-4463-4f61-b646-20e738e6eac6",
+      "target_id": "1d9956b0-9161-4efd-a3f4-813776272676"
+    },
+    {
+      "id": "ba24e6df-9d72-4f69-ac7a-cea5f1cea8cd",
+      "position": 3,
+      "source_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "target_id": "1d9956b0-9161-4efd-a3f4-813776272676"
+    },
+    {
+      "id": "c1ab442b-3783-4bd6-8d98-9a77f9636b3e",
+      "position": 4,
+      "source_id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "target_id": "1d9956b0-9161-4efd-a3f4-813776272676"
+    },
+    {
+      "id": "115b7304-2781-4975-b552-7db3aa31407d",
+      "position": 1,
+      "source_id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+      "target_id": "600d9c75-1f96-48f7-a4a3-0c367447245f"
+    },
+    {
+      "id": "2828d1b3-194e-4f33-884a-96aa7f11d76f",
+      "position": 2,
+      "source_id": "5074f731-4463-4f61-b646-20e738e6eac6",
+      "target_id": "600d9c75-1f96-48f7-a4a3-0c367447245f"
+    },
+    {
+      "id": "84036d3e-40d3-4557-a8e1-3367a4c3229c",
+      "position": 3,
+      "source_id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "target_id": "600d9c75-1f96-48f7-a4a3-0c367447245f"
+    },
+    {
+      "id": "eaf5661e-8615-49d6-9c6a-6d8cfccb9000",
+      "position": 4,
+      "source_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "target_id": "600d9c75-1f96-48f7-a4a3-0c367447245f"
+    },
+    {
+      "id": "bdc67a07-fbd8-4e42-a4da-131e6bf204fd",
+      "position": 1,
+      "source_id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "target_id": "65615b73-410e-4797-8e56-3bb52268928b"
+    },
+    {
+      "id": "ea272b25-8a77-4be2-9099-814a0bbf2bbb",
+      "position": 2,
+      "source_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "target_id": "65615b73-410e-4797-8e56-3bb52268928b"
+    },
+    {
+      "id": "4964a097-8330-4d93-91cb-81852246b35b",
+      "position": 1,
+      "source_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "target_id": "65dc7dcd-af87-4188-936f-ce72d39a9c25"
+    },
+    {
+      "id": "93afe028-5145-4575-a7d2-f9a3818d57a8",
+      "position": 2,
+      "source_id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+      "target_id": "65dc7dcd-af87-4188-936f-ce72d39a9c25"
+    },
+    {
+      "id": "aa69a6c3-3695-46ea-a42a-dd4850d99f6e",
+      "position": 3,
+      "source_id": "5074f731-4463-4f61-b646-20e738e6eac6",
+      "target_id": "65dc7dcd-af87-4188-936f-ce72d39a9c25"
+    },
+    {
+      "id": "b0168c77-0f70-44eb-b341-3952f570298d",
+      "position": 4,
+      "source_id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "target_id": "65dc7dcd-af87-4188-936f-ce72d39a9c25"
+    },
+    {
+      "id": "4d3e8f21-26f2-47ab-9c94-6209bbd707bf",
+      "position": 1,
+      "source_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "target_id": "9b7ec5cb-4135-453e-8e27-0bc7cf7e98f7"
+    },
+    {
+      "id": "664e4a11-d39f-4a2f-b098-d5569e36d072",
+      "position": 2,
+      "source_id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "target_id": "9b7ec5cb-4135-453e-8e27-0bc7cf7e98f7"
+    },
+    {
+      "id": "7c3247ac-1db8-40ae-96b4-ccae1ee2641a",
+      "position": 3,
+      "source_id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+      "target_id": "9b7ec5cb-4135-453e-8e27-0bc7cf7e98f7"
+    },
+    {
+      "id": "c93a0836-8229-496a-bd7f-62d2fac4a598",
+      "position": 4,
+      "source_id": "5074f731-4463-4f61-b646-20e738e6eac6",
+      "target_id": "9b7ec5cb-4135-453e-8e27-0bc7cf7e98f7"
+    },
+    {
+      "id": "3c27a1ea-ba3e-4d2b-ad9f-0a99c28f936d",
+      "position": 1,
+      "source_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "target_id": "b9c15aa4-0453-445a-8345-d0ee0e29e667"
+    },
+    {
+      "id": "5ac27a81-490a-4383-b107-5a0fcdcc3c07",
+      "position": 2,
+      "source_id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "target_id": "b9c15aa4-0453-445a-8345-d0ee0e29e667"
+    },
+    {
+      "id": "7ca69d2e-faa7-49ca-a90d-61a3884926d7",
+      "position": 3,
+      "source_id": "5074f731-4463-4f61-b646-20e738e6eac6",
+      "target_id": "b9c15aa4-0453-445a-8345-d0ee0e29e667"
+    },
+    {
+      "id": "92e7fe2c-77d9-40cc-b269-1328e5dcf59d",
+      "position": 4,
+      "source_id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+      "target_id": "b9c15aa4-0453-445a-8345-d0ee0e29e667"
+    },
+    {
+      "id": "110b3465-c8e3-4ee9-ba58-93ec8b1944ac",
+      "position": 1,
+      "source_id": "5b554648-39d1-4265-bfad-b55201863b55",
+      "target_id": "f999e724-c0de-4c05-a06f-8c8a3af7d74b"
+    },
+    {
+      "id": "2ca9c62d-c224-4878-986b-68ef8283cf36",
+      "position": 2,
+      "source_id": "e93d827d-d2e8-4224-bb1a-94668c8e8dcd",
+      "target_id": "f999e724-c0de-4c05-a06f-8c8a3af7d74b"
+    },
+    {
+      "id": "3ecf71dc-a27f-47cc-ac99-b9ca5b34d670",
+      "position": 3,
+      "source_id": "8df5edfa-b0ce-4d17-8290-50a3970d0ca4",
+      "target_id": "f999e724-c0de-4c05-a06f-8c8a3af7d74b"
+    },
+    {
+      "id": "c4791310-572b-431d-a49d-705d3ee63965",
+      "position": 4,
+      "source_id": "5074f731-4463-4f61-b646-20e738e6eac6",
+      "target_id": "f999e724-c0de-4c05-a06f-8c8a3af7d74b"
+    }
+  ],
+  "theater": null,
+  "promptGate": null
+}

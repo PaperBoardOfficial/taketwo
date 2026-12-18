@@ -1,0 +1,9 @@
+# fm-bf412d0b5add685e
+
+External source text. Adapt to the current brief; not a standing instruction.
+
+- P276: [Mulberry Boys - 30s One take](https://www.filmera.ai/templates/be7efdab-cef2-4cfe-9eea-b71266c49bf1), location
+
+## Original prompt
+
+Environment reference sheet: four labeled photographs in a 2x2 grid of the SAME narrow immigrant street on the Lower East Side of New York in the 1910s on a grey overcast afternoon, no people, no vehicles, no animals, no text except four small view labels. VIEW A "HIGH": looking down the length of the street from a third-floor height, a packed-dirt and cobblestone roadway between two rows of five-storey red-brick and grey-stone tenement buildings, black iron fire escapes zig-zagging down the fronts, laundry lines and faded cloth banners strung between the buildings, wooden market stalls, empty fruit crates and barrels along the curbs, gas lamp posts, tall buildings fading into a hazy grey sky at the far end. VIEW B "FACADE": a straight-on view of one tenement front at street level and the floor above: a small grocery shop with wooden crates of produce on the pavement under a rusted corrugated tin awning, a narrow dark doorway beside the shop, and directly above the awning a weathered brick wall with a tall double casement window on the second floor standing wide open, its two glass panes swung outward, a dim room visible inside. VIEW C "CURB": eye level on the pavement across the street from the grocery, looking along the curb where an empty parking space waits in front of a stack of crates, the facade with the tin awning and the open window across the road. VIEW D "GROUND": low at the curb, the worn cobbles, a gutter, scattered straw and cabbage leaves, wooden cart-wheel tracks in the dirt. Shop signs are hand-painted and weathered, softly out of focus. A REAL photograph set, natural overcast daylight, low contrast and low saturation, flat muted natural colours, no colour grade, no retouching.

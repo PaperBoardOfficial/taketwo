@@ -1,0 +1,222 @@
+{
+  "id": "2089310311396601892",
+  "date": "2026-08-17",
+  "profile_date": "2026-08-17T11:16:10.000Z",
+  "title": "Every IG creator filming this trend right now.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2089310311396601892",
+      "source": "https://x.com/abxxai/status/2089310311396601892",
+      "createdAt": "Mon Aug 17 11:16:10 +0000 2026",
+      "text": "Every IG creator filming this trend right now..\n\ni made it with MiniMax H3 in minutes\n\nworkflow below↓\n\n#MiniMaxH3 @Hailuo_AI https://t.co/5ETyUjqKmV",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/5ETyUjqKmV",
+        "expandedUrl": "https://x.com/abxxai/status/2089310311396601892/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2089310278278410240/img/LCvbFdYkKmisOD-7.jpg",
+        "displayUrl": "pic.x.com/5ETyUjqKmV",
+        "indices": [
+          126,
+          149
+        ],
+        "alt": null,
+        "width": 3778,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1171,
+        "aspectRatio": [
+          1889,
+          1080
+        ],
+        "durationMs": 12633,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310278278410240/vid/avc1/1258x720/rKmeXEjfvU5nPl2I.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310278278410240/vid/avc1/628x360/7rVOhvw33PDnBOrO.mp4?tag=14",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310278278410240/vid/avc1/472x270/x0lORTGXP-equtUh.mp4?tag=14",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2089310278278410240/pl/hoow6QGWo3Hg5Fwb.m3u8?tag=14&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "1e84c13479dc7d84632208c46b439da75543dc508580024a7cb88c587ff79a46"
+    },
+    {
+      "id": "2089310368980226080",
+      "source": "https://x.com/abxxai/status/2089310368980226080",
+      "createdAt": "Mon Aug 17 11:16:24 +0000 2026",
+      "text": "step 1: film the motion twice\n\nshot two clips on my phone\n\nfirst one 5s, second one 5s,\n\nno lighting, no setup, nothing fancy\n\nthese clips exist only to teach the AI the motion https://t.co/MHnX71rMy0",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/MHnX71rMy0",
+        "expandedUrl": "https://x.com/abxxai/status/2089310368980226080/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2089310324356976640/img/4lJTbSRLhPJDGEQt.jpg",
+        "displayUrl": "pic.x.com/MHnX71rMy0",
+        "indices": [
+          177,
+          200
+        ],
+        "alt": null,
+        "width": 3840,
+        "height": 2160,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 4433,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310324356976640/vid/avc1/1280x720/ue47InOdWc1vNhlu.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310324356976640/vid/avc1/640x360/tAA3teJrj3rP3Wsa.mp4?tag=14",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310324356976640/vid/avc1/480x270/pvtVZsy7gHAzgKQm.mp4?tag=14",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2089310324356976640/pl/5Qhcebi_oznNiq4t.m3u8?tag=14",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "600c5776c03b8921befbb8504821b3e28cb55c18876a1abb74114760f1a36346"
+    },
+    {
+      "id": "2089310391918883272",
+      "source": "https://x.com/abxxai/status/2089310391918883272",
+      "createdAt": "Mon Aug 17 11:16:29 +0000 2026",
+      "text": "step 2: the two style frames\n\ntook one screenshot from the footage\n\nfed it to GPT Image 2 Inside @Hailuo_AI and generated 2 versions of the same character\n\none blue, one red\n\nthese are what shows up inside the frame\n_____________________________________\n\nBLUE IMAGE PROMPT\n\nUse image 1 as the main identity and composition reference, and image 2 only as the style reference.\n\nTransform the woman from image 1 into the same bold blue cel-shaded comic/anime style as image 2.\n\nKeep her exact face, hairstyle, head angle, expression, body position, camera framing, and background layout from image 1.\n\nAdd a dark navy futuristic superhero suit with glowing electric-blue geometric circuit lines. Add a matching navy half-face mask covering the forehead, eyes, cheeks, and bridge of the nose while keeping the nose tip, mouth, lips, jaw, and lower face visible.\n\nMake the mask eyes large, sharp, angular, and bright white with a subtle blue glow.\n\nChange the lighting to dramatic deep blue ambient lighting with strong electric-blue rim light around the hair and shoulders.\n\nStyle: thick clean black outlines, high-contrast cel shading, dark navy and cobalt palette, subtle comic halftone shadows, crisp illustrated details, cinematic superhero comic artwork.\n\nDo not change her identity. No logos, no text, no existing superhero symbols.\n_____________________________________\n\nRED IMAGE PROMPT\n\nUse image 1 as the main identity and pose reference, and use image 2 only as the style reference.\n\nTransform the person in image 1 into a bold red comic/anime superhero version. Keep the same face shape, hairstyle, expression, head angle, body position, framing, and bedroom background from image 1.\n\nAdd a red and black futuristic suit with glowing red lines, plus a white full-face mask with sharp pink eye shapes and a white hood over the head. Make the eyes look more sharp, intense, and stylized. Change the lighting to dramatic red ambient light with strong red rim light around the hair and shoulders.\n\nStyle: clean black outlines, high-contrast cel shading, red and black color palette, crisp comic-book details, cinematic illustrated look.\n\nDo not change the person’s identity. No text, no logos, no existing superhero symbols.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HP64uYHa4AA6Nil.jpg",
+          "url": "https://t.co/9OiM4NJtF1",
+          "displayUrl": "pic.x.com/9OiM4NJtF1",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2089310391918883272/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 671,
+          "largeWidth": 1677,
+          "largeHeight": 938
+        },
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HP64unea4AEuSiM.jpg",
+          "url": "https://t.co/9OiM4NJtF1",
+          "displayUrl": "pic.x.com/9OiM4NJtF1",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2089310391918883272/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 675,
+          "largeWidth": 1672,
+          "largeHeight": 941
+        }
+      ],
+      "video": {},
+      "sha256": "0bbc5145efd3e93a96de5d7b0a92bd0852098d501da253b18d7aed3e24a2c1d2"
+    },
+    {
+      "id": "2089310424487604447",
+      "source": "https://x.com/abxxai/status/2089310424487604447",
+      "createdAt": "Mon Aug 17 11:16:37 +0000 2026",
+      "text": "step 3: two separate generations, not one\n\ntried doing the whole thing in one gen first\n\nresults were Bad\n\nso i split it\n\nrun 1: blue image + the 5s clip\nrun 2: red image + the 5s clip\n\nway cleaner. the model only has to solve one motion at a time\n\n________________________________\n\nBLUE VIDEO PROMPT\n\n@Image1 = subject and starting frame. @Video1 = motion reference only.\n@Image2 = panel content reference only.\n\nIDENTITY\nFace, hair, skin, wardrobe, background come from @Image1 only. Do not take\nappearance, clothing, or background from @Video1 or @Image2.\n\nCORNER-PIN RULE\nA flat rectangular panel is pinned at its four corners to four fingertips:\nthumbs hold the bottom corners, index fingers hold the top corners. Its\nsize, tilt, and rotation follow those four fingertips exactly, frame by\nframe, like a real sheet held taut. Never floats free, never lags, never\nextends past the fingertips.\n\nMOTION (follow @Video1 timing, 5 seconds)\n0:00-0:01 hands pinched closed below the chin, panel is a thin sliver.\n0:01-0:03 hands pull apart into an L-shaped framing grip, panel stretches\nwider in sync with the fingertips.\n0:03-0:04 hands rotate and tilt inward, panel skews and rotates with them.\n0:04-0:05 hands hold steady, panel fully open.\nOne continuous smooth motion, no jerk, no re-grip, fingers never separate.\n\nPANEL CONTENT\nInside the rectangle only, matching @Image2: bold cel-shaded anime comic\nstyle, electric blue rim lighting, dark navy palette, mask with glowing\ncyan circuit lines and angular white lens eye cutouts. Head and neck only,\ncropped at collar height, angle matched to the real face behind it. Thin\nbright rim highlight on all four panel edges.\n\nOUTSIDE THE RECTANGLE\nExactly as @Image1, real and unstylized, sharp clean panel edges.\n\nHEAD held still, eyes on lens, neutral expression.\nCAMERA locked static, no pan, tilt, zoom, or cuts.\nLIGHTING consistent throughout, no grade outside the panel.\n\n5 seconds, 24fps, 2K, @Image1 aspect ratio.\n\n____________________________\n\nRED VIDEO PROMPT\n\n@Image1 = subject and starting frame. @Video1 = motion reference only.\n@Image2 = panel content reference only.\n\nIDENTITY\nFace, hair, skin, wardrobe, background come from @Image1 only. Do not take\nappearance, clothing, or background from @Video1 or @Image2.\n\nCORNER-PIN RULE\nA flat rectangular panel is pinned at its four corners to four fingertips:\nthumbs hold the bottom corners, index fingers hold the top corners. Its\nsize, tilt, and rotation follow those four fingertips exactly, frame by\nframe, like a real sheet held taut. Never floats free, never lags, never\nextends past the fingertips.\n\nMOTION (follow @Video1 timing, 5 seconds)\n0:00-0:01 hands pinched closed below the chin, panel is a thin sliver.\n0:01-0:03 hands pull apart into an L-shaped framing grip, panel stretches\nwider in sync with the fingertips.\n0:03-0:04 hands rotate and tilt inward, panel skews and rotates with them.\n0:04-0:05 hands hold steady, panel fully open.\nOne continuous smooth motion, no jerk, no re-grip, fingers never separate.\n\nPANEL CONTENT\nInside the rectangle only, matching @Image2: bold cel-shaded anime comic\nstyle, electric red rim lighting, dark crimson palette, mask with glowing\nred circuit lines and angular white lens eye cutouts. Head and neck only,\ncropped at collar height, angle matched to the real face behind it. Thin\nbright rim highlight on all four panel edges.\n\nOUTSIDE THE RECTANGLE\nExactly as @Image1, real and unstylized, sharp clean panel edges.\n\nHEAD held still, eyes on lens, neutral expression.\nCAMERA locked static, no pan, tilt, zoom, or cuts.\nLIGHTING consistent throughout, no grade outside the panel.\n\n5 seconds, 24fps, 2K, @Image1 aspect ratio.",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/ZrWRthoa6A",
+        "expandedUrl": "https://x.com/abxxai/status/2089310424487604447/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2089310405416165376/img/r54_BIFWeG9COAa3.jpg",
+        "displayUrl": "pic.x.com/ZrWRthoa6A",
+        "indices": [
+          0,
+          0
+        ],
+        "alt": null,
+        "width": 2560,
+        "height": 1440,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 7291,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310405416165376/vid/avc1/1280x720/7ElT4zOl757WeTOI.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310405416165376/vid/avc1/640x360/QAdmHxZetohIMofN.mp4?tag=14",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2089310405416165376/vid/avc1/480x270/hGZBqFeee7YLSgJY.mp4?tag=14",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2089310405416165376/pl/KVwUcQrrA79vn2yY.m3u8?tag=14",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "2cd71ae8f0e5121f2c2fdfc221c5b4247da9d6043ea45c204572423ef9f7740a"
+    },
+    {
+      "id": "2089310436672090275",
+      "source": "https://x.com/abxxai/status/2089310436672090275",
+      "createdAt": "Mon Aug 17 11:16:40 +0000 2026",
+      "text": "step 4: stitch and finish\n\njoined the two clips, added a few basic effects on the cut and a track over it\n\nmaybe 5 minutes of editing\n\nthat's the whole build",
+      "photos": [],
+      "video": {},
+      "sha256": "48c583c4251c66fae8f60024bf509b51853c86591b5356abf2ed0be6648947b9"
+    },
+    {
+      "id": "2089310448323797004",
+      "source": "https://x.com/abxxai/status/2089310448323797004",
+      "createdAt": "Mon Aug 17 11:16:43 +0000 2026",
+      "text": "I hope you've found this thread helpful.\n\nFollow me @abxxai for more.\n\nLike &amp; Repost the post to help others:",
+      "photos": [],
+      "video": {},
+      "sha256": "729ce9c26a7f0b6da88154c3949f6125c148c7f83dfa81905d8526da8d3b4899"
+    }
+  ],
+  "raw_sha256": "4dafc76fde3f2e26154ac41148080d067e272bef2af2d093f88dff1e23f46b7f"
+}

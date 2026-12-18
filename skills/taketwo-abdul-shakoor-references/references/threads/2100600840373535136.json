@@ -1,0 +1,152 @@
+{
+  "id": "2100600840373535136",
+  "date": "2026-09-17",
+  "profile_date": "2026-09-17T15:00:42.000Z",
+  "title": "no one teaches you how to make a fashion campaign film like this by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2100600840373535136",
+      "source": "https://x.com/abxxai/status/2100600840373535136",
+      "createdAt": "Thu Sep 17 15:00:42 +0000 2026",
+      "text": "no one teaches you how to make a fashion campaign film like this\n\nso here it is, the full workflow, every prompt, free below 👇 https://t.co/UFu1VETXmy",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/UFu1VETXmy",
+        "expandedUrl": "https://x.com/abxxai/status/2100600840373535136/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2100600776494379009/img/oY0KYxY4iuBgU6Tj.jpg",
+        "displayUrl": "pic.x.com/UFu1VETXmy",
+        "indices": [
+          127,
+          150
+        ],
+        "alt": null,
+        "width": 1920,
+        "height": 1080,
+        "largeWidth": 1920,
+        "largeHeight": 1080,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 24050,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100600776494379009/vid/avc1/1920x1080/aM1WfLlZp1fESR2s.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100600776494379009/vid/avc1/1280x720/BNp9DOISdkIyIeTM.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100600776494379009/vid/avc1/640x360/Lp5DXXTnkpkBSZ_P.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2100600776494379009/vid/avc1/480x270/UN0e2_unBmgBvJVs.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2100600776494379009/pl/PUWeQbzJjzpIbjMT.m3u8?tag=16&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "509f2f222b46b5491f1883e9ed4f4f758b65728150e2d8fa229a9f58ea1a1c67"
+    },
+    {
+      "id": "2100600860007129211",
+      "source": "https://x.com/abxxai/status/2100600860007129211",
+      "createdAt": "Thu Sep 17 15:00:46 +0000 2026",
+      "text": "1/ the woman character sheet\n\nmade with GPT Image 2.5\n\nupload one clear photo of the face you want to lock, then run this prompt on it:\n\nPrompt:\nCreate a photorealistic character reference sheet based on the woman in the image. Preserve her exact facial identity, structure, proportions and features.\n\nIdentity & realism:\nPreserve her exact face shape, eyes, nose, lips, brows and hairline from the image\nFair-to-tanned skin with visible pores, faint freckles across the nose and cheeks, a natural sheen on the forehead and cheekbones, slight redness, tiny natural imperfections, no over-smoothing\nLight brown hair with sun-bleached blonde tones, worn under the headscarf with loose strands escaping at the temples\nReal skin, real hair, no stylization, no CGI look, no illustration\n\nPose & styling:\nRelaxed neutral standing pose, arms loose at her sides\nFully dressed at all times: cream and red floral print silk headscarf tied under the chin with a long red tail hanging at the side; tortoiseshell cat-eye sunglasses; a fitted cream boat-neck short-sleeve top; high-waisted red cotton capri trousers; cream leather flat slingback shoes; small gold stud earrings; no other jewelry\nExpression calm and neutral, sunglasses ON in the full body panels, sunglasses LOWERED on the nose in the beauty close-up panel\n\nLook (same in every panel):\nWarm faded 1960s Kodachrome film photograph, low contrast with lifted blacks, soft halation on highlights, fine film grain, gentle softness at the frame corners\n\nBackground: plain warm cream paper backdrop, flat and even, no environment, one soft directional shadow behind her\n\nLayout:\nTitle at the top: \"LENA RIVIERA — WARDROBE SHEET\"\nTop row, evenly spaced: Full Body Front, Full Body Side, Full Body Back\nBottom row, evenly spaced: Front Face Close-up, Three-Quarter Face Close-up, Left Profile Close-up, Beauty Close-up with sunglasses lowered, Headscarf Detail, Hand and Sleeve Detail\n\nDesign details:\nEach frame enclosed in thin clean borders of consistent thickness\nAbove each frame a centered readable serif label naming the view\nLabels never overlap the images\n\nFinal quality: ultra-detailed real film photography, identical face, hair and outfit in every panel, consistent light and color across all panels, clean symmetrical professional layout, no distortion",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSbVWXEbQAAbUxn.jpg",
+          "url": "https://t.co/hjFHlQG97f",
+          "displayUrl": "pic.x.com/hjFHlQG97f",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2100600860007129211/photo/1",
+          "alt": null,
+          "width": 800,
+          "height": 1200,
+          "largeWidth": 1024,
+          "largeHeight": 1536
+        }
+      ],
+      "video": {},
+      "sha256": "8176c27d5b84cb5bcb1ed4fd342f36df1004cec38c63596141fc7caff2f905a1"
+    },
+    {
+      "id": "2100600875853205943",
+      "source": "https://x.com/abxxai/status/2100600875853205943",
+      "createdAt": "Thu Sep 17 15:00:50 +0000 2026",
+      "text": "2/ the start frame\n\nthis is the part everyone skips and it's the reason their scenes drift.\nPrompt:\n\nPhotorealistic 1960s fashion editorial photograph of the woman in the reference image. Preserve her exact face, eyes, nose, lips, brows and hairline. Same wardrobe exactly: cream and red floral silk headscarf tied under the chin with the red tail hanging, tortoiseshell cat-eye sunglasses, fitted cream boat-neck short-sleeve top, high-waisted red capri trousers.\n\nWide full-body shot from a low three-quarter angle, camera about 4 metres away at waist height. She sits on the door of the pastel mint 1960s open-top convertible, one leg extended, one hand resting on the door, head turned toward the lens, chin slightly down, unsmiling. The low stone wall, the Mediterranean sea, the green headland, terracotta villas and umbrella pines fill the background.\n\nLight: hard late-afternoon sun from camera left, warm and directional, crisp shadow edges on the car body and her legs, natural fill bouncing off the pale road and the mint paint, no artificial fill light.\n\nSkin is never smooth: visible pores, faint freckles, fine peach fuzz on the cheek edge, natural sheen on the forehead and cheekbone, tiny imperfections, individual brow hairs, no retouching, no beauty filter.\n\nLook: warm faded 1960s Kodachrome, slightly overexposed sky, low contrast with lifted blacks, soft halation on highlights, fine film grain, gentle softness at the frame corners, aged print border with edge wear.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSbVXV4bQAABk1M.jpg",
+          "url": "https://t.co/owucQX9HEn",
+          "displayUrl": "pic.x.com/owucQX9HEn",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2100600875853205943/photo/1",
+          "alt": null,
+          "width": 960,
+          "height": 1200,
+          "largeWidth": 980,
+          "largeHeight": 1225
+        }
+      ],
+      "video": {},
+      "sha256": "3022aa48d6fbaebf0d863f9341554c7dd665d60e5e165dcc28f72edff2fd6c2d"
+    },
+    {
+      "id": "2100600892898865437",
+      "source": "https://x.com/abxxai/status/2100600892898865437",
+      "createdAt": "Thu Sep 17 15:00:54 +0000 2026",
+      "text": "3/ Location Sheet\n\nPrompt:\nCreate a photorealistic environment reference sheet of the location in the image, with no people anywhere in any panel.\n\nLocation: a narrow coastal cliff road on the Italian Riviera, a late summer afternoon in 1967. A pastel mint green 1960s open-top convertible parked at the edge, a low weathered stone wall, the glittering Mediterranean below, a green rocky headland, terracotta and ochre villas with a small domed church stacked up the hillside, umbrella pines and cypress trees, small white boats far out on the water.\n\nLighting lock, identical in every panel: hard late-afternoon sun from the left, warm and directional, crisp shadow edges, a slightly overexposed pale sky, warm bounce light off the pale road surface.\n\nPanels:\nTop, full width: Wide Establishing. The road, the parked mint convertible seen in three-quarter, the stone wall, the sea and the villas on the hillside.\nBottom left: The Car. The convertible close, showing the mint paintwork, chrome trim, the round side mirror, the thin black steering wheel, the cream-faced dashboard gauges and the empty cream leather seats.\nBottom right: The Wall and View. The low weathered stone wall in the foreground with the sea, the boats and the headland beyond.\n\nLook, same in every panel: warm faded 1960s Kodachrome film photograph, low contrast with lifted blacks, soft halation on highlights, fine film grain, gentle softness at the frame corners.\n\nLayout: title at the top \"RIVIERA CLIFF ROAD — LOCATION PLATE\". Each panel in thin clean borders with a centered readable serif label above it. Labels never overlap the images.\n\nFinal quality: ultra-detailed real film photography, the same place, same car and same light in every panel, no people, no distortion.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HSbVYRbbIAAjHic.jpg",
+          "url": "https://t.co/tehZWoemJz",
+          "displayUrl": "pic.x.com/tehZWoemJz",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2100600892898865437/photo/1",
+          "alt": null,
+          "width": 800,
+          "height": 1200,
+          "largeWidth": 1024,
+          "largeHeight": 1536
+        }
+      ],
+      "video": {},
+      "sha256": "65f21ec12feedb258f6c74d5e20513f87729b4dad9bfb73e62853b49b32fe779"
+    },
+    {
+      "id": "2100600907084005823",
+      "source": "https://x.com/abxxai/status/2100600907084005823",
+      "createdAt": "Thu Sep 17 15:00:58 +0000 2026",
+      "text": "4/ Seedance 2.5 prompt:\n\n=== REFERENCE MAP ===\n[COVER FRAME] → the reference photograph: the woman in the cream and red floral headscarf and tortoiseshell cat-eye sunglasses, cream boat-neck top and red capri trousers, seated on the door of the pastel mint 1960s convertible, one hand lowering her sunglasses, the low stone wall, the glittering sea, the green headland, terracotta villas and umbrella pines behind. This is the master for her face, her wardrobe, the light and the film look of every shot in the film.\n@[lena] → wardrobe sheet. Her face, hair and the full outfit from every angle. Where the sheet and the cover frame differ on her face, the cover frame wins.\n@[road] → location plate. The cliff road, the mint convertible, the stone wall, the sea, the hillside villas. Every shot happens inside this one location.\n\n=== FILM FORMAT ===\nA 24 second 1960s fashion cover film, 1080p, shot on 35mm. SIX shots, each about 4 seconds, joined by clean straight cuts on the music. This is edited coverage of a single real photo shoot: one model, one look, one location, one afternoon.\nOne character only. No second person, no crew, no photographer in frame, no camera or equipment visible anywhere.\n\n=== LOOK LOCK, IDENTICAL IN ALL SIX SHOTS ===\nWarm faded 1960s Kodachrome, low contrast with lifted blacks, a slightly overexposed pale sky, soft halation on highlights, fine even film grain, gentle softness at the frame corners, subtle gate weave.\nLight never changes: hard late-afternoon sun from camera left, warm and directional, crisp shadow edges, warm bounce off the pale road lifting the shadow side of her face. No lamps, no fill cards, no lighting changes, no grade shifts between shots.\nSKIN IS THE SUBJECT. In every shot: visible pores, faint freckles across the nose and cheeks, fine peach fuzz along the jaw and cheek edge, natural sheen on the forehead and cheekbones, tiny imperfections, individual lashes and brow hairs, flyaway hairs lit from behind. No smoothing, no beauty filter, no waxy or plastic skin, no retouching.\nWARDROBE LOCK, never changes: cream and red floral silk headscarf tied under the chin with the red tail hanging, tortoiseshell cat-eye sunglasses, fitted cream boat-neck top, high-waisted red capri trousers, cream flat slingbacks, small gold studs.\nCAMERA FEEL: every shot is handheld by a working stills photographer moving around his subject. Gentle continuous sway, small unhurried corrections, horizon 1 to 3 degrees off. Never jittery, never locked off, never gimbal-smooth. One single slow move per shot with a soft ease in and ease out, nothing more.\n\n=== SHOT 1, 0.0 to 4.0s, WIDE ESTABLISHING ===\nFrame 0.0 is [COVER FRAME]. Full body, low three-quarter angle from about 4 metres at waist height. She sits on the car door exactly as in the cover frame, then lowers her hand from the sunglasses to rest on the mint paintwork, settles her shoulders and turns her chin a fraction toward the lens. Sea wind moves the red scarf tail and loose strands at her temple.\nCAMERA: slow push in from 4 metres to about 3 metres, easing in and out.\n\n=== SHOT 2, 4.0 to 8.0s, LOW HERO ANGLE ===\nCUT. Low angle from near the road surface, about 2 metres away. She is now standing beside the open driver's door, one hand on the top of the door frame, weight settling onto one hip, chin lifting slowly as she looks off past the lens toward the sea. Pale sky and the tops of the umbrella pines fill the upper frame, sun flaring softly off the chrome trim below.\nCAMERA: slow rise from low to just under eye level as her chin lifts, the two moves finishing together.\n\n=== SHOT 3, 8.0 to 12.0s, PROFILE IN THE WIND ===\nCUT. Clean side profile at eye level, about 2 metres away. She stands at the low stone wall looking out to sea, spine straight, one hand on the wall. Her sunglasses are now pushed up into the scarf above her forehead and her eyes are bare. The wind lifts the scarf tail and the fine hairs at her temple sideways. She blinks once, slowly. The sun rakes across the bridge of her nose, her lashes and the edge of the scarf. The glittering sea and a distant white boat sit soft behind her.\nCAMERA: almost still, only the natural handheld sway and a very slight drift closer.\n\n=== SHOT 4, 12.0 to 16.0s, DETAIL, HAND AND CHROME ===\nCUT. Tight detail about 60 cm away. She is back at the car, her hand and forearm resting on the thin black steering wheel, fingers relaxed, short natural nails, the chrome dash trim and the round cream-faced gauges beside her hand, the red scarf tail falling through the top of the frame, the sea blurred far beyond the windscreen. Her fingers move once, tapping the wheel lightly. Her face is out of frame or only a soft edge at the top.\nCAMERA: slow drift along the chrome from the gauges to her hand, a bright specular streak travelling with it.\n\n=== SHOT 5, 16.0 to 20.0s, WALK AND LOOK BACK ===\nCUT. Three-quarter rear at eye level, about 3 metres away. She walks away from the lens along the cliff road toward the parked car, the tied scarf and the red tail reading clearly on her back, her sunglasses now held down at her side in one hand. At about 18.5s she turns her head back over her left shoulder into the lens, calm and unsmiling, and holds it. Her long shadow runs across the pale road, the sea and the villas ahead of her.\nCAMERA: slow follow at walking pace, drifting a little closer as she turns.\n\n=== SHOT 6, 20.0 to 24.0s, BEAUTY CLOSE-UP ===\nCUT. Head and shoulders at eye level, about 80 cm away, her face filling most of the frame. The sunglasses are back on. She slowly lowers them down the bridge of her nose with two fingertips, exactly the gesture from the cover frame, and looks directly over the top of them into the lens. One clean bright side light across one cheekbone, a soft warm shadow down the other side, a small catch-light in each eye. Every pore, freckle and fine hair readable. She holds it. The final frame is a still hold on her eyes as the film ends.\nCAMERA: extremely slow push in through the whole shot, coming to rest at the end.\n\n=== HARD RULES ===\nExactly 24 seconds. Exactly six shots. Straight cuts only, on the beat, at 4.0, 8.0, 12.0, 16.0 and 20.0 seconds.\nNO dissolves, fades, wipes, whips, flash frames, speed ramps, slow motion, freeze frames, digital zoom, split screens, filters, light leaks, text, captions, logos or watermarks.\nThe same woman, the same face and the same outfit in all six shots. No wardrobe change, no hair change, no makeup change.\nHer sunglasses state is exactly: on in shot 1 and 2, pushed up into the scarf in shot 3, out of frame in shot 4, in her hand in shot 5, on and then lowered in shot 6. Never any other state.\nOne move per shot only. The camera never combines a push with a pan or a rise.\nThe location matches @[road] in every shot. The camera never leaves this cliff road and the car is never moved or driven.\nHer poses are natural model poses with a visible beginning, middle and end. She settles into each one at human speed. Nothing snaps, jerks, teleports or holds unnaturally still. She is never frozen and never contorted.\nNo dialogue. She never speaks and her mouth stays closed and relaxed.\nNo other people, no crew, no photographer, no reflections of a camera in the chrome, the mirror or her sunglasses.\nThe light and the grade in the last frame are identical to the first.\n\n=== AUDIO ===\nOne continuous original instrumental for the whole 24 seconds: a soft, warm 1960s Riviera bossa nova. Nylon string guitar, brushed drums, a light upright bass and a distant vibraphone, unhurried and gentle, no vocals, no lyrics, no drop, no build. It starts at 0.0s and plays evenly to the end.\nUnderneath it, quiet natural ambience: a light sea breeze, the sea far below, faint cicadas, the scarf fabric moving in the wind. No dialogue, no shutter sounds, no sound effects on any cut, no whooshes.\n\n=== OUTPUT ===\n24 seconds, 1080p, six shots, straight cuts, warm faded 1960s Kodachrome fashion film, one locked character, original instrumental score, no dialogue.",
+      "photos": [],
+      "video": {},
+      "sha256": "afcf52a2421433ea60161c3dd34c254cf462741d72d936e963e4fc0291b0ef80"
+    }
+  ],
+  "raw_sha256": "3ddfde92e06ece391e3a2e2004061cf58079023245eea6c98de07ebfa2847b01"
+}

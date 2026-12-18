@@ -1,0 +1,572 @@
+{
+  "template": {
+    "id": "f9aaef63-0eab-4087-853b-a92c4097162e",
+    "project_id": "3881766c-9102-4a53-aad7-6e324aa11de4",
+    "title": "Beneath the Iron Rain",
+    "description": "",
+    "categories": [
+      "trending"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/a8384194-1c50-48a0-900f-a8c7c6461176.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 220,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": null
+  },
+  "nodes": [
+    {
+      "id": "948ee22e-6043-4ef3-83a3-791b47292623",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 1053,
+      "y": -166,
+      "w": 480,
+      "h": 604,
+      "title": "01 — REFERENCES",
+      "best_take": 0,
+      "data": {
+        "collapsed": false
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "2c091c6b-9bfd-4b26-9052-24ba15b5a786",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 1689,
+      "y": -166,
+      "w": 520,
+      "h": 604,
+      "title": "02 — VIDEO · 25s ONER",
+      "best_take": 0,
+      "data": {
+        "color": "#7fc9a8",
+        "collapsed": false
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "20820c28-7540-40af-83cc-b072afb516f8",
+      "type": "image-ref",
+      "file_id": "c15c11da-f20d-4d4d-8de4-cef1ef94890f",
+      "parent_id": "948ee22e-6043-4ef3-83a3-791b47292623",
+      "x": 24.3880326382593,
+      "y": 74.5512239347235,
+      "w": null,
+      "h": null,
+      "title": "REF 01 — NIKOS · Hoplite",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-b9b15da4430fe2fa"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "e0a16cd3-a1ff-4e05-89ca-91257428431e",
+          "node_id": "20820c28-7540-40af-83cc-b072afb516f8",
+          "position": 0,
+          "job_id": null,
+          "file_id": "c15c11da-f20d-4d4d-8de4-cef1ef94890f",
+          "media_take_id": "523cb6fa-e708-49cf-a6c8-83667896ca31",
+          "resolvedTakeId": "523cb6fa-e708-49cf-a6c8-83667896ca31",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/a86e7edd-8da3-45cc-a34e-b5c65e3a7377.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-b9b15da4430fe2fa"
+            },
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/0df73c46-d30f-4b2e-ae1d-d6c5d20b501d.png",
+                "sourceNodeId": "041809ea-c234-4cc4-ba45-93df7ce21814",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/a86e7edd-8da3-45cc-a34e-b5c65e3a7377.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "a4f4f9d7-3376-44f2-abe6-9707e725cb64",
+      "type": "image-ref",
+      "file_id": "7367aeba-3e8a-45c5-a9fa-33d0b0fd5e62",
+      "parent_id": "948ee22e-6043-4ef3-83a3-791b47292623",
+      "x": 255.430643699003,
+      "y": 74.5512239347235,
+      "w": null,
+      "h": null,
+      "title": "REF 02 — Shield & Spear",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-904fe7f58001fe9d"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "object",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "91049078-4c7c-46b6-a7a9-3aa097c4dceb",
+          "node_id": "a4f4f9d7-3376-44f2-abe6-9707e725cb64",
+          "position": 0,
+          "job_id": null,
+          "file_id": "7367aeba-3e8a-45c5-a9fa-33d0b0fd5e62",
+          "media_take_id": "995cf4f7-9129-42f8-a051-700bb7a5e745",
+          "resolvedTakeId": "995cf4f7-9129-42f8-a051-700bb7a5e745",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/cf300b4b-fe5f-4ef8-a029-0aeb1abb7e1e.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-904fe7f58001fe9d"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/0df73c46-d30f-4b2e-ae1d-d6c5d20b501d.png",
+                "sourceNodeId": "041809ea-c234-4cc4-ba45-93df7ce21814",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/cf300b4b-fe5f-4ef8-a029-0aeb1abb7e1e.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "763f4402-7a51-4399-add6-ba567d87e633",
+      "type": "image-ref",
+      "file_id": "d88c780d-504e-496a-9cc4-e9a3be5ab761",
+      "parent_id": "948ee22e-6043-4ef3-83a3-791b47292623",
+      "x": 24.3880326382593,
+      "y": 313,
+      "w": null,
+      "h": null,
+      "title": "REF 03 — Distant Plain",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-97e9f245e948f5a8"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "56ef708c-1e0d-457b-940a-19b5d6fe1802",
+          "node_id": "763f4402-7a51-4399-add6-ba567d87e633",
+          "position": 0,
+          "job_id": null,
+          "file_id": "d88c780d-504e-496a-9cc4-e9a3be5ab761",
+          "media_take_id": "7b3e220f-8d3a-454e-bb46-445aded1d6e5",
+          "resolvedTakeId": "7b3e220f-8d3a-454e-bb46-445aded1d6e5",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/be0c8a07-ff21-412c-95b6-3c3672ca8a65.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-97e9f245e948f5a8"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/0df73c46-d30f-4b2e-ae1d-d6c5d20b501d.png",
+                "sourceNodeId": "041809ea-c234-4cc4-ba45-93df7ce21814",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/be0c8a07-ff21-412c-95b6-3c3672ca8a65.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "834a0eba-4f64-4c11-a2ec-07c43c89749f",
+      "type": "image-ref",
+      "file_id": "961b37de-1783-4b4d-a1f4-6f067cdb951d",
+      "parent_id": "948ee22e-6043-4ef3-83a3-791b47292623",
+      "x": 255.430643699003,
+      "y": 313,
+      "w": null,
+      "h": null,
+      "title": "REF 04 — Shield Roof Underside",
+      "best_take": 1,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "4:3",
+        "prompt": {
+          "prompt_ref": "fm-55415a9ee57536d0"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png"
+      },
+      "takes": [
+        {
+          "id": "574a6fa2-4448-4be1-9343-6fae5929134f",
+          "node_id": "834a0eba-4f64-4c11-a2ec-07c43c89749f",
+          "position": 0,
+          "job_id": null,
+          "file_id": "961b37de-1783-4b4d-a1f4-6f067cdb951d",
+          "media_take_id": "892a6a91-2fb8-4da0-b537-edc6688a1b07",
+          "resolvedTakeId": "892a6a91-2fb8-4da0-b537-edc6688a1b07",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/23dc1d32-b532-4dce-b104-6a264f289cf7.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-3209479912f79904"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/0df73c46-d30f-4b2e-ae1d-d6c5d20b501d.png",
+                "sourceNodeId": "041809ea-c234-4cc4-ba45-93df7ce21814",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/23dc1d32-b532-4dce-b104-6a264f289cf7.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "57a7b259-4493-4927-86d9-882e0c369952",
+          "node_id": "834a0eba-4f64-4c11-a2ec-07c43c89749f",
+          "position": 1,
+          "job_id": null,
+          "file_id": "961b37de-1783-4b4d-a1f4-6f067cdb951d",
+          "media_take_id": "1c4d1f02-cc08-451f-b049-467d70babb49",
+          "resolvedTakeId": "1c4d1f02-cc08-451f-b049-467d70babb49",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/3415b412-6980-41f2-a317-0458efd50f60.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-55415a9ee57536d0"
+            },
+            "credits": 7,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/0df73c46-d30f-4b2e-ae1d-d6c5d20b501d.png",
+                "sourceNodeId": "041809ea-c234-4cc4-ba45-93df7ce21814",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "4:3",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/3415b412-6980-41f2-a317-0458efd50f60.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "33ff7663-9bd3-4d78-b55d-d478795fce99",
+      "type": "video-gen",
+      "file_id": "7b93b624-cecd-4800-9ae1-66ca5c686f35",
+      "parent_id": "2c091c6b-9bfd-4b26-9052-24ba15b5a786",
+      "x": 110,
+      "y": 69.897552130553,
+      "w": null,
+      "h": null,
+      "title": "GEN 01 — The Arrow Storm · 25s Oner",
+      "best_take": 1,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "3:4",
+        "modelId": "seedance-2.5",
+        "folderId": null,
+        "durationS": 26,
+        "resolution": "480p",
+        "seedLocked": false,
+        "cameraFixed": false,
+        "generateAudio": true
+      },
+      "takes": [
+        {
+          "id": "13b31644-e624-4842-b6c7-975c1bc1f296",
+          "node_id": "33ff7663-9bd3-4d78-b55d-d478795fce99",
+          "position": 0,
+          "job_id": null,
+          "file_id": "7b93b624-cecd-4800-9ae1-66ca5c686f35",
+          "media_take_id": "2384f3d6-4209-4c65-940f-b32b1c780e08",
+          "resolvedTakeId": "2384f3d6-4209-4c65-940f-b32b1c780e08",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/26c677c8-3cc1-4c29-b4cb-f2bfcf7321d7.jpg",
+          "duration_s": 4,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-06ffff6edbf40293"
+            },
+            "credits": 88,
+            "modelId": "seedance-2.5",
+            "settings": {
+              "model": "bytedance/seedance-2.5",
+              "ratio": "3:4",
+              "durationS": 4,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/a86e7edd-8da3-45cc-a34e-b5c65e3a7377.png",
+                "sourceNodeId": "0949a90d-b7ea-47ee-9f29-56ce2b9ab967",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/cf300b4b-fe5f-4ef8-a029-0aeb1abb7e1e.png",
+                "sourceNodeId": "551c78aa-e98f-470d-9fb9-8f0c32dcb350",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/be0c8a07-ff21-412c-95b6-3c3672ca8a65.png",
+                "sourceNodeId": "4491f576-b35d-4253-a3df-81113dbb3490",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/23dc1d32-b532-4dce-b104-6a264f289cf7.png",
+                "sourceNodeId": "bb297b1d-5ef6-4ff5-a70c-0d761365e368",
+                "takePosition": 0
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/26c677c8-3cc1-4c29-b4cb-f2bfcf7321d7.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/0cb3cdd0-d7ba-4ef4-85d4-de023cc1d411.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/0e68119e-36ea-4151-9b16-97a3cad27ab4.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "4abe20d1-85ce-4901-beae-2d7852787a26",
+          "node_id": "33ff7663-9bd3-4d78-b55d-d478795fce99",
+          "position": 1,
+          "job_id": null,
+          "file_id": "7b93b624-cecd-4800-9ae1-66ca5c686f35",
+          "media_take_id": "e202ae15-ed90-41ac-b65e-617de9558e25",
+          "resolvedTakeId": "e202ae15-ed90-41ac-b65e-617de9558e25",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/68508323-fb3f-4b3a-b279-347cdaaa1053.jpg",
+          "duration_s": 26,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-b6f31bef827e33d5"
+            },
+            "credits": 563,
+            "modelId": "seedance-2.5",
+            "settings": {
+              "model": "bytedance/seedance-2.5",
+              "ratio": "3:4",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/a86e7edd-8da3-45cc-a34e-b5c65e3a7377.png",
+                "sourceNodeId": "0949a90d-b7ea-47ee-9f29-56ce2b9ab967",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/cf300b4b-fe5f-4ef8-a029-0aeb1abb7e1e.png",
+                "sourceNodeId": "551c78aa-e98f-470d-9fb9-8f0c32dcb350",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/be0c8a07-ff21-412c-95b6-3c3672ca8a65.png",
+                "sourceNodeId": "4491f576-b35d-4253-a3df-81113dbb3490",
+                "takePosition": 0
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/3415b412-6980-41f2-a317-0458efd50f60.png",
+                "sourceNodeId": "bb297b1d-5ef6-4ff5-a70c-0d761365e368",
+                "takePosition": 1
+              }
+            ]
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/68508323-fb3f-4b3a-b279-347cdaaa1053.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/d651b1a4-2b48-470a-8267-102a7ab9e659.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/3881766c-9102-4a53-aad7-6e324aa11de4/tpl/4da53352-d6f2-4635-a14e-a39df2dc682e.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "f6643ba3-ba60-409e-9933-384999106bab",
+          "node_id": "33ff7663-9bd3-4d78-b55d-d478795fce99",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-b6f31bef827e33d5"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "1cfa2643-0f52-4f48-8d45-5c6c4f179589",
+      "position": 1,
+      "source_id": "20820c28-7540-40af-83cc-b072afb516f8",
+      "target_id": "33ff7663-9bd3-4d78-b55d-d478795fce99"
+    },
+    {
+      "id": "4c1fbcac-9008-461b-8fd3-89f8a70fb462",
+      "position": 2,
+      "source_id": "a4f4f9d7-3376-44f2-abe6-9707e725cb64",
+      "target_id": "33ff7663-9bd3-4d78-b55d-d478795fce99"
+    },
+    {
+      "id": "b37d6f5a-38dd-4edc-874f-87c1be13282d",
+      "position": 3,
+      "source_id": "763f4402-7a51-4399-add6-ba567d87e633",
+      "target_id": "33ff7663-9bd3-4d78-b55d-d478795fce99"
+    },
+    {
+      "id": "f49adf34-f7ff-4466-b46b-aa2a20d1b27a",
+      "position": 4,
+      "source_id": "834a0eba-4f64-4c11-a2ec-07c43c89749f",
+      "target_id": "33ff7663-9bd3-4d78-b55d-d478795fce99"
+    }
+  ],
+  "theater": null,
+  "promptGate": null
+}

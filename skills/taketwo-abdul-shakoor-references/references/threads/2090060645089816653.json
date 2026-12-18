@@ -1,0 +1,86 @@
+{
+  "id": "2090060645089816653",
+  "date": "2026-08-19",
+  "profile_date": "2026-08-19T12:57:43.000Z",
+  "title": "AI agents are getting scary good.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2090060645089816653",
+      "source": "https://x.com/abxxai/status/2090060645089816653",
+      "createdAt": "Wed Aug 19 12:57:43 +0000 2026",
+      "text": "AI agents are getting scary good..\n\ni described a retro collage MV in one sentence and MiniMax Design shipped the whole thing\n\nthe crazy part is how.. workflow below 👇\n\n#MiniMaxH3 #MiniMaxDesign https://t.co/EXXqEF0ZmP",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/EXXqEF0ZmP",
+        "expandedUrl": "https://x.com/abxxai/status/2090060645089816653/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2090060619261358080/img/JEE5QVvxZtXx_RXt.jpg",
+        "displayUrl": "pic.x.com/EXXqEF0ZmP",
+        "indices": [
+          195,
+          218
+        ],
+        "alt": null,
+        "width": 2560,
+        "height": 1440,
+        "largeWidth": 2048,
+        "largeHeight": 1152,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 15083,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2090060619261358080/vid/avc1/1280x720/bGBvMI-yu1fn0slS.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2090060619261358080/vid/avc1/640x360/pSZ_PITinpXLv4o6.mp4?tag=14",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2090060619261358080/vid/avc1/480x270/FSdRyPGfcBEqAVkJ.mp4?tag=14",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2090060619261358080/pl/_Uum4_B2f68EUpan.m3u8?tag=14&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "d1978c070dbc95f506e2c308fe5cdd0a0ba39efbce23cb7d83cc98cf5d9157bb"
+    },
+    {
+      "id": "2090060664895418661",
+      "source": "https://x.com/abxxai/status/2090060664895418661",
+      "createdAt": "Wed Aug 19 12:57:48 +0000 2026",
+      "text": "old way:\n\nwrite the concept\nbuild a shot list\nlock the characters\nwrite a prompt per shot\ngenerate each one\nstitch it together\n\nnew way:\n\ntype what you want\nanswer two questions\ndone\n\nMiniMax Design picks the skill itself, breaks the task down, and ships the final file\n\nit's a commercial platform too.. local assets, private deployment, real APIs. not a toy\n\nmade with #MiniMaxH3 on #MiniMaxDesign",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HQFjGMgbsAAqWaX.jpg",
+          "url": "https://t.co/qf4c6jcqdu",
+          "displayUrl": "pic.x.com/qf4c6jcqdu",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2090060664895418661/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 777,
+          "largeWidth": 2048,
+          "largeHeight": 1326
+        }
+      ],
+      "video": {},
+      "sha256": "5972f22f25422934a873d218d0d4da0f0f8e633e5abb01bf139b9eb8c68ee72a"
+    }
+  ],
+  "raw_sha256": "7e366358b836ddafbc619b77605ec073875fb2a156d6a9d457c62adc4b3b1be2"
+}

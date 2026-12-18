@@ -1,0 +1,1023 @@
+{
+  "template": {
+    "id": "f62048b2-4da6-4ae7-9573-e502f24d8593",
+    "project_id": "4b09d1a5-7b54-4a83-bd82-52c6ad66980f",
+    "title": "Falling for Fall - Starbucks Ad",
+    "description": "",
+    "categories": [
+      "trending",
+      "ad"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/00597796-9730-47b1-bfbe-99c66c8a9125.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 2303,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": null
+  },
+  "nodes": [
+    {
+      "id": "5d2131b9-d6f2-4e32-8993-e3eb7431ac6f",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 0,
+      "y": 0,
+      "w": 528,
+      "h": 346,
+      "title": "01 · CHARACTERS",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "cd9a3a29-22a6-4600-9912-cd3847349434"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "651d4303-a4a2-4386-bf41-73d010e7cf96",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 0,
+      "y": 390,
+      "w": 528,
+      "h": 346,
+      "title": "02 · ENVIRONMENTS",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "5207cb1d-3285-4ab5-982f-1a2187fe3c7c"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "e8cdae15-41c0-4df6-bad3-3f35cd8454e9",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 0,
+      "y": 780,
+      "w": 528,
+      "h": 859,
+      "title": "03 · PROPS",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "10e476a2-bb37-4a3f-9c73-de440a7f34e9"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "af456722-81e8-43ca-bddc-a04a75284ad2",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 733.199007102383,
+      "y": 236.723354990903,
+      "w": 488,
+      "h": 421,
+      "title": "04 · VIDEO SEQUENCES",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "a3606ba0-35af-4600-9eed-ae1cd819ac8d"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "4356cdf0-9ff9-4e15-b2ec-d028dfa5f10d",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 733.199007102383,
+      "y": 703.723354990903,
+      "w": 488,
+      "h": 188,
+      "title": "05 · AUDIO",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "9dde086a-20cc-46bf-9fbc-c199578bdf58"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "f12e2e63-0d66-4f30-8906-9e57a801913c",
+      "type": "image-ref",
+      "file_id": "05671a5a-5d56-4177-a516-af760793f6f9",
+      "parent_id": "5d2131b9-d6f2-4e32-8993-e3eb7431ac6f",
+      "x": 108,
+      "y": 70,
+      "w": null,
+      "h": null,
+      "title": "01 · NORA",
+      "best_take": 2,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-1215b781f423b02d"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "character",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "926a2cbd-630b-4ca4-8036-a9d48ef97eec"
+      },
+      "takes": [
+        {
+          "id": "112c933b-f465-4a8d-a26b-bf33a331f657",
+          "node_id": "f12e2e63-0d66-4f30-8906-9e57a801913c",
+          "position": 0,
+          "job_id": null,
+          "file_id": "05671a5a-5d56-4177-a516-af760793f6f9",
+          "createdBy": null,
+          "media_take_id": "e8b2e230-66f6-42dd-a2c1-b4fc7e626ad5",
+          "resolvedTakeId": "e8b2e230-66f6-42dd-a2c1-b4fc7e626ad5",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/226a6771-a978-4ea9-9a69-d6199ff2dcb2.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-1215b781f423b02d"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/97fb8e39-5e6c-4e93-9dae-da6d3549aede.jpg",
+                "name": "00 · NORA FACE",
+                "sourceNodeId": "2315cca8-318a-42e1-98d8-a8953bdda465",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/226a6771-a978-4ea9-9a69-d6199ff2dcb2.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "47b1e254-885e-4668-b63a-93bbdeb14f04",
+          "node_id": "f12e2e63-0d66-4f30-8906-9e57a801913c",
+          "position": 1,
+          "job_id": null,
+          "file_id": "05671a5a-5d56-4177-a516-af760793f6f9",
+          "createdBy": null,
+          "media_take_id": "06ef712f-d50b-4dec-8045-276931f067c1",
+          "resolvedTakeId": "06ef712f-d50b-4dec-8045-276931f067c1",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/7519cf53-174c-423c-8502-93eb3ecae909.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-8ff17a65c108c9cc"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/97fb8e39-5e6c-4e93-9dae-da6d3549aede.jpg",
+                "name": "00 · NORA FACE",
+                "sourceNodeId": "2315cca8-318a-42e1-98d8-a8953bdda465",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/7519cf53-174c-423c-8502-93eb3ecae909.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "39b11c29-3aa4-49b2-b3a6-4388b8f4e6e2",
+          "node_id": "f12e2e63-0d66-4f30-8906-9e57a801913c",
+          "position": 2,
+          "job_id": null,
+          "file_id": "05671a5a-5d56-4177-a516-af760793f6f9",
+          "createdBy": null,
+          "media_take_id": "d4fb0ffa-1456-4e0d-a189-625fbc827b92",
+          "resolvedTakeId": "d4fb0ffa-1456-4e0d-a189-625fbc827b92",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/3f7d98cf-84b5-419d-ad7c-a8159ffced12.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-5749c641bcf851bc"
+            },
+            "credits": 5,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/97fb8e39-5e6c-4e93-9dae-da6d3549aede.jpg",
+                "name": "00 · NORA FACE",
+                "sourceNodeId": "2315cca8-318a-42e1-98d8-a8953bdda465",
+                "takePosition": 0
+              }
+            ],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/3f7d98cf-84b5-419d-ad7c-a8159ffced12.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "bd4c1ec5-cd81-4b3c-94ad-5eeceb338b70",
+      "type": "image-ref",
+      "file_id": "bb99fc7f-e4bf-47cc-b0da-51179cfeb53c",
+      "parent_id": "651d4303-a4a2-4386-bf41-73d010e7cf96",
+      "x": 108,
+      "y": 67.6275487295311,
+      "w": null,
+      "h": null,
+      "title": "02 · MANHATTAN",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-616a49dc5af37d22"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "43c340e4-29e1-4398-b7c0-ed8c085e2e07"
+      },
+      "takes": [
+        {
+          "id": "3b787b12-6961-40fb-8124-d00f5e1e91bb",
+          "node_id": "bd4c1ec5-cd81-4b3c-94ad-5eeceb338b70",
+          "position": 0,
+          "job_id": null,
+          "file_id": "bb99fc7f-e4bf-47cc-b0da-51179cfeb53c",
+          "createdBy": null,
+          "media_take_id": "72c165bb-2991-473b-b0aa-9bed2673ad18",
+          "resolvedTakeId": "72c165bb-2991-473b-b0aa-9bed2673ad18",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/da06cff6-af7a-4833-b330-e189d4db16c6.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-616a49dc5af37d22"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/da06cff6-af7a-4833-b330-e189d4db16c6.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "48ba90b0-9533-4b4a-af0f-97de437d023d",
+      "type": "video-gen",
+      "file_id": "d0ba2886-32d4-4f14-9260-967c840db7a4",
+      "parent_id": "af456722-81e8-43ca-bddc-a04a75284ad2",
+      "x": 140.5,
+      "y": 63,
+      "w": null,
+      "h": null,
+      "title": "GEN 1 · Falling for Fall · 12s",
+      "best_take": 1,
+      "created_by": null,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "3:4",
+        "prompt": {
+          "prompt_ref": "fm-1de5439be1891346"
+        },
+        "source": null,
+        "modelId": "seedance-2.5",
+        "folderId": null,
+        "durationS": 15,
+        "resolution": "1080p",
+        "cameraFixed": false,
+        "generateAudio": true,
+        "clonedFromNodeId": "8c97761a-b3da-489b-bbf4-7657dcaa7420"
+      },
+      "takes": [
+        {
+          "id": "deae4f8a-0d2f-4ed6-85a3-1c688e53a1bb",
+          "node_id": "48ba90b0-9533-4b4a-af0f-97de437d023d",
+          "position": 0,
+          "job_id": null,
+          "file_id": "d0ba2886-32d4-4f14-9260-967c840db7a4",
+          "createdBy": null,
+          "media_take_id": "432c9699-52a1-4199-bc1f-fc671f44780c",
+          "resolvedTakeId": "432c9699-52a1-4199-bc1f-fc671f44780c",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/a1027713-75b0-403f-bb78-cbddc8ec820b.jpg",
+          "duration_s": 15,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-1de5439be1891346"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "3:4",
+              "durationS": 15,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "uploaded": true,
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/3f7d98cf-84b5-419d-ad7c-a8159ffced12.png",
+                "kind": "image",
+                "sourceNodeId": "926a2cbd-630b-4ca4-8036-a9d48ef97eec"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/da06cff6-af7a-4833-b330-e189d4db16c6.png",
+                "kind": "image",
+                "sourceNodeId": "43c340e4-29e1-4398-b7c0-ed8c085e2e07"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/d93444a9-9904-4b84-a5f5-31240d1eca12.png",
+                "kind": "image",
+                "sourceNodeId": "9ce23066-3b56-4281-a8b4-b4c41c0850dc"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/0801b5b2-09ea-4ffe-a40f-8ff3d14e8cad.png",
+                "kind": "image",
+                "sourceNodeId": "09a3af55-f152-4ec3-9951-6a8f37edd6b7"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/4645e768-6f90-414b-a10b-b85c9b89d467.png",
+                "kind": "image",
+                "sourceNodeId": "ac26f38f-d990-44e6-967f-d5e4a34d2e02"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-1de5439be1891346"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/a1027713-75b0-403f-bb78-cbddc8ec820b.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/6592a3a8-789d-4ffe-aa37-00ec74fa339a.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/37130290-0572-4bc2-a6cd-db7158641f22.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "81d7f232-3134-47e5-8f34-623bb6517172",
+          "node_id": "48ba90b0-9533-4b4a-af0f-97de437d023d",
+          "position": 1,
+          "job_id": null,
+          "file_id": "d0ba2886-32d4-4f14-9260-967c840db7a4",
+          "createdBy": null,
+          "media_take_id": "5a4f1258-8649-4b7d-a858-3b6c811bd180",
+          "resolvedTakeId": "5a4f1258-8649-4b7d-a858-3b6c811bd180",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/9c3995f9-b898-4753-91e5-55bbc979832c.jpg",
+          "duration_s": 15,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-1de5439be1891346"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "3:4",
+              "durationS": 15,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "uploaded": true,
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/3f7d98cf-84b5-419d-ad7c-a8159ffced12.png",
+                "kind": "image",
+                "sourceNodeId": "926a2cbd-630b-4ca4-8036-a9d48ef97eec"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/da06cff6-af7a-4833-b330-e189d4db16c6.png",
+                "kind": "image",
+                "sourceNodeId": "43c340e4-29e1-4398-b7c0-ed8c085e2e07"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/d93444a9-9904-4b84-a5f5-31240d1eca12.png",
+                "kind": "image",
+                "sourceNodeId": "9ce23066-3b56-4281-a8b4-b4c41c0850dc"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/0801b5b2-09ea-4ffe-a40f-8ff3d14e8cad.png",
+                "kind": "image",
+                "sourceNodeId": "09a3af55-f152-4ec3-9951-6a8f37edd6b7"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/4645e768-6f90-414b-a10b-b85c9b89d467.png",
+                "kind": "image",
+                "sourceNodeId": "ac26f38f-d990-44e6-967f-d5e4a34d2e02"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-1de5439be1891346"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/9c3995f9-b898-4753-91e5-55bbc979832c.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/56045df4-4e76-4cb8-806f-9fa51f84098a.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/14f2f071-149e-4664-9485-e47a15fe69b0.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        },
+        {
+          "id": "bf3d29a4-cddd-4246-82c1-836631f62019",
+          "node_id": "48ba90b0-9533-4b4a-af0f-97de437d023d",
+          "position": 2,
+          "job_id": null,
+          "file_id": "d0ba2886-32d4-4f14-9260-967c840db7a4",
+          "createdBy": null,
+          "media_take_id": "7b6e7f31-3b70-4698-9450-4277e1261d47",
+          "resolvedTakeId": "7b6e7f31-3b70-4698-9450-4277e1261d47",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/ffc2535d-5f21-4e1c-8834-664cc28c70b8.jpg",
+          "duration_s": 15,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-1de5439be1891346"
+            },
+            "modelId": "seedance-2.5",
+            "settings": {
+              "ratio": "3:4",
+              "durationS": 15,
+              "resolution": "1080p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "uploaded": true,
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/3f7d98cf-84b5-419d-ad7c-a8159ffced12.png",
+                "kind": "image",
+                "sourceNodeId": "926a2cbd-630b-4ca4-8036-a9d48ef97eec"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/da06cff6-af7a-4833-b330-e189d4db16c6.png",
+                "kind": "image",
+                "sourceNodeId": "43c340e4-29e1-4398-b7c0-ed8c085e2e07"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/d93444a9-9904-4b84-a5f5-31240d1eca12.png",
+                "kind": "image",
+                "sourceNodeId": "9ce23066-3b56-4281-a8b4-b4c41c0850dc"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/0801b5b2-09ea-4ffe-a40f-8ff3d14e8cad.png",
+                "kind": "image",
+                "sourceNodeId": "09a3af55-f152-4ec3-9951-6a8f37edd6b7"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/4645e768-6f90-414b-a10b-b85c9b89d467.png",
+                "kind": "image",
+                "sourceNodeId": "ac26f38f-d990-44e6-967f-d5e4a34d2e02"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-1de5439be1891346"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/ffc2535d-5f21-4e1c-8834-664cc28c70b8.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/431e863d-aa4a-40e3-acf7-06180af99cd2.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/440b815f-264e-4286-9e8d-dc0bfdedcc7d.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "a840f4c9-c6b4-4175-acf4-b76cb81a2502",
+          "node_id": "48ba90b0-9533-4b4a-af0f-97de437d023d",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-1de5439be1891346"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "4653611c-f598-4bfc-8483-abe4e1324466",
+      "type": "audio-ref",
+      "file_id": null,
+      "parent_id": "4356cdf0-9ff9-4e15-b2ec-d028dfa5f10d",
+      "x": 24,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "MUSIC 01 · Fall Groove · 12s",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "prompt": {
+          "prompt_ref": "fm-d9af683737338988"
+        },
+        "modelId": "music-seed-audio",
+        "audioKind": "music",
+        "audioTask": "music",
+        "clonedFromNodeId": "437811d8-a680-4023-a710-adb818b916b4"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "b514b5f4-511f-4de0-8992-1eca69da8172",
+      "type": "image-ref",
+      "file_id": "79ab70ad-f77e-45aa-b09a-eb376223b62f",
+      "parent_id": "e8cdae15-41c0-4df6-bad3-3f35cd8454e9",
+      "x": 108,
+      "y": 93.4091841739349,
+      "w": null,
+      "h": null,
+      "title": "03 · MUFFIN",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-b9e7dad9e2e8e7d3"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "object",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "9ce23066-3b56-4281-a8b4-b4c41c0850dc"
+      },
+      "takes": [
+        {
+          "id": "3d4943a4-f0f3-4983-9fce-f5c3259e45fa",
+          "node_id": "b514b5f4-511f-4de0-8992-1eca69da8172",
+          "position": 0,
+          "job_id": null,
+          "file_id": "79ab70ad-f77e-45aa-b09a-eb376223b62f",
+          "createdBy": null,
+          "media_take_id": "6fd8dc80-c45b-42a7-a02b-f59387232482",
+          "resolvedTakeId": "6fd8dc80-c45b-42a7-a02b-f59387232482",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/d93444a9-9904-4b84-a5f5-31240d1eca12.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-b9e7dad9e2e8e7d3"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/d93444a9-9904-4b84-a5f5-31240d1eca12.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "57c7fa56-1fff-4f2e-b8e9-27663a7f60d8",
+      "type": "image-ref",
+      "file_id": "9d9debff-0c37-4623-a07c-494ed2c1ce2c",
+      "parent_id": "e8cdae15-41c0-4df6-bad3-3f35cd8454e9",
+      "x": 114.047040068512,
+      "y": 569.5,
+      "w": null,
+      "h": null,
+      "title": "04 · COLDBREW",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-31996eb4c3f8cd38"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "object",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "09a3af55-f152-4ec3-9951-6a8f37edd6b7"
+      },
+      "takes": [
+        {
+          "id": "cf137c4f-afc3-46f1-8177-dd49ad1eb109",
+          "node_id": "57c7fa56-1fff-4f2e-b8e9-27663a7f60d8",
+          "position": 0,
+          "job_id": null,
+          "file_id": "9d9debff-0c37-4623-a07c-494ed2c1ce2c",
+          "createdBy": null,
+          "media_take_id": "f3dc779b-11f8-451b-8ee9-7f6ac25d9f09",
+          "resolvedTakeId": "f3dc779b-11f8-451b-8ee9-7f6ac25d9f09",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/0801b5b2-09ea-4ffe-a40f-8ff3d14e8cad.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-31996eb4c3f8cd38"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/0801b5b2-09ea-4ffe-a40f-8ff3d14e8cad.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "5654ff2e-0b89-4d3e-a3b1-9bd15daafcb4",
+      "type": "image-ref",
+      "file_id": "4284189f-c95a-4d14-ad2a-8f9df2d8faf7",
+      "parent_id": "e8cdae15-41c0-4df6-bad3-3f35cd8454e9",
+      "x": 108,
+      "y": 331,
+      "w": null,
+      "h": null,
+      "title": "05 · LOAF",
+      "best_take": 0,
+      "created_by": null,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-1ae0c3a6ebbb73d7"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "object",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "ac26f38f-d990-44e6-967f-d5e4a34d2e02"
+      },
+      "takes": [
+        {
+          "id": "81b02add-12a7-4f3f-902a-8d2832b37e03",
+          "node_id": "5654ff2e-0b89-4d3e-a3b1-9bd15daafcb4",
+          "position": 0,
+          "job_id": null,
+          "file_id": "4284189f-c95a-4d14-ad2a-8f9df2d8faf7",
+          "createdBy": null,
+          "media_take_id": "777e2bd7-752b-4b28-bbd9-520b786422db",
+          "resolvedTakeId": "777e2bd7-752b-4b28-bbd9-520b786422db",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/4645e768-6f90-414b-a10b-b85c9b89d467.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-1ae0c3a6ebbb73d7"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/4645e768-6f90-414b-a10b-b85c9b89d467.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null,
+          "peaks": null
+        }
+      ],
+      "shots": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "bc9dc06a-4986-43b1-9c7d-7ebe530883d4",
+      "position": 1,
+      "source_id": "f12e2e63-0d66-4f30-8906-9e57a801913c",
+      "target_id": "48ba90b0-9533-4b4a-af0f-97de437d023d"
+    },
+    {
+      "id": "4d78417b-b740-41f5-aa58-2127bbaf9f00",
+      "position": 2,
+      "source_id": "bd4c1ec5-cd81-4b3c-94ad-5eeceb338b70",
+      "target_id": "48ba90b0-9533-4b4a-af0f-97de437d023d"
+    },
+    {
+      "id": "be583af1-84ff-457b-9c54-10d3dc47c0f6",
+      "position": 3,
+      "source_id": "b514b5f4-511f-4de0-8992-1eca69da8172",
+      "target_id": "48ba90b0-9533-4b4a-af0f-97de437d023d"
+    },
+    {
+      "id": "8c17601b-3c43-48f4-8033-c9b7095052ff",
+      "position": 4,
+      "source_id": "57c7fa56-1fff-4f2e-b8e9-27663a7f60d8",
+      "target_id": "48ba90b0-9533-4b4a-af0f-97de437d023d"
+    },
+    {
+      "id": "f5939823-c382-4268-ae83-5364b7f2f2fe",
+      "position": 5,
+      "source_id": "5654ff2e-0b89-4d3e-a3b1-9bd15daafcb4",
+      "target_id": "48ba90b0-9533-4b4a-af0f-97de437d023d"
+    }
+  ],
+  "theater": {
+    "templateId": "f62048b2-4da6-4ae7-9573-e502f24d8593",
+    "title": "Falling for Fall - Starbucks Ad",
+    "kindLabel": "Ad",
+    "madeCount": 2,
+    "view": {
+      "shots": [
+        {
+          "nodeId": "48ba90b0-9533-4b4a-af0f-97de437d023d",
+          "title": "GEN 1 · Falling for Fall · 12s",
+          "prompt": {
+            "prompt_ref": "fm-1de5439be1891346"
+          },
+          "slotKeys": [
+            "01-nora",
+            "02-manhattan",
+            "03-muffin",
+            "04-coldbrew",
+            "05-loaf"
+          ],
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/56045df4-4e76-4cb8-806f-9fa51f84098a.mp4",
+          "posterUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/4b09d1a5-7b54-4a83-bd82-52c6ad66980f/tpl/9c3995f9-b898-4753-91e5-55bbc979832c.jpg",
+          "durationS": 15,
+          "modelId": "seedance-2.5-draft",
+          "resolution": "480p",
+          "ratio": "3:4",
+          "generateAudio": true,
+          "refCount": 5,
+          "promptChars": 7293
+        }
+      ],
+      "slots": [
+        {
+          "key": "01-nora",
+          "nodeId": "f12e2e63-0d66-4f30-8906-9e57a801913c",
+          "label": "Swap woman",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "Actor",
+          "aiPlaceholder": "",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "character",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        },
+        {
+          "key": "02-manhattan",
+          "nodeId": "bd4c1ec5-cd81-4b3c-94ad-5eeceb338b70",
+          "label": "Swap background",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "Background",
+          "aiPlaceholder": "",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "background",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        },
+        {
+          "key": "03-muffin",
+          "nodeId": "b514b5f4-511f-4de0-8992-1eca69da8172",
+          "label": "Swap MUFFIN",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "MUFFIN",
+          "aiPlaceholder": "",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "object",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        },
+        {
+          "key": "04-coldbrew",
+          "nodeId": "57c7fa56-1fff-4f2e-b8e9-27663a7f60d8",
+          "label": "Swap COLDBREW",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "COLDBREW",
+          "aiPlaceholder": "",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "object",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        },
+        {
+          "key": "05-loaf",
+          "nodeId": "5654ff2e-0b89-4d3e-a3b1-9bd15daafcb4",
+          "label": "Swap LOAF",
+          "sub": "Optional",
+          "tip": "",
+          "hero": false,
+          "group": "LOAF",
+          "aiPlaceholder": "",
+          "aiIdeas": [],
+          "shotCount": 1,
+          "firstShot": 0,
+          "assetKind": "object",
+          "imageRecipe": {
+            "modelId": "gpt-image-2.5-flare",
+            "ratio": "16:9",
+            "resolution": "2K",
+            "quality": "medium",
+            "size": "1536x1024"
+          }
+        }
+      ],
+      "refNames": [
+        "01_NORA",
+        "02_MANHATTAN",
+        "03_MUFFIN",
+        "04_COLDBREW",
+        "05_LOAF"
+      ],
+      "changeIdeas": [],
+      "changePlaceholder": "",
+      "changesSub": ""
+    },
+    "signedIn": false,
+    "guest": false,
+    "credits": null
+  },
+  "promptGate": null
+}

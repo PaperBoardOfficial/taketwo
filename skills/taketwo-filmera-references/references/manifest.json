@@ -1,0 +1,89 @@
+{
+  "captured": "2026-10-09",
+  "source": "https://www.filmera.ai/templates/all",
+  "templates": 37,
+  "prompt_entries": 311,
+  "exact_unique_prompts": 302,
+  "coverage": "Exposed prompt fields from all 37 public non-effect templates as of 2026-10-16. Four effect demos removed at the user's request remain excluded.",
+  "review": "Catalog-wide survey; selected full prompt reads and output-frame inspection. Not a test of every take.",
+  "updated": "2026-10-16",
+  "prompt_normalization": "Exact source text is hashed with SHA-256; repeated fields share one prompt file. Surrounding whitespace is preserved, matching the existing archive.",
+  "refresh": {
+    "date": "2026-10-16",
+    "catalog_templates": 37,
+    "new_templates": [
+      {
+        "id": "be7efdab-cef2-4cfe-9eea-b71266c49bf1",
+        "title": "Mulberry Boys - 30s One take",
+        "slug": "mulberry-boys-30s-one-take",
+        "prompt_entries": 22,
+        "stages": [
+          "character-sheet",
+          "location",
+          "prop-product",
+          "video-direction"
+        ]
+      },
+      {
+        "id": "f62048b2-4da6-4ae7-9573-e502f24d8593",
+        "title": "Falling for Fall - Starbucks Ad",
+        "slug": "falling-for-fall-starbucks-ad",
+        "prompt_entries": 9,
+        "stages": [
+          "audio",
+          "character-sheet",
+          "location",
+          "prop-product",
+          "video-direction"
+        ]
+      },
+      {
+        "id": "db417f45-de9a-47e1-b2fd-5c71a5dd2764",
+        "title": "Porsche Commercial",
+        "slug": "porsche-commercial",
+        "prompt_entries": 6,
+        "stages": [
+          "audio",
+          "location",
+          "prop-product",
+          "video-direction"
+        ]
+      },
+      {
+        "id": "a0126e39-d863-41b7-a6b0-f2d87f806f8d",
+        "title": "Night Obstacle Run",
+        "slug": "night-obstacle-run",
+        "prompt_entries": 3,
+        "stages": [
+          "character-sheet",
+          "location",
+          "video-direction"
+        ]
+      },
+      {
+        "id": "cfed7ecc-f4bb-460f-b71a-59b216515450",
+        "title": "Static Shock · Baby and Bichon",
+        "slug": "static-shock-baby-and-bichon",
+        "prompt_entries": 9,
+        "stages": [
+          "audio",
+          "character-sheet",
+          "location",
+          "video-direction"
+        ]
+      }
+    ],
+    "new_prompt_entries": 49,
+    "new_unique_prompts": 49,
+    "existing_templates_compared": 32,
+    "existing_prompt_text_changes": 0,
+    "method": "Public catalog DOM inspected with browser-harness; all 37 direct public detail pages decoded from server-rendered React Flight data. No login, gated prompts or paid generation used.",
+    "review": "New prompt text and saved input/take metadata reviewed. No new output video or audio was auditioned; no new quality/performance claim.",
+    "excluded_effect_template_ids": [
+      "6dc45c5b-c68c-4273-a52b-41731b1ab1e8",
+      "50a6077b-7ccc-498e-939f-4965aa7ea1bd",
+      "84d0626e-c8c8-4f85-b808-7d1b84a6dc60",
+      "7df9ab54-378d-4baf-83ad-89ceaa1b05ca"
+    ]
+  }
+}

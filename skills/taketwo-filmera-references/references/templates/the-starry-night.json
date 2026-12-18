@@ -1,0 +1,589 @@
+{
+  "template": {
+    "id": "d678e696-7863-4075-a8a5-f5b014425b56",
+    "project_id": "55568350-075e-4d9a-b12f-12e6806ceb83",
+    "title": "The Starry Night",
+    "description": "",
+    "categories": [
+      "short_film",
+      "trending"
+    ],
+    "tier": "normal",
+    "prompts_open": true,
+    "thumb_url": "https://media.filmera.ai/templates/583d854c-6f9a-4f69-97dc-cddb4fb5512c.card2.mp4",
+    "thumb_kind": "video",
+    "view_count": 734,
+    "effect_kind": null,
+    "effect_tool": null,
+    "effect_before_url": null,
+    "effect_after_url": null,
+    "creator": null,
+    "source_post": {
+      "url": "https://x.com/EHuanglu/status/2107073547701289211",
+      "authorName": "el.cine",
+      "authorHandle": "EHuanglu",
+      "authorAvatarUrl": "https://pbs.twimg.com/profile_images/1793460098867838976/hoeoWt9M_400x400.jpg",
+      "viewCount": 44399
+    }
+  },
+  "nodes": [
+    {
+      "id": "c17d7ab9-5461-4126-9229-06a22f0cf966",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 76,
+      "y": 454,
+      "w": 528,
+      "h": 346,
+      "title": "03 · ENVIRONMENTS",
+      "best_take": 0,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "0a43a3b5-f7f6-49a8-87f9-ae68653c02dc"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "f9bce8ca-c700-41c0-b284-f0796534703c",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 76,
+      "y": 48,
+      "w": 528,
+      "h": 346,
+      "title": "00 · CLIENT PHOTOS",
+      "best_take": 0,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "5c4d9af6-ad77-42d3-8faa-73f14e477162"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "94903946-3e12-4587-bec7-46244f8cdb7d",
+      "type": "section",
+      "file_id": null,
+      "parent_id": null,
+      "x": 847,
+      "y": 128.171119592875,
+      "w": 536,
+      "h": 583.828880407125,
+      "title": "04 · VIDEO SEQUENCES",
+      "best_take": 0,
+      "data": {
+        "color": "#7a7a7a",
+        "clonedFromNodeId": "72b6e642-8708-44be-84da-4ca975623e5c"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "7374d340-56f1-4267-8aae-487e4d4fb118",
+      "type": "image-ref",
+      "file_id": "9b492d9c-c5c1-4de5-882f-2a46dc17c2c6",
+      "parent_id": "c17d7ab9-5461-4126-9229-06a22f0cf966",
+      "x": 101.262086513995,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "01 · VILLAGE",
+      "best_take": 0,
+      "data": {
+        "size": "1536x1024",
+        "model": "openai/gpt-image-2.5-flare",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-26c9b22dd866cd22"
+        },
+        "modelId": "gpt-image-2.5-flare",
+        "quality": "medium",
+        "assetKind": "background",
+        "background": "auto",
+        "resolution": "2K",
+        "outputFormat": "png",
+        "clonedFromNodeId": "bc22e0d2-dd42-414d-9dff-f016a270fe55"
+      },
+      "takes": [
+        {
+          "id": "597e4517-232c-45bc-801a-4e5d5616033a",
+          "node_id": "7374d340-56f1-4267-8aae-487e4d4fb118",
+          "position": 0,
+          "job_id": null,
+          "file_id": "9b492d9c-c5c1-4de5-882f-2a46dc17c2c6",
+          "media_take_id": "f6a4621e-f799-4685-91a4-ee124fe198b2",
+          "resolvedTakeId": "f6a4621e-f799-4685-91a4-ee124fe198b2",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/b191c3fa-8037-4cb8-a2c2-ffc1d2b1b5d7.png",
+          "duration_s": null,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-26c9b22dd866cd22"
+            },
+            "credits": 3,
+            "modelId": "gpt-image-2.5-flare",
+            "attachments": [],
+            "imageSettings": {
+              "size": "1536x1024",
+              "model": "openai/gpt-image-2.5-flare",
+              "ratio": "16:9",
+              "quality": "medium",
+              "background": "auto",
+              "resolution": "2K",
+              "outputFormat": "png"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/b191c3fa-8037-4cb8-a2c2-ffc1d2b1b5d7.png",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "1295a750-7377-47a1-9e7c-89af5285f2ca",
+      "type": "image-ref",
+      "file_id": "7cae8cd3-d8f4-4a0f-bbe9-f27c04585a92",
+      "parent_id": "f9bce8ca-c700-41c0-b284-f0796534703c",
+      "x": 108,
+      "y": 70,
+      "w": null,
+      "h": null,
+      "title": "02 · PAINTING",
+      "best_take": 0,
+      "data": {
+        "source": "upload",
+        "assetKind": "background",
+        "clonedFromNodeId": "c40b8d30-5490-4280-ac78-9006c2033920"
+      },
+      "takes": [
+        {
+          "id": "e8f3c0f1-bb6f-4766-944e-cc4ba1bbc969",
+          "node_id": "1295a750-7377-47a1-9e7c-89af5285f2ca",
+          "position": 0,
+          "job_id": null,
+          "file_id": "7cae8cd3-d8f4-4a0f-bbe9-f27c04585a92",
+          "media_take_id": "65e35aaf-dfed-45ef-9880-4602a8d39fd8",
+          "resolvedTakeId": "65e35aaf-dfed-45ef-9880-4602a8d39fd8",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/978ce57f-d57c-4832-8236-4ac7cf1c6a67.jpg",
+          "duration_s": null,
+          "snapshot": {
+            "source": "upload"
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/978ce57f-d57c-4832-8236-4ac7cf1c6a67.jpg",
+          "videoUrl": null,
+          "lastFrameUrl": null,
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": []
+    },
+    {
+      "id": "7698ebe2-c923-4742-8b3e-f0ddd8a0d4fa",
+      "type": "video-gen",
+      "file_id": "0f4673f4-a0b1-4407-b7ee-9ce55422d56e",
+      "parent_id": "94903946-3e12-4587-bec7-46244f8cdb7d",
+      "x": 97.6404262086514,
+      "y": 52,
+      "w": null,
+      "h": null,
+      "title": "GEN 1 · Starry Night Fly-Through — 26s",
+      "best_take": 2,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-804bd4825e8e8fca"
+        },
+        "source": null,
+        "modelId": "seedance-2.5-draft",
+        "folderId": null,
+        "durationS": 26,
+        "resolution": "480p",
+        "cameraFixed": false,
+        "generateAudio": true,
+        "clonedFromNodeId": "fa48b220-2575-4fcc-bdbf-db69b7f89358"
+      },
+      "takes": [
+        {
+          "id": "0df3b0ef-abc7-4f44-8238-917d00516c78",
+          "node_id": "7698ebe2-c923-4742-8b3e-f0ddd8a0d4fa",
+          "position": 0,
+          "job_id": null,
+          "file_id": "0f4673f4-a0b1-4407-b7ee-9ce55422d56e",
+          "media_take_id": "76b370ee-e10d-4bae-bdff-2410411804fe",
+          "resolvedTakeId": "76b370ee-e10d-4bae-bdff-2410411804fe",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/f27706c2-3c53-41b5-b3fc-542d1726f004.jpg",
+          "duration_s": 26.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-804bd4825e8e8fca"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/b191c3fa-8037-4cb8-a2c2-ffc1d2b1b5d7.png",
+                "name": "01 · VILLAGE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/978ce57f-d57c-4832-8236-4ac7cf1c6a67.jpg",
+                "name": "02 · PAINTING"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-804bd4825e8e8fca"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/f27706c2-3c53-41b5-b3fc-542d1726f004.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/a6196951-2707-40b2-bbe1-4b924ff44e5f.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/fa72a917-effc-4356-85ec-b954e7c8a596.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "ae9da9a5-ef1c-4c0d-a8be-6702ed875c57",
+          "node_id": "7698ebe2-c923-4742-8b3e-f0ddd8a0d4fa",
+          "position": 1,
+          "job_id": null,
+          "file_id": "0f4673f4-a0b1-4407-b7ee-9ce55422d56e",
+          "media_take_id": "2f7c6135-03cc-426e-8688-a4029ad8b346",
+          "resolvedTakeId": "2f7c6135-03cc-426e-8688-a4029ad8b346",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/5616b3b1-dd9a-4f93-8193-6b97d797882c.jpg",
+          "duration_s": 26.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-804bd4825e8e8fca"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/b191c3fa-8037-4cb8-a2c2-ffc1d2b1b5d7.png",
+                "name": "01 · VILLAGE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/978ce57f-d57c-4832-8236-4ac7cf1c6a67.jpg",
+                "name": "02 · PAINTING"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-804bd4825e8e8fca"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/5616b3b1-dd9a-4f93-8193-6b97d797882c.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/a56332b5-e8ed-43de-a1c6-0005d4e5d789.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/d364e740-f0c1-492d-b014-c8f530c30e4d.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "c82192ef-52a9-4d2d-b122-c189c3a390a2",
+          "node_id": "7698ebe2-c923-4742-8b3e-f0ddd8a0d4fa",
+          "position": 2,
+          "job_id": null,
+          "file_id": "0f4673f4-a0b1-4407-b7ee-9ce55422d56e",
+          "media_take_id": "85e97fb1-a85c-4dda-957c-6ef999d2e67c",
+          "resolvedTakeId": "85e97fb1-a85c-4dda-957c-6ef999d2e67c",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/be25fba6-47d4-47ce-96d3-7c38d7d3d75e.jpg",
+          "duration_s": 26.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-804bd4825e8e8fca"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/b191c3fa-8037-4cb8-a2c2-ffc1d2b1b5d7.png",
+                "name": "01 · VILLAGE"
+              },
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/978ce57f-d57c-4832-8236-4ac7cf1c6a67.jpg",
+                "name": "02 · PAINTING"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-804bd4825e8e8fca"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/be25fba6-47d4-47ce-96d3-7c38d7d3d75e.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/82839e79-5f6d-4455-91bb-2b43e2e957ed.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/d49b2f04-2e83-4e81-84b2-f226c2ca92c2.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "93fca273-58b0-42a4-ad3c-acddd368853b",
+          "node_id": "7698ebe2-c923-4742-8b3e-f0ddd8a0d4fa",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-804bd4825e8e8fca"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    },
+    {
+      "id": "5cb8e90f-bea8-43cf-bb40-9a95104e117f",
+      "type": "note",
+      "file_id": null,
+      "parent_id": null,
+      "x": 1482.72328244275,
+      "y": 138,
+      "w": 520,
+      "h": 566,
+      "title": "",
+      "best_take": 0,
+      "data": {
+        "text": "GEN 1 + GEN 2 PROMPTS · v3 · 2026-10-05\nGEN 1 refs: @Image1 VILLAGE, @Image2 PAINTING · GEN 2 refs: @Image1 PAINTING only · both seedance-2.5-draft\n\n[GEN 1 — STARRY NIGHT — 3D FLY-THROUGH ONER]\n[GLOBAL] A single continuous 26-second long take with ZERO cuts, one unbroken camera move from the first frame to the last. LOOK: the whole world is a three-dimensional space built from thick raised impasto oil paint in the post-impressionist manner of Vincent van Gogh; every road, wall, roof, tree, hill and patch of sky is made of visible rhythmic brushstrokes that follow the shapes of the objects, with real paint depth, ridges catching the light, and the strokes of the sky slowly flowing and swirling like wet paint in motion; cobalt and ultramarine blues against chrome yellow and warm ochre; never smooth CGI, never plastic. CAMERA: a smooth gliding first-person camera, continuous and weightless, gentle motion blur on fast moves, never shaky. VILLAGE: the night street of the small village, the stone walls, the houses with glowing yellow windows and the church with the tall slender pale blue-grey spire (match @Image1 exactly). PAINTING: the oil painting The Starry Night, with the tall dark flame-shaped cypress in the left foreground, the village and the church spire low in the valley right of centre, the rolling blue hills, the swirling sky with eleven glowing star halos and the crescent moon at the upper right (match @Image2 exactly). FINAL FRAME: @Image2 is also the exact closing image, shown as the whole painting in a simple dark wooden frame hanging centred on a dark charcoal-grey gallery wall, the frame filling about seventy percent of the frame height, one soft museum spotlight from above. SOUND: no music of any kind. Only natural sound: soft night wind throughout, rising as the camera climbs into the sky, a faint swish of brushstrokes whenever the camera passes close through paint, a dense rustling rush inside the cypress, and from 00:18 near silence, just a quiet gallery room tone. No on-screen text, captions, logos or writing anywhere. No background music.\n\nShot 1 — ONE CONTINUOUS MOVE: At 00:00 the camera glides forward at ground level down the painted dirt road between the low stone walls of the VILLAGE, the road's brushstrokes streaming past below the lens, the church spire small and glowing ahead. From 00:03 to 00:05 the camera speeds up down the village street, the houses with glowing yellow windows sliding past on both sides, heading straight for the church spire. From 00:05 to 00:10 the camera sweeps up the side of the spire, clears the tip and keeps rising and tilting up into the open sky, the village dropping away below, into the swirling blue spirals, passing between the glowing yellow star halos, the crescent moon blazing at the upper right. From 00:10 to 00:14 the camera banks left and dives toward the huge dark green and black cypress rising like a flame on the left, and plunges straight into the cypress, the dark green and black brushstrokes rushing past and filling the whole frame. From 00:14 to 00:18 the camera pulls straight backward out of the cypress without stopping, and as the camera keeps pulling back the whole world flattens into a painted canvas: the cypress on the left, the village and the spire low in the valley, the swirling sky and the moon all settle into the exact composition of @Image2, then the edges of the canvas and a dark wooden frame come into view, then the dark charcoal-grey gallery wall around the frame. From 00:18 to 00:26 the camera comes to rest and holds completely still on the framed painting centred on the gallery wall under the soft spotlight, matching @Image2 exactly inside the frame; nothing in the painting moves, only the spotlight glints softly on the raised ridges of paint. Hold to the end. End.\n\n==========\n\n[GEN 2 — STARRY NIGHT — 3D FLY-THROUGH ONER — PAINTING ONLY]\n[GLOBAL] A single continuous 26-second long take with ZERO cuts, one unbroken camera move from the first frame to the last. LOOK: the whole world is a three-dimensional space built from thick raised impasto oil paint in the post-impressionist manner of Vincent van Gogh; every road, wall, roof, tree, hill and patch of sky is made of visible rhythmic brushstrokes that follow the shapes of the objects, with real paint depth, ridges catching the light, and the strokes of the sky slowly flowing and swirling like wet paint in motion; cobalt and ultramarine blues against chrome yellow and warm ochre; never smooth CGI, never plastic. CAMERA: a smooth gliding first-person camera, continuous and weightless, gentle motion blur on fast moves, never shaky. PAINTING: the oil painting The Starry Night, with the tall dark flame-shaped cypress in the left foreground, the village and the church spire low in the valley right of centre, the rolling blue hills, the swirling sky with eleven glowing star halos and the crescent moon at the upper right (match @Image1 exactly). VILLAGE: the small village inside @Image1, entered at street level and built out in three dimensions with the same brushstrokes and colours as @Image1: a dirt road between low stone walls, small houses with dark blue roofs and glowing yellow windows, and the church with the tall slender pale blue-grey spire at the end of the road, the swirling sky of @Image1 overhead. FINAL FRAME: @Image1 is also the exact closing image, shown as the whole painting in a simple dark wooden frame hanging centred on a dark charcoal-grey gallery wall, the frame filling about seventy percent of the frame height, one soft museum spotlight from above. SOUND: no music of any kind. Only natural sound: soft night wind throughout, rising as the camera climbs into the sky, a faint swish of brushstrokes whenever the camera passes close through paint, a dense rustling rush inside the cypress, and from 00:18 near silence, just a quiet gallery room tone. No on-screen text, captions, logos or writing anywhere. No background music.\n\nShot 1 — ONE CONTINUOUS MOVE: At 00:00 the camera glides forward at ground level down the painted dirt road between the low stone walls of the VILLAGE, the road's brushstrokes streaming past below the lens, the church spire small and glowing ahead. From 00:03 to 00:05 the camera speeds up down the village street, the houses with glowing yellow windows sliding past on both sides, heading straight for the church spire. From 00:05 to 00:10 the camera sweeps up the side of the spire, clears the tip and keeps rising and tilting up into the open sky, the village dropping away below, into the swirling blue spirals, passing between the glowing yellow star halos, the crescent moon blazing at the upper right. From 00:10 to 00:14 the camera banks left and dives toward the huge dark green and black cypress rising like a flame on the left, and plunges straight into the cypress, the dark green and black brushstrokes rushing past and filling the whole frame. From 00:14 to 00:18 the camera pulls straight backward out of the cypress without stopping, and as the camera keeps pulling back the whole world flattens into a painted canvas: the cypress on the left, the village and the spire low in the valley, the swirling sky and the moon all settle into the exact composition of @Image1, then the edges of the canvas and a dark wooden frame come into view, then the dark charcoal-grey gallery wall around the frame. From 00:18 to 00:26 the camera comes to rest and holds completely still on the framed painting centred on the gallery wall under the soft spotlight, matching @Image1 exactly inside the frame; nothing in the painting moves, only the spotlight glints softly on the raised ridges of paint. Hold to the end. End.",
+        "clonedFromNodeId": "82eb8885-e9ee-4226-ac04-9af74d50d5a0"
+      },
+      "takes": [],
+      "shots": []
+    },
+    {
+      "id": "14010195-7570-4078-8287-381aca876083",
+      "type": "video-gen",
+      "file_id": "a85503b8-0cda-4f9b-aafd-daafcd3f2936",
+      "parent_id": "94903946-3e12-4587-bec7-46244f8cdb7d",
+      "x": 97.6404262086514,
+      "y": 292.828880407125,
+      "w": null,
+      "h": null,
+      "title": "GEN 2 · Starry Night Fly-Through — 26s",
+      "best_take": 2,
+      "data": {
+        "model": "bytedance/seedance-2.5",
+        "ratio": "16:9",
+        "prompt": {
+          "prompt_ref": "fm-84d5d6c52d779301"
+        },
+        "source": null,
+        "modelId": "seedance-2.5-draft",
+        "folderId": null,
+        "durationS": 26,
+        "resolution": "480p",
+        "cameraFixed": false,
+        "generateAudio": true,
+        "clonedFromNodeId": "f5643e85-e069-4e48-9509-e5c51ae552e3"
+      },
+      "takes": [
+        {
+          "id": "702eb74a-fff6-4700-a7a8-fcdc23e97f16",
+          "node_id": "14010195-7570-4078-8287-381aca876083",
+          "position": 0,
+          "job_id": null,
+          "file_id": "a85503b8-0cda-4f9b-aafd-daafcd3f2936",
+          "media_take_id": "6cd4f4c4-add3-4394-8b1f-1bdc6cd8a5c7",
+          "resolvedTakeId": "6cd4f4c4-add3-4394-8b1f-1bdc6cd8a5c7",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/3c2f77bc-f5b7-442a-a062-6615d1f20551.jpg",
+          "duration_s": 26.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-84d5d6c52d779301"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/978ce57f-d57c-4832-8236-4ac7cf1c6a67.jpg",
+                "name": "02 · PAINTING"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-84d5d6c52d779301"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/3c2f77bc-f5b7-442a-a062-6615d1f20551.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/7ca83a9e-53ea-4634-8627-730eb674cfb5.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/0ac5185e-9711-45eb-9fdb-9b3a3d57dafb.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "a3aa0823-43fc-4ec5-83a7-585e415c1f62",
+          "node_id": "14010195-7570-4078-8287-381aca876083",
+          "position": 1,
+          "job_id": null,
+          "file_id": "a85503b8-0cda-4f9b-aafd-daafcd3f2936",
+          "media_take_id": "9dd12bbe-0a51-4623-aa62-68f2da3fecc5",
+          "resolvedTakeId": "9dd12bbe-0a51-4623-aa62-68f2da3fecc5",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/eac843e1-c4de-486c-a5c2-7515cf7432c1.jpg",
+          "duration_s": 26.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-84d5d6c52d779301"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/978ce57f-d57c-4832-8236-4ac7cf1c6a67.jpg",
+                "name": "02 · PAINTING"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-84d5d6c52d779301"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/eac843e1-c4de-486c-a5c2-7515cf7432c1.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/49c59bbc-9d86-45dd-82cf-ecb3edbc1ebe.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/337313b4-e530-4121-accb-64d48023061e.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        },
+        {
+          "id": "db98a4a6-9f87-476e-b27e-b5aa47cea61f",
+          "node_id": "14010195-7570-4078-8287-381aca876083",
+          "position": 2,
+          "job_id": null,
+          "file_id": "a85503b8-0cda-4f9b-aafd-daafcd3f2936",
+          "media_take_id": "36c38026-1b3b-4d9b-8716-f5f4803f7320",
+          "resolvedTakeId": "36c38026-1b3b-4d9b-8716-f5f4803f7320",
+          "media_url": null,
+          "poster_url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/b849f42f-ae37-4eb0-a88c-670adb3af8e2.jpg",
+          "duration_s": 26.05,
+          "snapshot": {
+            "prompt": {
+              "prompt_ref": "fm-84d5d6c52d779301"
+            },
+            "modelId": "seedance-2.5-draft",
+            "settings": {
+              "ratio": "16:9",
+              "durationS": 26,
+              "resolution": "480p",
+              "cameraFixed": false,
+              "generateAudio": true
+            },
+            "attachments": [
+              {
+                "url": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/978ce57f-d57c-4832-8236-4ac7cf1c6a67.jpg",
+                "name": "02 · PAINTING"
+              }
+            ],
+            "promptTemplate": {
+              "prompt_ref": "fm-84d5d6c52d779301"
+            }
+          },
+          "status": "ready",
+          "imageUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/b849f42f-ae37-4eb0-a88c-670adb3af8e2.jpg",
+          "videoUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/5280508a-bbe3-45a1-8e8c-da70b588c723.mp4",
+          "lastFrameUrl": "https://media.filmera.ai/u/b5688c5a-1b3c-42a2-a639-b306198bc855/p/55568350-075e-4d9a-b12f-12e6806ceb83/tpl/d2f528ec-6b2d-48af-80b6-80dd861a898e.jpg",
+          "progress": null,
+          "error": null,
+          "finalizable": false,
+          "finalizeExpiresAt": null
+        }
+      ],
+      "shots": [
+        {
+          "id": "b3e8b113-5795-4b68-ba00-ac1fdbaf2dad",
+          "node_id": "14010195-7570-4078-8287-381aca876083",
+          "position": 0,
+          "prompt": {
+            "prompt_ref": "fm-84d5d6c52d779301"
+          },
+          "kf_url": null,
+          "kf_locked": false,
+          "kf_job_id": null,
+          "kfStatus": "empty",
+          "kfProgress": null,
+          "kfError": null
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "0cb01c9e-0c50-4f81-a151-df9a7d80f657",
+      "position": 2,
+      "source_id": "1295a750-7377-47a1-9e7c-89af5285f2ca",
+      "target_id": "14010195-7570-4078-8287-381aca876083"
+    },
+    {
+      "id": "6c6bfc19-1aad-4c0a-ace1-e62bd4c9ca33",
+      "position": 1,
+      "source_id": "7374d340-56f1-4267-8aae-487e4d4fb118",
+      "target_id": "7698ebe2-c923-4742-8b3e-f0ddd8a0d4fa"
+    },
+    {
+      "id": "80fad01b-500a-4a0c-a154-498aafef1001",
+      "position": 2,
+      "source_id": "1295a750-7377-47a1-9e7c-89af5285f2ca",
+      "target_id": "7698ebe2-c923-4742-8b3e-f0ddd8a0d4fa"
+    }
+  ],
+  "theater": null,
+  "promptGate": null
+}

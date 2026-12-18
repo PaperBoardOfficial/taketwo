@@ -1,0 +1,86 @@
+{
+  "id": "2091852337195405326",
+  "date": "2026-08-24",
+  "profile_date": "2026-08-24T11:37:16.000Z",
+  "title": "if you still think anime PVs need a studio and a VFX team, i have nothing to say.. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2091852337195405326",
+      "source": "https://x.com/abxxai/status/2091852337195405326",
+      "createdAt": "Mon Aug 24 11:37:16 +0000 2026",
+      "text": "if you still think anime PVs need a studio and a VFX team, i have nothing to say..\n\nthis whole pirate power up sequence, kanji typography, camera moves, sound design, came out of ONE prompt in MiniMax Design\n\nthe agent did the shot breakdown itself. i just wrote what i wanted\n\nthis is so over for the old way of making these\n\nwant the prompt? comment \"H3\"\n\n#MiniMaxH3 on #MiniMaxDesign",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/NTYdzTOIOr",
+        "expandedUrl": "https://x.com/abxxai/status/2091852337195405326/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2091852301178945536/img/FRxD385lB7O0QgRD.jpg",
+        "displayUrl": "pic.x.com/NTYdzTOIOr",
+        "indices": [
+          0,
+          0
+        ],
+        "alt": null,
+        "width": 2500,
+        "height": 3200,
+        "largeWidth": 1600,
+        "largeHeight": 2048,
+        "aspectRatio": [
+          25,
+          32
+        ],
+        "durationMs": 15100,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2091852301178945536/vid/avc1/720x920/8m_fdVeZ1AJgslKP.mp4?tag=14",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2091852301178945536/vid/avc1/480x614/8-Zu8SC9zBESadwF.mp4?tag=14",
+            "bitrate": 950000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2091852301178945536/vid/avc1/320x408/39lj9ZHHWz3ai0Xo.mp4?tag=14",
+            "bitrate": 632000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2091852301178945536/pl/zCHiRrs5kfBSlq6V.m3u8?tag=14&v=34a",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "c9e41dfe2218f210f2d74e196a6d7f8c09183be3b65546cc8a839f614f598691"
+    },
+    {
+      "id": "2091852354111074574",
+      "source": "https://x.com/abxxai/status/2091852354111074574",
+      "createdAt": "Mon Aug 24 11:37:20 +0000 2026",
+      "text": "Ready to build with an AI-powered workflow?\n\nTry MiniMax Design:\nhttps://t.co/OIgfCQc5HN https://t.co/96ogjcxcjq",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HQfAoYabQAAgPjR.png",
+          "url": "https://t.co/96ogjcxcjq",
+          "displayUrl": "pic.x.com/96ogjcxcjq",
+          "indices": [
+            89,
+            112
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2091852354111074574/photo/1",
+          "alt": null,
+          "width": 900,
+          "height": 568,
+          "largeWidth": 900,
+          "largeHeight": 568
+        }
+      ],
+      "video": {},
+      "sha256": "4f97f111b0660fe8119788df5eea85ffdf6c34f2e688043b85cf6cfee5565e4b"
+    }
+  ],
+  "raw_sha256": "b7485f8f4ce8f39700e02276e6281e2f964ddd719cff2eaba2765bab250b79c5"
+}

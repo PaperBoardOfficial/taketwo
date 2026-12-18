@@ -1,0 +1,190 @@
+{
+  "id": "2111105993384022253",
+  "date": "2026-10-16",
+  "profile_date": "2026-10-16T14:44:25Z",
+  "title": "AI video isn't the hard part anymore.. the prompt is by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2111105993384022253",
+      "source": "https://x.com/abxxai/status/2111105993384022253",
+      "createdAt": "Fri Oct 16 14:44:25 +0000 2026",
+      "text": "AI video isn't the hard part anymore.. the prompt is\n\nhere's how i use Opus 5.5 as my director, video in @FishCreativeHQ MCP\n\nstep by step workflow below👇 https://t.co/mhARjM8MmF",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/mhARjM8MmF",
+        "expandedUrl": "https://x.com/abxxai/status/2111105993384022253/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2111105901734313984/img/8z3-DwBo55t4tE3w.jpg",
+        "displayUrl": "pic.x.com/mhARjM8MmF",
+        "indices": [
+          155,
+          178
+        ],
+        "alt": null,
+        "width": 1920,
+        "height": 1080,
+        "largeWidth": 1920,
+        "largeHeight": 1080,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 23050,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111105901734313984/vid/avc1/1920x1080/Vj_Bvtzg9vphRIRz.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111105901734313984/vid/avc1/1280x720/Xt7NBSCfX4X3FDZ5.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111105901734313984/vid/avc1/640x360/nGGyUsNXAgRj6GDl.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111105901734313984/vid/avc1/480x270/MRT7rAaskpAfEv_F.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111105901734313984/pl/R0AqJrG80lTuCZ4D.m3u8?tag=16&v=9ea",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "5359c2baaf3b3fecfd31d6b6d51210c97b436b9c4f179012937d909252999118"
+    },
+    {
+      "id": "2111106005585293638",
+      "source": "https://x.com/abxxai/status/2111106005585293638",
+      "createdAt": "Fri Oct 16 14:44:28 +0000 2026",
+      "text": "the setup is stupid simple..\n\nClaude Opus 5.5 = the creative director.\n\nOpus builds every prompt, shot, and detail.\nthe other models just execute.\n\nthe trick is asking for imperfections, texture, bad framing, real camera flaws. not just \"cinematic.\"\n\nbuilt the entire workflow inside Claude with the Fish Creative MCP\n\nCheck it out: https://t.co/oA86tP3ipf",
+      "photos": [],
+      "video": {},
+      "sha256": "a9b817d227a61fb507a50ae38705f51fe28ee7916c72310ba5d0239e7c0cae1a"
+    },
+    {
+      "id": "2111106024086306894",
+      "source": "https://x.com/abxxai/status/2111106024086306894",
+      "createdAt": "Fri Oct 16 14:44:33 +0000 2026",
+      "text": "Step 1: Character sheet\n\nThis is what keeps his face identical in every shot. Generate it once, reuse it forever.\n\nPrompt:\n\nCharacter reference sheet of the exact woman in the attached photo. Keep her identity 100% identical: same face, bone structure, freckles, lips, eyes and hair. Photoreal and documentary, not a render.\n\nSUBJECT: woman, early 20s, sun-kissed light olive-tan skin. Dense freckles across her nose, cheeks and upper shoulders, with naturally flushed cheeks and a faint sunburn on the nose bridge. Warm hazel-amber eyes with long natural lashes. Full soft pink lips. Very long, damp, salt-wavy hair, mid-brown with honey-blonde sun streaks, parted slightly off-centre, strands sticking to her shoulders.\n\nWARDROBE: cream linen sundress with a blue floral toile print, thin tie-straps knotted into bows on each shoulder, and a drawstring tie at the square neckline. Two thin gold chains: a short one with a tiny cross, and a longer one with a small oval coin medallion. Barefoot. No other jewellery.\n\nLAYOUT (3x3 grid on a plain warm-grey wall, soft overcast daylight from the left, same light in every panel):\nRow 1: full body front / full body 3/4 left / full body back.\nRow 2: head-and-shoulders front / 3/4 right / pure profile left.\nRow 3:\n- extreme macro of her cheek and nose: every pore, freckle and fine peach fuzz, dried salt-water droplets, a stray hair\n- macro of her eyes: hazel iris detail, wet lashes, tiny under-eye texture\n- close-up of the necklaces on her collarbone, with tan lines from the dress straps\n\nSKIN IS NEVER SMOOTH: visible pores, uneven tone, tiny blemishes, natural oil sheen on the T-zone, fine vellus hair. No retouching, no beauty filter, no plastic or waxy skin, no airbrushing.\n\nShot on a 50mm lens, f/4, natural colour, light film grain. No text, no labels, no watermark.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HUwnvaNboAAwME6.jpg",
+          "url": "https://t.co/vbnwfWMZAm",
+          "displayUrl": "pic.x.com/vbnwfWMZAm",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2111106024086306894/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 1200,
+          "largeWidth": 1254,
+          "largeHeight": 1254
+        }
+      ],
+      "video": {},
+      "sha256": "e675ecd2e1a0be8ccc3e01b000a1bbdbddd8bda5c7c75a0bcd3d1e0e671dcf53"
+    },
+    {
+      "id": "2111106041761214764",
+      "source": "https://x.com/abxxai/status/2111106041761214764",
+      "createdAt": "Fri Oct 16 14:44:37 +0000 2026",
+      "text": "Step 2: Location sheet\n\nprompt:\nLocation reference sheet of the exact beach club in the attached photo, environment only. NO main character in any panel.\n\nPLACE: tropical Caribbean / Tulum-style beach club on a bright, overcast late afternoon. Fine powder-white sand with footprints and small shell fragments. Teal-turquoise terry towels and teal lounger cushions on low dark-wood daybeds. Large cream canvas umbrellas with dark wooden poles and ribs. Tall coconut palms leaning in the wind. A thatched-roof cabana bar in the background. Dense green tropical bushes along the back. Small, out-of-focus beachgoers on loungers, with no clear faces. The sea is a soft turquoise line beyond the sand. The sky is milky grey-white with soft diffuse light and no hard shadows.\n\nLAYOUT (2x3 grid, same weather and same time of day in every panel):\n1. Wide establishing shot from towel height, eye level ~40 cm off the sand, looking toward the umbrellas and palms.\n2. Reverse angle: looking toward the sea, waterline, low surf.\n3. Medium shot of the row of daybeds with teal cushions under cream umbrellas.\n4. Low upward angle at the palm canopy against the overcast sky, fronds moving.\n5. Ground detail: a teal towel crumpled on the sand, sand grains on the terry loops, a wet patch.\n6. Detail of an umbrella underside and pole, canvas texture, slight wind ripple.\n\nPhotoreal and documentary, as if shot on an iPhone main camera. Natural colour, slight compression, light grain. No cinematic grade, no people in focus, no text, no watermark.",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HUwnwZdaYAE67hx.jpg",
+          "url": "https://t.co/d6hAqX9nGo",
+          "displayUrl": "pic.x.com/d6hAqX9nGo",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2111106041761214764/photo/1",
+          "alt": null,
+          "width": 1200,
+          "height": 900,
+          "largeWidth": 1448,
+          "largeHeight": 1086
+        }
+      ],
+      "video": {},
+      "sha256": "deb8d76b8f4a155f6f38b442e441a9e27e9f8f5be5ad48185af69992297d40c0"
+    },
+    {
+      "id": "2111106059473662177",
+      "source": "https://x.com/abxxai/status/2111106059473662177",
+      "createdAt": "Fri Oct 16 14:44:41 +0000 2026",
+      "text": "Step 3: First frame\n\nAttach both sheets. This image becomes frame 1 of the video, so get the pose and framing right here.\n\ndon't ask for \"realistic\".. ask Opus 5.5 for the exact camera, the exact flaws and where the light hits\n\nPrompt:\nA tightly cropped, slightly upward-tilted close-up photograph centers on a young Caucasian woman in her early twenties with striking, model-like facial features. She has long, damp, wavy dark brown hair that frames her face and falls ovA tightly cropped, slightly upward-tilted close-up photograph centers on a young Caucasian woman in her early twenties with striking, model-like facial features. She has long, damp, wavy dark brown hair that frames her face and falls over her shoulders, and she wears a muted animal-print swimsuit top with thin straps. Her complexion is fair, with a subtle natural blush on her cheeks, glossed lips, and distinctive dark eyebrows with feathery brows. Her upward gaze directly into the camera exhibits a gentle, relaxed expression, and her skin shows subsurface scattering from diffuse sunlight. The beach setting in the background features cream sand, lounge chairs draped with turquoise towels, a scattering of vacationers, and large white sun umbrellas, with tall palm trees swaying gently overhead. Lighting is soft and overcast, eliminating harsh shadows and bathing the scene in subtle, cool daylight. The dominant color palette includes sandy beige, deep brown, turquoise, white, and hints of green. It appears to be captured with a mobile phone camera in high resolution with a moderate wide-angle lens, producing slight perspective distortion at the edges and a crisp, shallow depth of field focused on the subject’s face. The overall mood is casual, summery, and inviting, evoking the relaxed ambiance of a beach holiday. HEX VALUES: [\"#332a2a\", \"#1b1417\", \"#b98a76\", \"#f2f8fb\", \"#dcbdb1\", \"#51423d\", \"#e4efc3\", \"#d1dfee\", \"#725b51\", \"#9e6f5e\", \"#cbc6bd\", \"#cca994\", \"#858079\", \"#a4a8a4\"]er her shoulders, and she wears a muted animal-print swimsuit top with thin straps. Her complexion is fair, with a subtle natural blush on her cheeks, glossed lips, and distinctive dark eyebrows with feathery brows. Her upward gaze directly into the camera exhibits a gentle, relaxed expression, and her skin shows subsurface scattering from diffuse sunlight. The beach setting in the background features cream sand, lounge chairs draped with turquoise towels, a scattering of vacationers, and large white sun umbrellas, with tall palm trees swaying gently overhead. Lighting is soft and overcast, eliminating harsh shadows and bathing the scene in subtle, cool daylight. The dominant color palette includes sandy beige, deep brown, turquoise, white, and hints of green. It appears to be captured with a mobile phone camera in high resolution with a moderate wide-angle lens, producing slight perspective distortion at the edges and a crisp, shallow depth of field focused on the subject’s face. The overall mood is casual, summery, and inviting, evoking the relaxed ambiance of a beach holiday. HEX VALUES: [\"#332a2a\", \"#1b1417\", \"#b98a76\", \"#f2f8fb\", \"#dcbdb1\", \"#51423d\", \"#e4efc3\", \"#d1dfee\", \"#725b51\", \"#9e6f5e\", \"#cbc6bd\", \"#cca994\", \"#858079\", \"#a4a8a4\"]",
+      "photos": [
+        {
+          "type": "photo",
+          "src": "https://pbs.twimg.com/media/HUwnxa7bwAAnhWS.jpg",
+          "url": "https://t.co/qH90M5UDdP",
+          "displayUrl": "pic.x.com/qH90M5UDdP",
+          "indices": [
+            0,
+            0
+          ],
+          "expandedUrl": "https://x.com/abxxai/status/2111106059473662177/photo/1",
+          "alt": null,
+          "width": 900,
+          "height": 1200,
+          "largeWidth": 1086,
+          "largeHeight": 1448
+        }
+      ],
+      "video": {},
+      "sha256": "f235c6a923fb77a96309a9f1dba41322ceeb6a490bc54a0657462de98d037f0b"
+    },
+    {
+      "id": "2111106074128592946",
+      "source": "https://x.com/abxxai/status/2111106074128592946",
+      "createdAt": "Fri Oct 16 14:44:45 +0000 2026",
+      "text": "Seedance 2.5 video prompt:\n\n=== REFERENCES ===\n\nImage 1 → the exact first frame, with no settle-in. A woman sitting on a teal towel on white sand, filming herself with an iPhone front camera at arm's length. Her phone arm reaches toward the lens in the lower left foreground, her free arm reaches down toward the sand at lower right. Head tilted slightly, eyes on the lens, long wet hair falling over her right shoulder. Cream umbrellas at right, rows of teal-towelled loungers and beachgoers behind her, leaning coconut palms, milky overcast sky. Image 1 sets the framing, light, colour and camera texture for the entire video.\n\nImage 2 → the woman. Face, bone structure, freckles, skin texture, eyes, lips, hair, body, dress and jewellery always match Image 2. Her cheek close-up matches the macro skin panels of Image 2.\n\nImage 3 → the beach club environment only: white powder sand with footprints, teal-cushioned dark-wood daybeds in long rows, cream canvas umbrellas on wooden poles, leaning coconut palms, a thatched cabana bar with hanging lights, turquoise sea with low surf, dense green bushes, milky overcast sky.\n\nImage 4 → the man. Face, eyes, mustache, hair, skin, body and clothes always match Image 4. His close-up matches the eye and mustache macro panels of Image 4.\n\nNothing about any face, hairstyle, mustache, eye colour, outfit or necklace ever changes during the video.\n\n=== FORMAT ===\n\n22 seconds. 1080p. 9:16 vertical. One continuous real-time take filmed on her phone. The only cut is the hard cut on the very last frame.\n\n=== CHARACTERS ===\n\nTHE WOMAN → early 20s. Sun-kissed light olive-tan skin. Dense freckles across her nose, cheeks and shoulders, flushed cheeks, faint sunburn on the bridge of her nose. Hazel-green eyes, long natural lashes, full soft pink lips. Very long damp salt-wavy brown hair with honey-blonde streaks, parted slightly off-centre. Cream linen sundress with a blue floral print, thin bow-tied shoulder straps, gathered drawstring neckline, tiered skirt. Two thin gold necklaces: a short one with a tiny cross, a longer one with a small oval coin. Barefoot. Dried salt droplets and a few sand grains on her shoulders and arms.\nShe films herself the whole time. Her phone arm always holds the phone. Her free hand does every gesture. The two hands never swap.\n\nTHE MAN → lanky and thin, late 20s. An enormous pale-blonde mushroom bowl-cut: heavy blunt bangs cut straight across his eyebrows, puffed wide at the sides like a helmet, frizzy flyaway strands at the edges. A thick waxed pale-blonde handlebar mustache with both ends curled into tight spirals. Giant round bulging pale-blue eyes with white visible all around the iris and fine red veins in the whites. He never blinks while on screen. Pale pink sunburned skin with visible pores, a red nose tip, freckles on his forehead, a long thin neck with a visible Adam's apple. Wrinkled beige textured-linen shirt with rolled sleeves, open over a plain white crew-neck tee, a thin silver chain, tortoiseshell sunglasses hooked on the shirt placket.\nHe is a real photoreal human with a real haircut and a real waxed mustache, never a cartoon, never a mask, never exaggerated beyond Image 4. He never touches the phone. He only enters by sliding into her selfie frame from behind her right shoulder.\n\n=== EMOTIONAL CORE ===\n\nThe woman plays everything sincerely: warm, charming, confident and a little playful, like letting her best friend in on a secret. Her sincerity is the setup for the joke, so she never winks at the audience. Her face stays alive between words with blinks, small breaths, tiny smiles, lip presses and moving brows. Nothing posed, nothing frozen.\n\nThe man is the punchline. He is dead serious and believes he is delivering the most heroic line in history. Zero self-awareness, total commitment. That commitment is what makes him funny.\n\nHer reaction to him is the second punchline: a slow deadpan stare, a beat of silence, then a laugh she cannot hold in.\n\n=== SPEECH RULES ===\n\nThere are exactly seven spoken lines in the whole video: six from the woman, one from the man. They appear inside quotation marks in the timeline below, each one only once.\nEach quoted line is spoken exactly one time, word for word, in the order written.\nNo line, word or phrase is ever repeated, echoed, restarted or said twice.\nNo extra words, no ad-libs, no narration, no voice-over.\nEvery camera move happens while its line is being spoken, perfectly in sync with the voice. The move starts as the line starts and lands as the line ends. Never speak first and move afterwards. Never move first and speak afterwards.\n\n=== TIMELINE ===\n\nBEAT 1 — FRAME 0 (0.0–0.3s)\nFrame 0.0 is exactly Image 1. She sits on the towel, head tilted, eyes on the lens. The phone is about 50 cm from her face, slightly below eye level, already drifting with natural arm shake.\nSound: soft waves breaking, indistinct beach-club chatter, palm fronds rustling, light wind on the mic.\n\nBEAT 2 — THE HOOK, RISING TO STAND (0.3–3.2s)\nShe presses her free hand into the sand and pushes up to standing in one fluid, real motion: weight shifts forward, knees straighten, she rises. The phone climbs with her to standing selfie height, slightly above her eye line. The frame lags a beat behind her body, half her face briefly clips off the frame edge, then a late correction brings her back. The horizon tilts about ten degrees and only half-recovers. As more sky enters the frame, the phone's auto-exposure dims her face slightly, then slowly rolls back.\nWhile rising, with amused disbelief, one eyebrow raised and a small smirk, she says: \"Everyone's posting these realistic AI videos now...\"\nThe trailing pause at the end of that line is a real half-second beat: lips pressed, a tiny head shake, eyes on the lens.\nSound: towel rustle, sand shifting under her feet, a small effort breath.\n\nBEAT 3 — CHEEK CLOSE-UP (3.2–5.2s)\nIn one single continuous motion her phone arm brings the phone right up to her cheek until the lens is about 15 cm from her face, and at that same moment she whispers, intimate and a little proud: \"The skin.\"\nThe frame is filled by her cheek, nose and eye corner: dense freckles, visible pores, fine golden peach fuzz along her jawline, a faint sunburn flush, dried salt droplets, natural sheen on her nose, one wet hair strand stuck across her cheekbone, the gold cross glinting at the bottom edge. The autofocus hunts for a split second, then snaps sharp onto her freckles exactly as the word lands, and the focus gently breathes after. Her free fingertips glide slowly across her cheekbone. Her eyes flick from her own screen to the lens with a sly little smile. The frame keeps shaking the whole time.\nThis is the phone physically moving toward her face. Never a digital zoom, crop or punch-in.\nSound: her voice suddenly close and breathy, damp hair brushing the mic.\n\nBEAT 4 — SKY TILT (5.2–7.4s)\nIn one single continuous motion her phone arm pulls the phone back to full arm's length, about 60 cm, and tilts it upward so the bright milky sky and palm fronds fill the top half of the frame. In the same motion she lifts her chin up into the light, eyes half-closing, lips softly parted, her free palm opening upward toward the sky. At that same moment, dreamy and slow, she says: \"The lighting.\"\nThe bright sky makes the auto-exposure dip her face slightly darker; then, as she lowers the phone back to her face, the exposure slowly and silently rolls back to normal and her eyes return to the lens. She stays fully in frame.\n\nBEAT 5 — WIDE-LENS SPIN (7.4–10.4s)\nHer phone thumb taps the front camera's wide-view button and the frame instantly snaps wider in one single step, showing more of her body and the beach. Then she slowly spins on her bare feet about 120 degrees to her left, like a playful tour guide, her free hand making a loose sweeping gesture at waist height. She stays roughly centred while the beach club rotates behind her: the row of cream umbrellas and teal loungers, the thatched cabana bar where a waiter in a white shirt walks past carrying a tray of drinks, a couple strolling along the waterline, swimmers in the turquoise surf, palms bending in the wind. While she spins, with quiet wonder, she says: \"The whole environment.\"\nSound: bare feet twisting in sand, the wind changing on the mic as she turns, the surf getting louder as she faces the sea.\n\nBEAT 6 — THE REVEAL (10.4–13.4s)\nShe stops turning with the sea and palms behind her. The camera is at its stillest here, only a faint handheld tremor. A small exhale through her nose, a half-second pause, then a playful mock-dramatic movie-confession look: a tiny pout, a slow theatrical blink, her free fingertips touching the freckles on her cheek, then falling away, one shoulder lifting in a small shrug. Softly, tender with a twinkle in her eye, she says: \"All of it is AI. Even me.\"\n\nBEAT 7 — THE PROBLEM (13.4–17.2s)\nHer phone thumb taps the wide-view button again and the frame instantly snaps back to a normal close head-and-shoulders selfie. The arm shake returns. Brows pinched, warm and honest with a quiet frustration, a slow small head shake, a gust of wind blowing a damp strand across her mouth which she leaves there, she says: \"And nobody... is teaching you the actual steps behind them.\"\nRight after the line she draws in a breath and parts her lips, as if about to deliver the big answer herself.\n\nBEAT 8 — THE INTERRUPTION (17.2–18.2s)\nSilence. Before she can speak, a giant pale-blonde mushroom of hair slowly rises into the top-right corner of the frame from behind her right shoulder, like a moon coming up over the horizon. The autofocus jumps to the frizzy hair and her face goes soft for a moment. She freezes mid-breath, mouth still slightly open, eyes sliding sideways toward the hair without moving her head.\nSound: a quick rustle of linen, then a loud, wet, nasal inhale right next to the mic.\n\nBEAT 9 — HIS LINE (18.2–20.4s)\nHis face slides fully into the selfie beside and slightly behind hers, uncomfortably close to the lens, his cheek near her ear. The autofocus snaps onto him in half a second: every pore on his pink sunburned nose, red veins in the whites of his bulging eyes, individual waxed hairs in the mustache curls. He stares dead into the lens without blinking, completely heroic and serious, and in the funniest weird voice he says: \"But... I wiiill.\"\nDelivery: the first word comes out tiny, high and squeaky; then a full one-second dramatic pause in which his eyes widen even further and his mustache twitches once; then the final stretched word comes out long, thin, nasal and reedy with a wobbly vibrato, an upward voice crack in the middle of it, and a faint whistle through the mustache.\nOn the final word he gives one slow, solemn nod. His whole mushroom of hair bounces as one solid block and settles a beat late.\n\nBEAT 10 — DEADPAN + HARD OUT (20.4–22.0s)\nNo more words from anyone.\nShe slowly turns her head to look at him, completely deadpan, lips pressed, one eyebrow slowly climbing. At the same slow speed he turns his head to look back at her, unblinking, mustache twitching once. They hold silent eye contact for one full second, faces about 15 cm apart, both now in profile to the lens. Only waves and wind can be heard.\nBehind them, out of focus, a man on a lounger slowly lowers his drink and stares at the back of the man's head.\nThen she breaks: a sudden snort through her nose bursts into a real, helpless laugh. She turns her face away from him, free hand over her mouth. Her phone arm jolts with the laugh and the frame bounces and tilts.\nHard cut at that instant, mid-laugh, mid-motion. No hold, no fade, no black frame.\n\n=== CAMERA BEHAVIOUR (nothing else is allowed) ===\n\nContinuous unsteady one-handed front-camera selfie from start to finish. Allowed, each only where the timeline places it: the rise to standing with a late correction, one frame-edge clip, one horizon tilt, the physical move in to her cheek, the pull-back and tilt up to the sky, the wide-view snap out and the snap back in, the slow spin, the auto-exposure dips on the sky, the autofocus hunt on her freckles, the autofocus jump to his hair and snap to his face, the laugh bounce, and the single hard cut at the end.\n\nNever: any other cut, whip pan, motion smear, slow motion, speed ramp, smooth digital zoom, punch-in, crop, stabilisation, colour grading, transitions, whooshes, comedy sound effects, laugh tracks, music, subtitles, captions, on-screen text, a hand or thumb covering the lens, a rear-camera flip, the man touching the phone, cartoon physics.\n\n=== REALISM RULES ===\n\nFACES ARE NEVER SMOOTH. Both faces always show visible pores, freckles, peach fuzz, sunburn, small unevenness and natural sheen, most of all in her cheek close-up and his close-up. No smoothing, no retouching, no beauty filter, no waxy or plastic skin. This is the single most important rule.\n\nReal iPhone front-camera footage that matches the texture of Image 1: fine natural sensor noise over the whole frame, slight over-sharpening halos, mild smart-HDR look, light compression, slight softness at the frame edges.\n\nObvious handheld: constant arm drift, small dips, late corrections, horizon never level for long. The only near-still moments are her reveal and the silent stare.\n\nEvery movement has a visible beginning, middle and end. No one teleports: she stands by pushing up, turns by turning her feet, and his hair rises into frame before his face slides in.\n\nTHE LIGHT NEVER CHANGES. Soft overcast daylight throughout: milky white sky, diffuse shadowless light, cool-neutral tone, a faint teal bounce from the towels. No sun breaks through. Every brightness change is only the phone's auto-exposure: slow, gradual and silent. No flash, no light pop, no white frame.\n\nWind: light while she sits, lifting her damp strands once she stands, a gust across her mouth during her last line. His mushroom hair moves as one heavy frizzy mass with flyaways flickering at the edges.\n\n=== BACKGROUND LIFE ===\n\nReal people moving at natural real-time speed for the whole video, never frozen, never looping, never looking at the camera, faces small and softly out of focus: a waiter in a white shirt walking a tray between loungers, a woman shaking sand out of a teal towel, a man reapplying sunscreen on a daybed, a couple strolling along the waterline, two swimmers bobbing in the low surf, a child running toward the water far away, umbrella canvas flapping, palm fronds swaying.\n\n=== AUDIO ===\n\nRaw iPhone front-mic sound only: thin, slightly boxy, light auto-gain pumping, grip and handling noise, wind hitting the mic, no denoising. Camera moves, the lens snaps, focus changes and exposure changes are all silent.\n\nAmbience: waves breaking and hissing up the sand, palm fronds, umbrella canvas, indistinct beach chatter with one distant laugh, glasses clinking at the cabana bar, a gull far off, towel rustle and sand shifting when she stands, bare feet twisting in sand during the spin, a linen rustle as he rises into frame. After his line, a full second of near-silence with only waves and wind; the silence is part of the joke.\n\n=== VOICES ===\n\nTHE WOMAN: early 20s, American, soft low-mid pitch, silky with a slight warm rasp, relaxed cadence. Light vocal fry at the ends of phrases, small natural breaths, a soft mouth click right before her cheek close-up. Amused in her first line, a breathy whisper in the close-up, dreamy on the sky tilt, quietly amazed during the spin, tender and playful in the reveal, honest and warm in her last line. Her final laugh is a sudden nose-snort that turns into a real, helpless, unpolished laugh that makes the mic gain pump.\n\nTHE MAN: the funniest weird real human voice: high, thin, squeaky and nasal, with a faint lisping whistle through the mustache. The overly solemn cadence of a stage magician revealing his greatest trick. Too close to the mic and slightly too loud, so the auto-gain ducks. He never laughs and never smiles while speaking.",
+      "photos": [],
+      "video": {},
+      "sha256": "cc54d9a0c5c15f374224c9617d6ed4f9bf2df4218970c30498ff33f96d3640c1"
+    },
+    {
+      "id": "2111106085977497619",
+      "source": "https://x.com/abxxai/status/2111106085977497619",
+      "createdAt": "Fri Oct 16 14:44:48 +0000 2026",
+      "text": "I hope you've found this thread helpful.\n\nFollow me @abxxai for more.\n\nLike &amp; Repost the post to help others:",
+      "photos": [],
+      "video": {},
+      "sha256": "729ce9c26a7f0b6da88154c3949f6125c148c7f83dfa81905d8526da8d3b4899"
+    }
+  ],
+  "raw_sha256": "4ca47addeb15301f5281ba0bf3e5a2e1acbb38d8f60b5940f4a4a6f049859a7c",
+  "captured": "2026-10-16",
+  "review": {
+    "prompt_posts": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "mechanism": "Posts 3–5 establish the woman, environment and first frame; post 6 binds four inputs and directs a continuous selfie. Standing changes camera height, a physical phone move reveals skin, a tilt demonstrates lighting, a turn reveals the setting, then a second speaker enters behind her shoulder. Phone ownership, free-hand assignment, focus, microphone distance and the silent reciprocal reaction are coordinated with the spoken beats.",
+    "limitations": [
+      "The first-frame text in post 5 is visibly duplicated and spliced mid-word (\"falls ovA tightly...\"). It also specifies an animal-print swimsuit rather than the floral linen dress in the character sheet and video. Preserve the archive, but reconcile these defects before adaptation.",
+      "Eye colour shifts from hazel-amber in the sheet to hazel-green in the video. Choose the accepted identity image as authority rather than merging incompatible descriptions.",
+      "Image 4 is a separate man reference, but this thread exposes no new man-sheet prompt or attachment. The October 9 mustache-character thread is a related design example, not proof of which exact file was attached here.",
+      "The source requests 22 seconds at 9:16. Reader metadata reports an attached 23.05-second, 1920x1080 (16:9) video. Do not assert that the published result follows all requested timing or framing.",
+      "The final 1.6 seconds contain two head turns, a full one-second stare and a laugh. Time that performance before production; the written window is tight. The 16,008-character post is reference material, not a known-valid request for every provider endpoint.",
+      "The permanent unblinking eyes and unusual male voice are the joke, not realism defaults. Raw phone noise, weak framing and exposure changes suit this setting; they do not transfer to an HD newsroom.",
+      "The thread attributes direction to Opus and Fish Creative MCP, but it does not include a complete agent conversation, invocation settings or controlled comparison. Source prompts/media metadata were read; output performance and sound were not auditioned."
+    ],
+    "output_playback_verified": false
+  }
+}

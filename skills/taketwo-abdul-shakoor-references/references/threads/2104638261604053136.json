@@ -1,0 +1,83 @@
+{
+  "id": "2104638261604053136",
+  "date": "2026-09-28",
+  "profile_date": "2026-09-28T18:23:58.000Z",
+  "title": "POV: you asked Claude Opus 5.5 for a Grok 4.7 launch video and it came back better than the real one. by @abxxai(Abdul Shakoor)",
+  "posts": [
+    {
+      "id": "2104638261604053136",
+      "source": "https://x.com/abxxai/status/2104638261604053136",
+      "createdAt": "Mon Sep 28 18:23:58 +0000 2026",
+      "text": "POV: you asked Claude Opus 5.5 for a Grok 4.7 launch video and it came back better than the real one.\n\n@xai you can have this one. Free. Prompt below👇 https://t.co/olSrgWixDJ",
+      "photos": [],
+      "video": {
+        "type": "video",
+        "url": "https://t.co/olSrgWixDJ",
+        "expandedUrl": "https://x.com/abxxai/status/2104638261604053136/video/1",
+        "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2104638221334548480/img/HPmwbCfqDMgsLSJa.jpg",
+        "displayUrl": "pic.x.com/olSrgWixDJ",
+        "indices": [
+          151,
+          174
+        ],
+        "alt": null,
+        "width": 1920,
+        "height": 1080,
+        "largeWidth": 1920,
+        "largeHeight": 1080,
+        "aspectRatio": [
+          16,
+          9
+        ],
+        "durationMs": 40000,
+        "sources": [
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104638221334548480/vid/avc1/1920x1080/7eOh_jRREeaMhS8K.mp4?tag=16",
+            "bitrate": 10368000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104638221334548480/vid/avc1/1280x720/A1bqcE-injlURp6F.mp4?tag=16",
+            "bitrate": 2176000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104638221334548480/vid/avc1/640x360/0hCW_9KHyqYcmRgi.mp4?tag=16",
+            "bitrate": 832000
+          },
+          {
+            "contentType": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2104638221334548480/vid/avc1/480x270/Z6_6CugmH_ePLMNz.mp4?tag=16",
+            "bitrate": 288000
+          },
+          {
+            "contentType": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2104638221334548480/pl/1OzA8Z8Ded4jk1KK.m3u8?tag=16&v=cfc",
+            "bitrate": 0
+          }
+        ]
+      },
+      "sha256": "d9c97d79470f77fc7a8405e5cca1e7424b73eecc28a2de98b28b0dafdc2cae32"
+    },
+    {
+      "id": "2104638273662620157",
+      "source": "https://x.com/abxxai/status/2104638273662620157",
+      "createdAt": "Mon Sep 28 18:24:01 +0000 2026",
+      "text": "Make a 40-second launch film for Grok 4.7 (released Sept 21, 2026), 1920x1080, 60fps, pure code.\n\nResearch first: verify every fact and benchmark from real sources. Put nothing on screen you can't cite.\n\nStyle: black and white only, xAI look. Wide heavy font (Archivo, width 125, weight 800) for headlines, Geist for UI. Use the real Grok logo. Every transition is the Grok slash sweeping across the frame.\n\nStructure (120 BPM, 20 bars, something happens on every beat):\n0-8s: an eclipse ignites. \"Some problems take hours.\" A timer races. \"Grok 4.7 was trained for them.\" A slash cuts the eclipse and it becomes the Grok logo on the first hit.\n10-20s: a Grok Build terminal. A prompt types. Plan. Search. Build (8 agents in parallel). Verify.\n20-24s: breakdown. Code lines pull back into a galaxy. Counter to 500K tokens.\n24-28s: word slams: Coding. Agents. Knowledge work. Then half a beat of silence.\n28-32s: drop. Benchmark bars slam in, with the source on screen.\n32-40s: pricing, \"Available now\", then the logo end card.\n\nBuild: one HTML file where every frame is computed from time (seek(t)), animated with spring physics. Compose the music yourself in Python at 120 BPM with a breakdown and a drop. Place every sound effect on its beat. Render with Playwright, 4 subframes per frame for motion blur, encode with ffmpeg. Check one frame per beat before the full render.",
+      "photos": [],
+      "video": {},
+      "sha256": "715aece03ffded3ea2e0608fbb41cdb2276e70cc070615e7bf6f8efe0f27a5c0"
+    },
+    {
+      "id": "2104640598347309141",
+      "source": "https://x.com/abxxai/status/2104640598347309141",
+      "createdAt": "Mon Sep 28 18:33:15 +0000 2026",
+      "text": "@xai @elonmusk you can have this one for FREE!! 🔥",
+      "photos": [],
+      "video": {},
+      "sha256": "9d6b69ba2ce5c15f83e7b55a375b16f84322f2f40580d6540240ec8c62f19589"
+    }
+  ],
+  "raw_sha256": "1d773d360f5a3dcc1aa49c73a89076dd06686ed341e269c251f6221a328c0e81"
+}

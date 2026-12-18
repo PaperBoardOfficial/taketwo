@@ -1,0 +1,2082 @@
+{
+  "source": "https://www.everestchris.com/components",
+  "captured_at": "2026-10-19",
+  "family_count": 69,
+  "variant_count": 207,
+  "index_sha256": "d68c4b5dd859d91de59d58c89d4743bd41a4a14e0d2f45a7674ba4360f20c749",
+  "scope": "Every family and linked variant on the captured public catalogue. Taketwo-authored use cases; source names, variant labels and URLs retained for discovery. Source code, prompts, projects and media remain on the linked site.",
+  "inspection": "All 207 variant pages returned HTTP 200 and matching family titles with code and project links. Each family shared its code/project URLs across its three variants. Full code was previously inspected for the five entries marked page_metadata_and_code.",
+  "review_limit": "No demo playback or adaptation render. Source names, model versions, interface content and performance claims are examples, not verified current product facts. Use cases describe candidate applications, not measured quality gains.",
+  "entries": [
+    {
+      "slug": "chat-prompt",
+      "name": "Chat prompt",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/chat-prompt",
+      "variants": [
+        {
+          "id": 0,
+          "label": "ChatGPT",
+          "page": "https://www.everestchris.com/components/chat-prompt",
+          "page_sha256": "f460102b4cfe9078d93aebed1c1bdde7d1f68fad8d9c6a61072d33903d05f324"
+        },
+        {
+          "id": 1,
+          "label": "Claude",
+          "page": "https://www.everestchris.com/components/chat-prompt/1",
+          "page_sha256": "20d9e5b9d24fb89e8012720ade4723b04dc4ff6a6e58a1f24b27d8fdba78f666"
+        },
+        {
+          "id": 2,
+          "label": "Gemini",
+          "page": "https://www.everestchris.com/components/chat-prompt/2",
+          "page_sha256": "b289c04211a223c6f0a91ab1472be87427d94ae989d8a53770f7f0ecd379ae0e"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/chat-prompt.html.txt?v=dc7fc113509f",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/chat-prompt.zip?v=9039909016b0",
+      "use_when": "Show a question becoming an answer inside a familiar chat interface.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "composer-bar",
+      "name": "Composer bar",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/composer-bar",
+      "variants": [
+        {
+          "id": 0,
+          "label": "ChatGPT",
+          "page": "https://www.everestchris.com/components/composer-bar",
+          "page_sha256": "13ad5ffe3a61128ef99b145384be88080fa29a1e385a81ea11e21a000ec6f8e0"
+        },
+        {
+          "id": 1,
+          "label": "Claude",
+          "page": "https://www.everestchris.com/components/composer-bar/1",
+          "page_sha256": "6e48731f0fe82d8ca860f9f1094dd94299c4ac7f6643d782b1aaba3374727e60"
+        },
+        {
+          "id": 2,
+          "label": "Grok",
+          "page": "https://www.everestchris.com/components/composer-bar/2",
+          "page_sha256": "e1ea3da4d8a8d11f08a745d6f875b29f1352b92a0503a697bbec9ad5663cb0fd"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/composer-bar.html.txt?v=828fe848d36e",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/composer-bar.zip?v=7f8ca6c846ad",
+      "use_when": "Focus attention on the input, attached material and send action without a full app window.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "model-picker",
+      "name": "Model picker",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/model-picker",
+      "variants": [
+        {
+          "id": 0,
+          "label": "ChatGPT (GPT-6 Astra / Sol / Luna)",
+          "page": "https://www.everestchris.com/components/model-picker",
+          "page_sha256": "fbd16f8fce3f9c3f2a85f881eac81c23a0e7857e9a27fafc2e05404bd16391f2"
+        },
+        {
+          "id": 1,
+          "label": "Claude (Opus / Sonnet / Haiku 5.5)",
+          "page": "https://www.everestchris.com/components/model-picker/1",
+          "page_sha256": "4ac54f068e8146081c3d26882f6264a424e2c9112b8e9053a344dd04af9f55cd"
+        },
+        {
+          "id": 2,
+          "label": "Codex effort (low to xhigh)",
+          "page": "https://www.everestchris.com/components/model-picker/2",
+          "page_sha256": "449af7ea367ada0fd7df10b633dc58b500ba10d02dd0529dd6da9db42a15c6f8"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/model-picker.html.txt?v=7e3ca71545a9",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/model-picker.zip?v=0bbee242a5ee",
+      "use_when": "Explain a choice by opening a menu, selecting an option and showing the selection stick.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "terminal-run",
+      "name": "Terminal run",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/terminal-run",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Claude Code",
+          "page": "https://www.everestchris.com/components/terminal-run",
+          "page_sha256": "219fa5d9392b1cc40c899b6a356b6003793f02a310a6c2000561fea21de9424f"
+        },
+        {
+          "id": 1,
+          "label": "Codex CLI",
+          "page": "https://www.everestchris.com/components/terminal-run/1",
+          "page_sha256": "31bd8a9f34894e4a759152997703e7d7e7e509718fcab1b95ed1757ad978f3b6"
+        },
+        {
+          "id": 2,
+          "label": "Gemini CLI",
+          "page": "https://www.everestchris.com/components/terminal-run/2",
+          "page_sha256": "597994b90efc67c6c33f388b2377faf691b3a2a7b758a2fde5b2b97274b42cbe"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/terminal-run.html.txt?v=3299155c57ea",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/terminal-run.zip?v=dae6e8b419d1",
+      "use_when": "Make a developer task legible through commands, tool activity and a clear completion state.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "coding-app",
+      "name": "Coding app",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/coding-app",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Codex app",
+          "page": "https://www.everestchris.com/components/coding-app",
+          "page_sha256": "75ef103ff7c4075e0a6fd5404656b1d7f63fec278dd3d38e542ff2803d6c52f5"
+        },
+        {
+          "id": 1,
+          "label": "Projects in Claude Code",
+          "page": "https://www.everestchris.com/components/coding-app/1",
+          "page_sha256": "92de0c7cf73751e54cdad4106a7992401892991aa50e4a805ea918b53782b9dc"
+        },
+        {
+          "id": 2,
+          "label": "Cursor",
+          "page": "https://www.everestchris.com/components/coding-app/2",
+          "page_sha256": "0de43b945c0710dbbff2900d8d715d424c4f0ab0a24863af0dafc4687dbe62f0"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/coding-app.html.txt?v=46c0bb91bcb8",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/coding-app.zip?v=b13cdfd4ab82",
+      "use_when": "Keep an active task in context while its work and status change in a desktop app.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "agent-notification",
+      "name": "Agent notification",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/agent-notification",
+      "variants": [
+        {
+          "id": 0,
+          "label": "dots",
+          "page": "https://www.everestchris.com/components/agent-notification",
+          "page_sha256": "4a498aee6e233777b27a87788c7e7053d1451d34b86e4dbd8a9461e759c70ca6"
+        },
+        {
+          "id": 1,
+          "label": "Grok Bot",
+          "page": "https://www.everestchris.com/components/agent-notification/1",
+          "page_sha256": "d3004c15ab25ef0cf688617776b1d50991f22a620723605ff38767cfcd97bfd8"
+        },
+        {
+          "id": 2,
+          "label": "Muse",
+          "page": "https://www.everestchris.com/components/agent-notification/2",
+          "page_sha256": "ad9f9f8a2a65362464e30b3654ba924fe71fd1e1e942366e2aa61c526ba78e56"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/agent-notification.html.txt?v=9280e4dd4ba8",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/agent-notification.zip?v=94fe31f75e91",
+      "use_when": "Reveal a completed task or timely update through a notification and closer framing.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "agent-chat-thread",
+      "name": "Agent chat thread",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/agent-chat-thread",
+      "variants": [
+        {
+          "id": 0,
+          "label": "dots in iMessage",
+          "page": "https://www.everestchris.com/components/agent-chat-thread",
+          "page_sha256": "a8d100dae09c9e8cf3c3cfa5bd95738bb3d1c3823a6a267a68cc1ab9c7d8c76f"
+        },
+        {
+          "id": 1,
+          "label": "Grok Bot in Slack",
+          "page": "https://www.everestchris.com/components/agent-chat-thread/1",
+          "page_sha256": "9c291370bb7efb0718035d1cb8d62c1196f70d430c7d8290315d21d14b37af67"
+        },
+        {
+          "id": 2,
+          "label": "Muse in WhatsApp",
+          "page": "https://www.everestchris.com/components/agent-chat-thread/2",
+          "page_sha256": "744fbd5d7c3e95a31424fde475e3a8f981492e9afaab522d272434f077aa4a57"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/agent-chat-thread.html.txt?v=0bf93863e173",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/agent-chat-thread.zip?v=68fc49fdd995",
+      "use_when": "Connect a request to its outcome through a short messaging exchange.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "browser-agent",
+      "name": "Browser agent",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/browser-agent",
+      "variants": [
+        {
+          "id": 0,
+          "label": "ChatGPT agent",
+          "page": "https://www.everestchris.com/components/browser-agent",
+          "page_sha256": "7bb9e86e415b8f1191ec1c4456904ae6c645c3dff0695a1bfc902ce8ae9208ea"
+        },
+        {
+          "id": 1,
+          "label": "Claude in Chrome",
+          "page": "https://www.everestchris.com/components/browser-agent/1",
+          "page_sha256": "d1f5e0a6402fcd832ee3ae76a9b2a4b9ba4d936e3b64b2c4f7125c260acc2691"
+        },
+        {
+          "id": 2,
+          "label": "Perplexity Comet",
+          "page": "https://www.everestchris.com/components/browser-agent/2",
+          "page_sha256": "7564d973c25647c9f93b19ff215e63c665a74eedfb58d7d29d306120d56337df"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/browser-agent.html.txt?v=64f4edc2318a",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/browser-agent.zip?v=0ea8db709312",
+      "use_when": "Explain a browser workflow through visible clicks and accumulating completed steps.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "diff-card",
+      "name": "Diff card",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/diff-card",
+      "variants": [
+        {
+          "id": 0,
+          "label": "GitHub PR",
+          "page": "https://www.everestchris.com/components/diff-card",
+          "page_sha256": "2a9adbe67d34617c0f508fd8d65980366fa8df9de202b6f816bac6bc42380a1f"
+        },
+        {
+          "id": 1,
+          "label": "Cursor review",
+          "page": "https://www.everestchris.com/components/diff-card/1",
+          "page_sha256": "625ebd27ba4f982e28fe31c6a1871c9707732933d81cc8041c92d79ec02ee36d"
+        },
+        {
+          "id": 2,
+          "label": "Codex code review",
+          "page": "https://www.everestchris.com/components/diff-card/2",
+          "page_sha256": "c446d4961cfbd7058b513eac9f5bc29cfd8f0cbec8fcfc3ca1a1f228fddcf1ad"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/diff-card.html.txt?v=27900b588b53",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/diff-card.zip?v=6d5e7aadf963",
+      "use_when": "Show what changed in code, with additions, removals and a final review state.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "artifact-panel",
+      "name": "Artifact panel",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/artifact-panel",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Claude artifact",
+          "page": "https://www.everestchris.com/components/artifact-panel",
+          "page_sha256": "087c35fb1a7f11c11979c98c5d6eb9052014ec53771a11789e6a05dc2ebe9346"
+        },
+        {
+          "id": 1,
+          "label": "ChatGPT canvas",
+          "page": "https://www.everestchris.com/components/artifact-panel/1",
+          "page_sha256": "ddf1a4ef4753d40d40741dbcce0e7da761bfa9436e7615cedb3e273949636fb0"
+        },
+        {
+          "id": 2,
+          "label": "Gemini canvas",
+          "page": "https://www.everestchris.com/components/artifact-panel/2",
+          "page_sha256": "69111ce8078910df522264a1eedbac27349335121434be8b9397b9cdee0033d1"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/artifact-panel.html.txt?v=e4481b007962",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/artifact-panel.zip?v=d9018229e935",
+      "use_when": "Keep the request visible while the resulting artifact opens beside it.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "sourced-answer",
+      "name": "Sourced answer",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/sourced-answer",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Perplexity",
+          "page": "https://www.everestchris.com/components/sourced-answer",
+          "page_sha256": "f297935aa93c4e12e1c9ccde7ed36fa303c9b9a79d2c148ab1f3c4f7648141c7"
+        },
+        {
+          "id": 1,
+          "label": "ChatGPT search",
+          "page": "https://www.everestchris.com/components/sourced-answer/1",
+          "page_sha256": "767c7d66627dab322470fae09aa6bafdd828c4661a636f9d4e31eda2e1d71122"
+        },
+        {
+          "id": 2,
+          "label": "Gemini Deep Research",
+          "page": "https://www.everestchris.com/components/sourced-answer/2",
+          "page_sha256": "6f1c4e1f2e698a51a23e15f7858d8ae51abbf05572ea6d42258ebeba8dc7427f"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/sourced-answer.html.txt?v=c431080d37b2",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/sourced-answer.zip?v=88a538211ed1",
+      "use_when": "Connect an explanation to citations as its statements appear.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "approval-gate",
+      "name": "Approval gate",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/approval-gate",
+      "variants": [
+        {
+          "id": 0,
+          "label": "dots approval",
+          "page": "https://www.everestchris.com/components/approval-gate",
+          "page_sha256": "113080c6d928e9521bfadbd507a2ed52ad89017e5a1d51f236347af3b255bbf9"
+        },
+        {
+          "id": 1,
+          "label": "Claude Code permission",
+          "page": "https://www.everestchris.com/components/approval-gate/1",
+          "page_sha256": "e6077414184d205836fef548f3d5be486caf75b80bf017d95cb0d934c118fe7d"
+        },
+        {
+          "id": 2,
+          "label": "Codex sandbox",
+          "page": "https://www.everestchris.com/components/approval-gate/2",
+          "page_sha256": "98aad1719f789d30fd3daf29d252565cfe69aff874f95c702b4e77587cf8e2df"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/approval-gate.html.txt?v=2b9c984def84",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/approval-gate.zip?v=cb36f4bf39a8",
+      "use_when": "Make a permission decision visible before showing the workflow resume.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "usage-meter",
+      "name": "Usage meter",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/usage-meter",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Claude",
+          "page": "https://www.everestchris.com/components/usage-meter",
+          "page_sha256": "e5c20957f1e6e9fb48e272574e3426d1c458e476adb283f022a6542b143c618a"
+        },
+        {
+          "id": 1,
+          "label": "Codex",
+          "page": "https://www.everestchris.com/components/usage-meter/1",
+          "page_sha256": "2a1bff5e035d5562d2446f041efa1a3c31132c67b5e8ac5d84f022c1bc775b93"
+        },
+        {
+          "id": 2,
+          "label": "Cursor",
+          "page": "https://www.everestchris.com/components/usage-meter/2",
+          "page_sha256": "bd00e2deb82654f6dfe83eb604f8e8136d07958219d5ef62b0d8bc0cce1cafd2"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/usage-meter.html.txt?v=a1db1f2fb9e5",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/usage-meter.zip?v=7c26a3b0c63d",
+      "use_when": "Explain consumed capacity through changing usage bars and their time windows.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "voice-call",
+      "name": "Voice call",
+      "category": "Product UI",
+      "page": "https://www.everestchris.com/components/voice-call",
+      "variants": [
+        {
+          "id": 0,
+          "label": "dots call",
+          "page": "https://www.everestchris.com/components/voice-call",
+          "page_sha256": "2aaaf9225c4e598f9431085506d7446b591a48858590680e084bae48f28292dd"
+        },
+        {
+          "id": 1,
+          "label": "ChatGPT Voice",
+          "page": "https://www.everestchris.com/components/voice-call/1",
+          "page_sha256": "725eee1312633abfb8f7fa7b16df76b2999ddda8119ca2ca8aa56be2833dd102"
+        },
+        {
+          "id": 2,
+          "label": "Gemini Live",
+          "page": "https://www.everestchris.com/components/voice-call/2",
+          "page_sha256": "9ce771a6bb831ee23b517ace734cd0fb7881bee59474be52b0ffc892dcd245c5"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/voice-call.html.txt?v=edd79c338d8b",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/voice-call.zip?v=584f2cddf39a",
+      "use_when": "Pair a voice interaction with a call interface, waveform and readable response.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "prompt-to-result",
+      "name": "Prompt to result",
+      "category": "Prompts and results",
+      "page": "https://www.everestchris.com/components/prompt-to-result",
+      "variants": [
+        {
+          "id": 0,
+          "label": "App (Codex)",
+          "page": "https://www.everestchris.com/components/prompt-to-result",
+          "page_sha256": "a3c92fef1fbf71e552f9355e7831445b968d53a3b482f5764d2a48f0ead73f3b"
+        },
+        {
+          "id": 1,
+          "label": "3D scene (Codex + Blender)",
+          "page": "https://www.everestchris.com/components/prompt-to-result/1",
+          "page_sha256": "2af9026a224c6b6c03808fb30aa1dd092cffa73fbcae6edec148695014fe04d6"
+        },
+        {
+          "id": 2,
+          "label": "Image (ChatGPT Images)",
+          "page": "https://www.everestchris.com/components/prompt-to-result/2",
+          "page_sha256": "9726abb6c091351fffd5fd795edd28da6e60086b6b9d6f75ce56521274205ff4"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/prompt-to-result.html.txt?v=aba4601dc668",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/prompt-to-result.zip?v=09a5dd14563f",
+      "use_when": "Connect a specific input to the app, image or scene it produced.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "prompt-reveal",
+      "name": "Prompt reveal",
+      "category": "Prompts and results",
+      "page": "https://www.everestchris.com/components/prompt-reveal",
+      "variants": [
+        {
+          "id": 0,
+          "label": "One-liner",
+          "page": "https://www.everestchris.com/components/prompt-reveal",
+          "page_sha256": "f064b0f559bb34c040d09454291ce04589038d4f7d13aa1f96d96aadc7bbba9c"
+        },
+        {
+          "id": 1,
+          "label": "Long prompt that scrolls",
+          "page": "https://www.everestchris.com/components/prompt-reveal/1",
+          "page_sha256": "bd4671bcb8882c6cbcaffeb32e918ebc4b7ff2a0ebe2cdc872271689e2ae7ac4"
+        },
+        {
+          "id": 2,
+          "label": "Prompt with attached files",
+          "page": "https://www.everestchris.com/components/prompt-reveal/2",
+          "page_sha256": "f6eaa73e4c9f8ae941b0fe7464a7894e5fc34de547c2613eaec747f3f59cd246"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/prompt-reveal.html.txt?v=b800f58ff33a",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/prompt-reveal.zip?v=24ea5f99ad10",
+      "use_when": "Explain the wording of a prompt by emphasizing the phrases under discussion.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "build-timer",
+      "name": "Build timer",
+      "category": "Prompts and results",
+      "page": "https://www.everestchris.com/components/build-timer",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Minutes",
+          "page": "https://www.everestchris.com/components/build-timer",
+          "page_sha256": "1054670a372f4012dbd37d352d84152442ee12fba6aed865e3b55d58564ec21f"
+        },
+        {
+          "id": 1,
+          "label": "Hours",
+          "page": "https://www.everestchris.com/components/build-timer/1",
+          "page_sha256": "6a76a71b81aa80707a6c7ed6192a759edcc0c05082c68d9f60200788ce60cfe9"
+        },
+        {
+          "id": 2,
+          "label": "Overnight",
+          "page": "https://www.everestchris.com/components/build-timer/2",
+          "page_sha256": "6cc1db04ae4d461b89570251fd0d6d818f109f115bbd0dda313a8d7739b27124"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/build-timer.html.txt?v=f711e386b1cf",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/build-timer.zip?v=f8b5bf2ead9b",
+      "use_when": "Show progress toward a result while preserving elapsed-time context.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "self-check-loop",
+      "name": "Self-check loop",
+      "category": "Prompts and results",
+      "page": "https://www.everestchris.com/components/self-check-loop",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Browser check",
+          "page": "https://www.everestchris.com/components/self-check-loop",
+          "page_sha256": "20403e6e719bb96fe8ef7393111a148ebb28c14e7ffb429626989a5016c9f6d7"
+        },
+        {
+          "id": 1,
+          "label": "Test suite",
+          "page": "https://www.everestchris.com/components/self-check-loop/1",
+          "page_sha256": "e255ef84f819ce20a6709493ab3e5fcf8abab18461acf32ee2de312749d094d5"
+        },
+        {
+          "id": 2,
+          "label": "Game playtest",
+          "page": "https://www.everestchris.com/components/self-check-loop/2",
+          "page_sha256": "9b26e1277f40c3b3cb0eb50a69abbac24b750077e3c8b0e352c203b13ee23bc7"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/self-check-loop.html.txt?v=a625d7bb08dc",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/self-check-loop.zip?v=859fa5cf80d7",
+      "use_when": "Show an observable defect, the correction and the subsequent check.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "fail-marker",
+      "name": "Fail marker",
+      "category": "Prompts and results",
+      "page": "https://www.everestchris.com/components/fail-marker",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Wrong answer in chat",
+          "page": "https://www.everestchris.com/components/fail-marker",
+          "page_sha256": "29382302d76e93dff8a0803db3b56b9f42e832b209fc4fe6e37253af92d86ec8"
+        },
+        {
+          "id": 1,
+          "label": "Broken app",
+          "page": "https://www.everestchris.com/components/fail-marker/1",
+          "page_sha256": "6395b9d6b00d445af9d5996486adf8b33090fb4a6f6d2f7d46306abec07f2844"
+        },
+        {
+          "id": 2,
+          "label": "Terminal error",
+          "page": "https://www.everestchris.com/components/fail-marker/2",
+          "page_sha256": "2561900eeb12bb1bdf180b1a4bd1112cee3c1f577bacb9ae774ed184d0ddbb05"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/fail-marker.html.txt?v=a632021831fe",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/fail-marker.zip?v=9e10d97a87ba",
+      "use_when": "Direct attention to a failure in an answer, interface or terminal output.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "build-gallery",
+      "name": "Build gallery",
+      "category": "Prompts and results",
+      "page": "https://www.everestchris.com/components/build-gallery",
+      "variants": [
+        {
+          "id": 0,
+          "label": "2x2 grid",
+          "page": "https://www.everestchris.com/components/build-gallery",
+          "page_sha256": "1c2df4aa77419eef11e310347e30cff71ca05e6d24face1b9eded433d30dc5f8"
+        },
+        {
+          "id": 1,
+          "label": "Horizontal reel",
+          "page": "https://www.everestchris.com/components/build-gallery/1",
+          "page_sha256": "3ef008c2418ad9b9d93989af8f5dc20bccc675941e46c3e6f145fae4e615ebd7"
+        },
+        {
+          "id": 2,
+          "label": "Single hero",
+          "page": "https://www.everestchris.com/components/build-gallery/2",
+          "page_sha256": "1435457c0c9aea1f72d1f81bd35b12a8fa37776849bedb4ea98004497384bc08"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/build-gallery.html.txt?v=2aea593338cd",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/build-gallery.zip?v=b13919c9eec7",
+      "use_when": "Compare several completed creations while retaining creator credit.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "live-deploy",
+      "name": "Live deploy",
+      "category": "Prompts and results",
+      "page": "https://www.everestchris.com/components/live-deploy",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Vercel",
+          "page": "https://www.everestchris.com/components/live-deploy",
+          "page_sha256": "16898398a7db1da7c3705fa4d521e09f403dcf7f5e5bb9fc0ee4bd037aa1c7cd"
+        },
+        {
+          "id": 1,
+          "label": "ChatGPT Sites",
+          "page": "https://www.everestchris.com/components/live-deploy/1",
+          "page_sha256": "824b700ea635e73f264e9782f5f3287979cd89fc0d6e3add0477527459870991"
+        },
+        {
+          "id": 2,
+          "label": "Claude publish",
+          "page": "https://www.everestchris.com/components/live-deploy/2",
+          "page_sha256": "bb50554848bac8f5cb5f19e6db04d81dba561824e95232dbeb1fd7a266856c95"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/live-deploy.html.txt?v=71bd1c108b5e",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/live-deploy.zip?v=864f98901d78",
+      "use_when": "Show the transition from a local result to a reachable published page.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "subagent-fanout",
+      "name": "Sub-agent fan-out",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/subagent-fanout",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Claude Code",
+          "page": "https://www.everestchris.com/components/subagent-fanout",
+          "page_sha256": "ce3935a7743a3ed7ef42264f8d10f1a3f5082d226e118f839e5543d66160301a"
+        },
+        {
+          "id": 1,
+          "label": "Codex",
+          "page": "https://www.everestchris.com/components/subagent-fanout/1",
+          "page_sha256": "eb94a20141ed1d28f8d5c310f826317a4992533147d73feb5399dab5f2003324"
+        },
+        {
+          "id": 2,
+          "label": "Grok Bot",
+          "page": "https://www.everestchris.com/components/subagent-fanout/2",
+          "page_sha256": "32d3d3529b1de5df40672c8d24a2c26e2eb07e6897d75a6e3a0526696682f73e"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/subagent-fanout.html.txt?v=c1f8d5e96fca",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/subagent-fanout.zip?v=84d3f38d279b",
+      "use_when": "Explain concurrent work through individual task states and their combined result.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "handoff-chain",
+      "name": "Handoff chain",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/handoff-chain",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Voice to dots to Codex",
+          "page": "https://www.everestchris.com/components/handoff-chain",
+          "page_sha256": "11d057c72cf0ffc43fabf1feaba56228a437771fd294bffd7658c7b110be0244"
+        },
+        {
+          "id": 1,
+          "label": "Slack to Grok Bot to Cursor",
+          "page": "https://www.everestchris.com/components/handoff-chain/1",
+          "page_sha256": "417755571ca8e0409c605acb4c8de03b771366ff2665891c5dd7f79825d1c466"
+        },
+        {
+          "id": 2,
+          "label": "Gmail to Muse to Calendar",
+          "page": "https://www.everestchris.com/components/handoff-chain/2",
+          "page_sha256": "0b4f29145ad6fa532a85cbc92899bd7ccf84a9a247a808c96005b4f4eac95b40"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/handoff-chain.html.txt?v=fac7e9589657",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/handoff-chain.zip?v=52643667bb8c",
+      "use_when": "Follow one task across messaging, work and notification surfaces without losing its identity.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "connector-hub",
+      "name": "Connector hub",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/connector-hub",
+      "variants": [
+        {
+          "id": 0,
+          "label": "ChatGPT apps",
+          "page": "https://www.everestchris.com/components/connector-hub",
+          "page_sha256": "891c8731f5dd02b7d77d4fac93e3b2bf9ee72c9201fe1676b397c3ab5342b829"
+        },
+        {
+          "id": 1,
+          "label": "Claude connectors",
+          "page": "https://www.everestchris.com/components/connector-hub/1",
+          "page_sha256": "3ddcbb5f4337b444b3f1269cca338cc076fc9b4ebf8c27d5ad9d8784a795a013"
+        },
+        {
+          "id": 2,
+          "label": "Muse",
+          "page": "https://www.everestchris.com/components/connector-hub/2",
+          "page_sha256": "b787a049791763eeba89e6626191b3dce636d5b63d3177c0d1cce569dc11332c"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/connector-hub.html.txt?v=bffe6fe9e468",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/connector-hub.zip?v=bd54ce213c7e",
+      "use_when": "Show which external services are connected through visible settings changes.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "background-agent",
+      "name": "Background agent",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/background-agent",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Codex cloud",
+          "page": "https://www.everestchris.com/components/background-agent",
+          "page_sha256": "79c11676dd439afeda4212ec0282dfa57856d0e2f3447c101d1533b7b202c42f"
+        },
+        {
+          "id": 1,
+          "label": "Projects in Claude Code",
+          "page": "https://www.everestchris.com/components/background-agent/1",
+          "page_sha256": "b3c0ed2668ed380e1592b9de0f73d57495ad7d51c162876b76576cdc6f6f7536"
+        },
+        {
+          "id": 2,
+          "label": "Cursor background agents",
+          "page": "https://www.everestchris.com/components/background-agent/2",
+          "page_sha256": "f6bc1c38aaf9986dbf60e9329fe0f9edbae2f4096f1ff796023caa8427169dd4"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/background-agent.html.txt?v=602a46f1eaee",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/background-agent.zip?v=c97388362cb5",
+      "use_when": "Explain work continuing away from the device and the eventual completion notice.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "scheduled-run",
+      "name": "Scheduled run",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/scheduled-run",
+      "variants": [
+        {
+          "id": 0,
+          "label": "dots heartbeat",
+          "page": "https://www.everestchris.com/components/scheduled-run",
+          "page_sha256": "988f4de9fd94495504853b002382106aaf950c37c1540cbe8f8337f627b9f386"
+        },
+        {
+          "id": 1,
+          "label": "ChatGPT tasks",
+          "page": "https://www.everestchris.com/components/scheduled-run/1",
+          "page_sha256": "381afa355061a5e02d43c5e3837a334205dcfbb458f1f42447b270dbcd10d01c"
+        },
+        {
+          "id": 2,
+          "label": "Codex automations",
+          "page": "https://www.everestchris.com/components/scheduled-run/2",
+          "page_sha256": "b54079a4ff83d0334235511723827cdfc91e720a9f634a3bb16ccd9e9091a43b"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/scheduled-run.html.txt?v=4ebda531e4e7",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/scheduled-run.zip?v=98f4d0f906e0",
+      "use_when": "Make recurring work understandable on a calendar-like sequence of scheduled events.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "inbox-triage",
+      "name": "Inbox triage",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/inbox-triage",
+      "variants": [
+        {
+          "id": 0,
+          "label": "dots",
+          "page": "https://www.everestchris.com/components/inbox-triage",
+          "page_sha256": "9994b71dc9080863f60548c07f652639a5d0a5df3053ceb76b7390205fbb4ea5"
+        },
+        {
+          "id": 1,
+          "label": "Grok Bot",
+          "page": "https://www.everestchris.com/components/inbox-triage/1",
+          "page_sha256": "4c637924a246f6a751f991d3f6892a332a365f50e2733855dddd916e0a00f09b"
+        },
+        {
+          "id": 2,
+          "label": "Jev confidence scores",
+          "page": "https://www.everestchris.com/components/inbox-triage/2",
+          "page_sha256": "512f183de977ee9784cee33ecd223128e1d4ca415c3c5254ec1d02b6ae1ae75d"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/inbox-triage.html.txt?v=cf1e97c0abc1",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/inbox-triage.zip?v=1dd595807198",
+      "use_when": "Show incoming messages being classified and a selected reply being prepared.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "computer-use",
+      "name": "Computer use",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/computer-use",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Codex driving Blender",
+          "page": "https://www.everestchris.com/components/computer-use",
+          "page_sha256": "1dac41458fe9b8f79ec7639069040e6afda2e1c35c156aa9af391ffb8644a18b"
+        },
+        {
+          "id": 1,
+          "label": "Muse on Mac",
+          "page": "https://www.everestchris.com/components/computer-use/1",
+          "page_sha256": "020e7ded810dfffabc7d03aabdcf04a161e0516de8e6383755dd5d1849372478"
+        },
+        {
+          "id": 2,
+          "label": "Claude",
+          "page": "https://www.everestchris.com/components/computer-use/2",
+          "page_sha256": "ccd88f6b051a2a18b845292806c83aba929497c714ed3d5ea18312a1e78669d8"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/computer-use.html.txt?v=58ca42f4c40b",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/computer-use.zip?v=446c3af66f16",
+      "use_when": "Make desktop interaction visible through a cursor driving the relevant application.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "skill-install",
+      "name": "Skill install",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/skill-install",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Claude Code",
+          "page": "https://www.everestchris.com/components/skill-install",
+          "page_sha256": "5c17f686075bab8a7e047f800661efdceb83990302eeb47cdd77aa84b7ea1bca"
+        },
+        {
+          "id": 1,
+          "label": "Codex",
+          "page": "https://www.everestchris.com/components/skill-install/1",
+          "page_sha256": "e55c65043562b9b9f80819eea319ddc15dfdf44995366bcfd5966627d4caaab8"
+        },
+        {
+          "id": 2,
+          "label": "ChatGPT",
+          "page": "https://www.everestchris.com/components/skill-install/2",
+          "page_sha256": "6183a83610f4a3d87d430604fdd371e2f206bd70499296a331d44628ad07b3d1"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/skill-install.html.txt?v=6b3dce716c44",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/skill-install.zip?v=6659220401b4",
+      "use_when": "Explain adding an agent capability through installation and its resulting available action.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "memory-bank",
+      "name": "Memory bank",
+      "category": "Agents and workflows",
+      "page": "https://www.everestchris.com/components/memory-bank",
+      "variants": [
+        {
+          "id": 0,
+          "label": "ChatGPT memory",
+          "page": "https://www.everestchris.com/components/memory-bank",
+          "page_sha256": "5f2ad2ba9a3fdc3ea3eab23e872a4ea24629161bca911cf69913d95bb505ccc7"
+        },
+        {
+          "id": 1,
+          "label": "Claude memory",
+          "page": "https://www.everestchris.com/components/memory-bank/1",
+          "page_sha256": "11058b92cb378ab2a53f10a8e1994873ba3aef2cb83162e9d1768b29e502549b"
+        },
+        {
+          "id": 2,
+          "label": "Obsidian second brain",
+          "page": "https://www.everestchris.com/components/memory-bank/2",
+          "page_sha256": "8f4b15762d770307c32c3f9ce33d5c952eca846060f698cc5f044199a095736c"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/memory-bank.html.txt?v=6db2f6345448",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/memory-bank.zip?v=f96b05cbf8e5",
+      "use_when": "Connect information saved earlier to its use in a later conversation.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "benchmark-bars",
+      "name": "Benchmark bars",
+      "category": "Models and benchmarks",
+      "page": "https://www.everestchris.com/components/benchmark-bars",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Terminal-Bench 4.0",
+          "page": "https://www.everestchris.com/components/benchmark-bars",
+          "page_sha256": "1badd7abacabac7406bcede3f509d049a8abed8860ea66b89ac54737db84e78b"
+        },
+        {
+          "id": 1,
+          "label": "ARC-AGI-3",
+          "page": "https://www.everestchris.com/components/benchmark-bars/1",
+          "page_sha256": "b5c9da4f40af787d38fd5fd2740339ff1390a4937f91622c8237fad8c0b51b8e"
+        },
+        {
+          "id": 2,
+          "label": "Humanity's Last Exam",
+          "page": "https://www.everestchris.com/components/benchmark-bars/2",
+          "page_sha256": "e3a52acb36c3521341aff5a6d1ce07994739eae0a889d387276dd9f208a532a6"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/benchmark-bars.html.txt?v=253b42f1165c",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/benchmark-bars.zip?v=e7732fcd2ab1",
+      "use_when": "Compare measured results using a shared scale and a clear emphasized value.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "score-jump",
+      "name": "Score jump",
+      "category": "Models and benchmarks",
+      "page": "https://www.everestchris.com/components/score-jump",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Version on version",
+          "page": "https://www.everestchris.com/components/score-jump",
+          "page_sha256": "8b62ad34df7e6ef0b41b0e0ccb6c7a86447fe2bca2aba74b3363d581871c2273"
+        },
+        {
+          "id": 1,
+          "label": "Sibling model",
+          "page": "https://www.everestchris.com/components/score-jump/1",
+          "page_sha256": "844cc030e00c6e37270127a29f913348e46c073b9ebc5489662fef569e6ae6c8"
+        },
+        {
+          "id": 2,
+          "label": "Against a human baseline",
+          "page": "https://www.everestchris.com/components/score-jump/2",
+          "page_sha256": "751769aec278e48bc6a6833bfbec0e81e91e3e5e2cf8a0721f65163a1273e606"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/score-jump.html.txt?v=d90dba32ed7a",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/score-jump.zip?v=c6ad5d5fab54",
+      "use_when": "Explain a change in a metric through its previous value, new value and difference.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "model-family",
+      "name": "Model family",
+      "category": "Models and benchmarks",
+      "page": "https://www.everestchris.com/components/model-family",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Anthropic (Haiku / Sonnet / Opus)",
+          "page": "https://www.everestchris.com/components/model-family",
+          "page_sha256": "c2b382d22e3e20639d4bd9e077cc8f6cfc6556a0f1a19b9a150207f1f64b70a6"
+        },
+        {
+          "id": 1,
+          "label": "OpenAI (Luna / Sol / Astra)",
+          "page": "https://www.everestchris.com/components/model-family/1",
+          "page_sha256": "03d95e8b3584958e03ce0016f7bb3ac99d1db99d3a28085fb14843a953b979f4"
+        },
+        {
+          "id": 2,
+          "label": "Google (Flash / Argon)",
+          "page": "https://www.everestchris.com/components/model-family/2",
+          "page_sha256": "3c24db907614728e4f27cfe9ce4bfb9ce6bf806585622b3d3fae24be3a0a2b48"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/model-family.html.txt?v=0caf636919ad",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/model-family.zip?v=4eb208211ee8",
+      "use_when": "Present related product tiers so differences and a recommendation can be understood together.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "version-timeline",
+      "name": "Version timeline",
+      "category": "Models and benchmarks",
+      "page": "https://www.everestchris.com/components/version-timeline",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Claude",
+          "page": "https://www.everestchris.com/components/version-timeline",
+          "page_sha256": "66e5166a2f3161d4ddeb5562168be7ccec702b2ad8948baeac160c244f57dca6"
+        },
+        {
+          "id": 1,
+          "label": "GPT",
+          "page": "https://www.everestchris.com/components/version-timeline/1",
+          "page_sha256": "13da90d5de297ff4691220395bbaaa399923c0f4bc8962f85c8552c411e0a7c9"
+        },
+        {
+          "id": 2,
+          "label": "Gemini",
+          "page": "https://www.everestchris.com/components/version-timeline/2",
+          "page_sha256": "3b26fece9a2d1ff5ffeab7031f2d71120a480ea2ca7fbd3174b6d51c092e910e"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/version-timeline.html.txt?v=5cfbc8544b1c",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/version-timeline.zip?v=3a782f2aacda",
+      "use_when": "Place successive releases and their key changes in dated order.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "model-card",
+      "name": "Model card",
+      "category": "Models and benchmarks",
+      "page": "https://www.everestchris.com/components/model-card",
+      "variants": [
+        {
+          "id": 0,
+          "label": "OpenAI",
+          "page": "https://www.everestchris.com/components/model-card",
+          "page_sha256": "473e12b6a04b2a7bab4e4ed661557c57dd94aa74038acb5802e9e72dc9cd7531"
+        },
+        {
+          "id": 1,
+          "label": "Anthropic",
+          "page": "https://www.everestchris.com/components/model-card/1",
+          "page_sha256": "8596ee7958b8e7fa384efe9b7e12f3b94deed84d5cfb99ef0e78a7edbb14cff5"
+        },
+        {
+          "id": 2,
+          "label": "Google",
+          "page": "https://www.everestchris.com/components/model-card/2",
+          "page_sha256": "0cc4bde153b844af38c1f040824898c06822f7a00f36e683709a10d5bd86466d"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/model-card.html.txt?v=f0cb8c98673f",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/model-card.zip?v=030bff0d6b06",
+      "use_when": "Concentrate a product's essential specifications and availability in one readable card.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "context-window",
+      "name": "Context window",
+      "category": "Models and benchmarks",
+      "page": "https://www.everestchris.com/components/context-window",
+      "variants": [
+        {
+          "id": 0,
+          "label": "One model",
+          "page": "https://www.everestchris.com/components/context-window",
+          "page_sha256": "00f8b8a23b32fde1e20a5112876de6cd232234353221a25a3a27bb97bfd5b126"
+        },
+        {
+          "id": 1,
+          "label": "272K vs 1M",
+          "page": "https://www.everestchris.com/components/context-window/1",
+          "page_sha256": "8c86ac8bc65eaef3452d1cac9fdcd4015dc9602250a79e1fa8f98d8345306fc9"
+        },
+        {
+          "id": 2,
+          "label": "Context rot",
+          "page": "https://www.everestchris.com/components/context-window/2",
+          "page_sha256": "22a823531d1106b98dd2228df915cfbc4ec25179b214303e85dd6abfab3bedd4"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/context-window.html.txt?v=5c0264fa93b2",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/context-window.zip?v=def84f5e5f8e",
+      "use_when": "Visualize capacity by filling a container with the material it can hold.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "token-counter",
+      "name": "Token counter",
+      "category": "Models and benchmarks",
+      "page": "https://www.everestchris.com/components/token-counter",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Tokenizing",
+          "page": "https://www.everestchris.com/components/token-counter",
+          "page_sha256": "df5247e198165d258c4e10d895cfe6a7313967e866bdfede78a80d7139611f8e"
+        },
+        {
+          "id": 1,
+          "label": "Live run counter",
+          "page": "https://www.everestchris.com/components/token-counter/1",
+          "page_sha256": "15bbcdb016ce9f38c1a6e54247c0e21fa4a15e943033f7b396167f72c6d7ecde"
+        },
+        {
+          "id": 2,
+          "label": "Input vs output",
+          "page": "https://www.everestchris.com/components/token-counter/2",
+          "page_sha256": "3bc80d27b099d88163b6922538bb9bed8d6011c133104ccfb2cdf093f5a02b27"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/token-counter.html.txt?v=83085d4db2fc",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/token-counter.zip?v=d4be1a07866a",
+      "use_when": "Explain text units or processing volume through visible segmentation and a counter.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "leaderboard-climb",
+      "name": "Leaderboard climb",
+      "category": "Models and benchmarks",
+      "page": "https://www.everestchris.com/components/leaderboard-climb",
+      "variants": [
+        {
+          "id": 0,
+          "label": "LMArena",
+          "page": "https://www.everestchris.com/components/leaderboard-climb",
+          "page_sha256": "f8431c485a2992c21b3d5a7c6884edf060107ebfeef6468ec1a8c2fd2e501cd3"
+        },
+        {
+          "id": 1,
+          "label": "Artificial Analysis",
+          "page": "https://www.everestchris.com/components/leaderboard-climb/1",
+          "page_sha256": "edba5556e4e1eee126da4c97d4ac42f08b25e0eced87f51d88a4cf258c0889a0"
+        },
+        {
+          "id": 2,
+          "label": "OpenRouter",
+          "page": "https://www.everestchris.com/components/leaderboard-climb/2",
+          "page_sha256": "5e61f600430a53097f8e356e7d7e909ad8ebe47085683c5552b17d7de9d8b1a8"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/leaderboard-climb.html.txt?v=f94338b8ee9c",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/leaderboard-climb.zip?v=05a47b131e22",
+      "use_when": "Show a ranking change while preserving the other entries' relative positions.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "same-prompt-race",
+      "name": "Same prompt race",
+      "category": "Comparisons",
+      "page": "https://www.everestchris.com/components/same-prompt-race",
+      "variants": [
+        {
+          "id": 0,
+          "label": "ChatGPT vs Claude",
+          "page": "https://www.everestchris.com/components/same-prompt-race",
+          "page_sha256": "16a20cf7e606cb71b8bf83faa441c66600368238cd140df408ed845b2f0a527f"
+        },
+        {
+          "id": 1,
+          "label": "Codex vs Claude Code",
+          "page": "https://www.everestchris.com/components/same-prompt-race/1",
+          "page_sha256": "92cbd1557b37544d329d4bc5be46fc5722a4b1c23afec99bff2e13e6463a59d5"
+        },
+        {
+          "id": 2,
+          "label": "Gemini vs Grok",
+          "page": "https://www.everestchris.com/components/same-prompt-race/2",
+          "page_sha256": "595407481154ccf46c30292747e0f4b7ebc57ebbb6d0a8e0a8a29d3bdeeec0b8"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/same-prompt-race.html.txt?v=8f25bdf34414",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/same-prompt-race.zip?v=0f75058a9de8",
+      "use_when": "Compare the progress and completion of two runs given the same input.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "output-faceoff",
+      "name": "Output face-off",
+      "category": "Comparisons",
+      "page": "https://www.everestchris.com/components/output-faceoff",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Websites",
+          "page": "https://www.everestchris.com/components/output-faceoff",
+          "page_sha256": "480e8e15c96da39c200cc099e7d10b0d795aaaa8fef9e761896b6827f8097d71"
+        },
+        {
+          "id": 1,
+          "label": "3D games",
+          "page": "https://www.everestchris.com/components/output-faceoff/1",
+          "page_sha256": "5569ee5c46d56aca467a6886c036aa23c9351cf08a25ecb8e53647fd0faaca53"
+        },
+        {
+          "id": 2,
+          "label": "Images",
+          "page": "https://www.everestchris.com/components/output-faceoff/2",
+          "page_sha256": "7e1bc2c59db23f6a8f894bb19e2cea447e1f30500b0fc95138f79ffca83dbcbd"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/output-faceoff.html.txt?v=5a8ce6730f8e",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/output-faceoff.zip?v=b6cf04567176",
+      "use_when": "Put equivalent outputs beside each other to explain an evidenced judgment.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "spec-compare",
+      "name": "Spec compare",
+      "category": "Comparisons",
+      "page": "https://www.everestchris.com/components/spec-compare",
+      "variants": [
+        {
+          "id": 0,
+          "label": "2-way",
+          "page": "https://www.everestchris.com/components/spec-compare",
+          "page_sha256": "56fcac9a544a78d9539ae4165e39c64601ed58979c220b3877f42402b216fb7b"
+        },
+        {
+          "id": 1,
+          "label": "3-way",
+          "page": "https://www.everestchris.com/components/spec-compare/1",
+          "page_sha256": "8a96ba6dbbb78b9c589cbaf1d77711bc32ad3506eb3a0ebc028c10d7f4cb8507"
+        },
+        {
+          "id": 2,
+          "label": "With a pick column",
+          "page": "https://www.everestchris.com/components/spec-compare/2",
+          "page_sha256": "f0f80113dab127d76695b357bb7c7d13ea0bd2439096dae9509d2d6a92f38be6"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/spec-compare.html.txt?v=2e53af6e70b3",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/spec-compare.zip?v=75bd3611420b",
+      "use_when": "Help viewers compare alternatives across consistent attributes in aligned columns.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "before-after",
+      "name": "Before and after",
+      "category": "Comparisons",
+      "page": "https://www.everestchris.com/components/before-after",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Steps collapse",
+          "page": "https://www.everestchris.com/components/before-after",
+          "page_sha256": "166e717d233cb605bef24312512c04befb2f18d5f6345770f327327ec02dae93"
+        },
+        {
+          "id": 1,
+          "label": "Time collapse",
+          "page": "https://www.everestchris.com/components/before-after/1",
+          "page_sha256": "1e5484fbdab79bbf7cc3d9df79913f0c65393a6fe9cc62532d86b3b9b28a909c"
+        },
+        {
+          "id": 2,
+          "label": "Cost collapse",
+          "page": "https://www.everestchris.com/components/before-after/2",
+          "page_sha256": "dc4d011253917e1aa5744b5524166a21290ec08e0477dc0517a18bb47c1e6b2d"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/before-after.html.txt?v=c1a683e499d6",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/before-after.zip?v=a49ba5372391",
+      "use_when": "Connect a multi-step problem to a simpler process and its supported outcome.",
+      "inspection": "page_metadata_and_code"
+    },
+    {
+      "slug": "best-model-for",
+      "name": "Best model for",
+      "category": "Comparisons",
+      "page": "https://www.everestchris.com/components/best-model-for",
+      "variants": [
+        {
+          "id": 0,
+          "label": "By task",
+          "page": "https://www.everestchris.com/components/best-model-for",
+          "page_sha256": "a4837ec8b53fa6ffa93516ecced9594e4afe7aec8108cfc76f476b966a340583"
+        },
+        {
+          "id": 1,
+          "label": "By budget",
+          "page": "https://www.everestchris.com/components/best-model-for/1",
+          "page_sha256": "9f26703d85bca8b4d9623ecf49edb8b16d09dc6eecde687ca853e8c940fbafee"
+        },
+        {
+          "id": 2,
+          "label": "By speed",
+          "page": "https://www.everestchris.com/components/best-model-for/2",
+          "page_sha256": "2f2fa3e0873769c1161c28aa6a6cf7a9d7d6fd827ebec489c3eb4699651b2a37"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/best-model-for.html.txt?v=24da8e2a2f70",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/best-model-for.zip?v=38251e2d69f2",
+      "use_when": "Match different needs to recommendations rather than declaring one universal winner.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "model-lockup",
+      "name": "Model lockup",
+      "category": "Launch and news",
+      "page": "https://www.everestchris.com/components/model-lockup",
+      "variants": [
+        {
+          "id": 0,
+          "label": "OpenAI GPT-6 Astra",
+          "page": "https://www.everestchris.com/components/model-lockup",
+          "page_sha256": "5997ba1e9b058180c4f8d3b240c407a7fcff314e3fb87a91c170407893f5c2d1"
+        },
+        {
+          "id": 1,
+          "label": "Anthropic Claude Opus 5.5",
+          "page": "https://www.everestchris.com/components/model-lockup/1",
+          "page_sha256": "d6310b5a938728a63d7c88aca21b62a69b219295e6ba76d56873d95ea3c3d522"
+        },
+        {
+          "id": 2,
+          "label": "Google Gemini 4 Argon",
+          "page": "https://www.everestchris.com/components/model-lockup/2",
+          "page_sha256": "6a04fd14370064e7776b24e24a137f0bd6c858bdfe7811acbfc4c2808ee3e491"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/model-lockup.html.txt?v=79bd1763789e",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/model-lockup.zip?v=35b9c800e0df",
+      "use_when": "Introduce a product and release identity as a concise visual beat.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "blog-highlight",
+      "name": "Blog highlight",
+      "category": "Launch and news",
+      "page": "https://www.everestchris.com/components/blog-highlight",
+      "variants": [
+        {
+          "id": 0,
+          "label": "OpenAI blog",
+          "page": "https://www.everestchris.com/components/blog-highlight",
+          "page_sha256": "cb4d6985c1bf78de05fe27d7f58019cc3a9c5479a8099a4b9b492d0091cfaa74"
+        },
+        {
+          "id": 1,
+          "label": "Anthropic system card",
+          "page": "https://www.everestchris.com/components/blog-highlight/1",
+          "page_sha256": "f9535561f66dad83ac8a1108f52c3439b5f37fcfe1404dc1f736a70447755646"
+        },
+        {
+          "id": 2,
+          "label": "Google DeepMind blog",
+          "page": "https://www.everestchris.com/components/blog-highlight/2",
+          "page_sha256": "481b77a1021450f8123021c979466f441cf3439b90c5b29836b1daa39c8281fb"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/blog-highlight.html.txt?v=cc3fc69561d0",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/blog-highlight.zip?v=201db630bcdb",
+      "use_when": "Locate and emphasize the relevant passage in a published announcement or report.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "launch-post",
+      "name": "Launch post",
+      "category": "Launch and news",
+      "page": "https://www.everestchris.com/components/launch-post",
+      "variants": [
+        {
+          "id": 0,
+          "label": "@OpenAI",
+          "page": "https://www.everestchris.com/components/launch-post",
+          "page_sha256": "772421a70a6c63b1c9b993a9a375a9be40a172ba66841fd1f3c6846f17e89d7e"
+        },
+        {
+          "id": 1,
+          "label": "@claudeai",
+          "page": "https://www.everestchris.com/components/launch-post/1",
+          "page_sha256": "b519d9d95a1493ae084bf5009d1ec0e9753bb4ca493ebae8e4343669369cf0ab"
+        },
+        {
+          "id": 2,
+          "label": "@GoogleDeepMind",
+          "page": "https://www.everestchris.com/components/launch-post/2",
+          "page_sha256": "e2d9058c573528502b5e4b08fe4946009497d7626489c1998e93df85f5a9dc2b"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/launch-post.html.txt?v=8d09f089c640",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/launch-post.zip?v=1a36b02818a5",
+      "use_when": "Place an announcement in the context of its original social post and attached media.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "rollout-chips",
+      "name": "Rollout chips",
+      "category": "Launch and news",
+      "page": "https://www.everestchris.com/components/rollout-chips",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Plan tiers",
+          "page": "https://www.everestchris.com/components/rollout-chips",
+          "page_sha256": "a77075fbddfef422835c8560cadeafc5b786ddb2b2c688c3316a920bf1ef777a"
+        },
+        {
+          "id": 1,
+          "label": "Regions",
+          "page": "https://www.everestchris.com/components/rollout-chips/1",
+          "page_sha256": "580fce6f2203adfd5f5ebe726dffc18720b6127563335dbf388cab09b9e14d66"
+        },
+        {
+          "id": 2,
+          "label": "Platforms",
+          "page": "https://www.everestchris.com/components/rollout-chips/2",
+          "page_sha256": "e90351575c7265fb6376c9278269b33d8eb6230bc75003211777e13804ff6a50"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/rollout-chips.html.txt?v=2b3f07b44345",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/rollout-chips.zip?v=f56a143f1bcd",
+      "use_when": "Explain availability by revealing the applicable plans, places or platforms.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "plan-cards",
+      "name": "Plan cards",
+      "category": "Pricing and limits",
+      "page": "https://www.everestchris.com/components/plan-cards",
+      "variants": [
+        {
+          "id": 0,
+          "label": "ChatGPT",
+          "page": "https://www.everestchris.com/components/plan-cards",
+          "page_sha256": "0038e71e098249b2b76794a8cbe8b15b4f5e95dd8a3b6450609e04a9a9fadd48"
+        },
+        {
+          "id": 1,
+          "label": "Claude",
+          "page": "https://www.everestchris.com/components/plan-cards/1",
+          "page_sha256": "68a60a05b957d2349757114202ed3865ebfea80b3dedd577e858bdaa95867bbe"
+        },
+        {
+          "id": 2,
+          "label": "Grok",
+          "page": "https://www.everestchris.com/components/plan-cards/2",
+          "page_sha256": "ac08aa3b401a2284a286b7ec10c65538a89a4b3f69f9212b943f585d6604f157"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/plan-cards.html.txt?v=3849d70d16a2",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/plan-cards.zip?v=92a693124ddb",
+      "use_when": "Compare subscription options and bring the relevant plan into focus.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "api-price-tag",
+      "name": "API price tag",
+      "category": "Pricing and limits",
+      "page": "https://www.everestchris.com/components/api-price-tag",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Single model",
+          "page": "https://www.everestchris.com/components/api-price-tag",
+          "page_sha256": "dcc420548efd2e8b890a04f878e6c8e02b8071811c7d9ea15faa5a7d2df57078"
+        },
+        {
+          "id": 1,
+          "label": "3-model compare",
+          "page": "https://www.everestchris.com/components/api-price-tag/1",
+          "page_sha256": "537e5301056eced25a55fabe895b0349589cfe10077ee6781307cff80cc06ccb"
+        },
+        {
+          "id": 2,
+          "label": "Price cut",
+          "page": "https://www.everestchris.com/components/api-price-tag/2",
+          "page_sha256": "8cf06d889fdd173f7cfc85609008dd7de0fdf50ab8efacca7c497f86601234f9"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/api-price-tag.html.txt?v=46efb0ae1a60",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/api-price-tag.zip?v=3c06565e0f81",
+      "use_when": "Explain a unit price, comparison or price change with units kept visible.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "run-receipt",
+      "name": "Run receipt",
+      "category": "Pricing and limits",
+      "page": "https://www.everestchris.com/components/run-receipt",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Single run",
+          "page": "https://www.everestchris.com/components/run-receipt",
+          "page_sha256": "6f2f63cee4e57d044ad2c5366d8d12f3d3679940bad7a34400cfd9f2dd75f4a2"
+        },
+        {
+          "id": 1,
+          "label": "Overnight run",
+          "page": "https://www.everestchris.com/components/run-receipt/1",
+          "page_sha256": "20fd953d3ecbcbb7da6bfee5eefd6d12623660bb73c893c352f4ffdcedce0464"
+        },
+        {
+          "id": 2,
+          "label": "Swarm run",
+          "page": "https://www.everestchris.com/components/run-receipt/2",
+          "page_sha256": "1ae087c13281992330f22f6a6274375c95296a217b33b8277580d9522153adb1"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/run-receipt.html.txt?v=4bae5220d28a",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/run-receipt.zip?v=86b80da596d4",
+      "use_when": "Make the resources and total cost of an actual task understandable as a receipt.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "name-lower-third",
+      "name": "Name lower third",
+      "category": "Lower thirds and labels",
+      "page": "https://www.everestchris.com/components/name-lower-third",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Minimal line",
+          "page": "https://www.everestchris.com/components/name-lower-third",
+          "page_sha256": "1b8980c0e43936f5712c39e0bffd9b0fb8031a18526a24b590014d34445a95ac"
+        },
+        {
+          "id": 1,
+          "label": "Pill",
+          "page": "https://www.everestchris.com/components/name-lower-third/1",
+          "page_sha256": "2226bea8fd45d2eff228018fa1747b4f76496264bb230bf50c7f3357163cba15"
+        },
+        {
+          "id": 2,
+          "label": "Accent bar",
+          "page": "https://www.everestchris.com/components/name-lower-third/2",
+          "page_sha256": "0b982b2b418fd4d38195e93b869a12b69e287c5765d3a92cfdca1fb4aba43d70"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/name-lower-third.html.txt?v=2accaad52c02",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/name-lower-third.zip?v=88244c106ae4",
+      "use_when": "Identify a speaker and role while keeping the performance visible.",
+      "inspection": "page_metadata_and_code"
+    },
+    {
+      "slug": "source-tag",
+      "name": "Source tag",
+      "category": "Lower thirds and labels",
+      "page": "https://www.everestchris.com/components/source-tag",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Corner chip",
+          "page": "https://www.everestchris.com/components/source-tag",
+          "page_sha256": "b1a72e3821a7a04822e5d289dd5707aac1dba01b7b5882077e55eb21f2bafc57"
+        },
+        {
+          "id": 1,
+          "label": "Bottom bar",
+          "page": "https://www.everestchris.com/components/source-tag/1",
+          "page_sha256": "245b093bf49a88083ec238a1198c178ea8b3ce29ee3dd4c380f2c460f7a587c5"
+        },
+        {
+          "id": 2,
+          "label": "With favicon",
+          "page": "https://www.everestchris.com/components/source-tag/2",
+          "page_sha256": "bd5a379bc699ca3920070e0ce87fbcaa873da7f734c7ac2af2fd3736f8344e35"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/source-tag.html.txt?v=df61dd990b32",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/source-tag.zip?v=fd50a6f7529b",
+      "use_when": "Attribute inserted footage with a compact credit that stays subordinate to the action.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "keyword-pills",
+      "name": "Keyword pills",
+      "category": "Lower thirds and labels",
+      "page": "https://www.everestchris.com/components/keyword-pills",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Single",
+          "page": "https://www.everestchris.com/components/keyword-pills",
+          "page_sha256": "ad0ae68785c5c15379790bd26d58a3e8938eac44589d2370e3ccccfb13072282"
+        },
+        {
+          "id": 1,
+          "label": "Pair",
+          "page": "https://www.everestchris.com/components/keyword-pills/1",
+          "page_sha256": "83a569f2736978a3567b31dd09483711aca9b591e5732cb5e8facba6a4a2998e"
+        },
+        {
+          "id": 2,
+          "label": "Trio stagger",
+          "page": "https://www.everestchris.com/components/keyword-pills/2",
+          "page_sha256": "67a4ec9b4c49decc7d501e9a45cf991f37771951006adf633428be31e43154a5"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/keyword-pills.html.txt?v=1b32d4d173d3",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/keyword-pills.zip?v=1fc5f161747f",
+      "use_when": "Emphasize a few spoken ideas near available space in the presenter's framing.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "point-counter",
+      "name": "Point counter",
+      "category": "Lower thirds and labels",
+      "page": "https://www.everestchris.com/components/point-counter",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Numeral",
+          "page": "https://www.everestchris.com/components/point-counter",
+          "page_sha256": "d96beccae9b99831f01b8e0f490a4075a24492ea9321dce5b97266a449c4b291"
+        },
+        {
+          "id": 1,
+          "label": "Progress dots",
+          "page": "https://www.everestchris.com/components/point-counter/1",
+          "page_sha256": "7249061ba94cf4ea7bca2bdcb11c7cc24418f657339c464c464ee146949b66e4"
+        },
+        {
+          "id": 2,
+          "label": "Checklist",
+          "page": "https://www.everestchris.com/components/point-counter/2",
+          "page_sha256": "f72505ff8a37925d53f33653a1aa3722b8fdeaac9baa9974ee24ac8124a91b61"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/point-counter.html.txt?v=5c0203020550",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/point-counter.zip?v=eb572a092695",
+      "use_when": "Give a list or explanation a visible sense of progress.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "air-quote-pop",
+      "name": "Air-quote pop",
+      "category": "Lower thirds and labels",
+      "page": "https://www.everestchris.com/components/air-quote-pop",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Quoted word",
+          "page": "https://www.everestchris.com/components/air-quote-pop",
+          "page_sha256": "9b3e3868b4d44d70fb6c69e670842ac3f4a819589911f5e34fabe527ef084793"
+        },
+        {
+          "id": 1,
+          "label": "Strikethrough relabel",
+          "page": "https://www.everestchris.com/components/air-quote-pop/1",
+          "page_sha256": "b88998da16eb779d9ea606bd3d2c1a625a918835b5ef9fc332188c06424b876b"
+        },
+        {
+          "id": 2,
+          "label": "Allegedly",
+          "page": "https://www.everestchris.com/components/air-quote-pop/2",
+          "page_sha256": "a86e0252a803a246e911edd6a1c258febade6ade71fa4dd60b3eccb1cb4f815c"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/air-quote-pop.html.txt?v=3a9a9515bd7c",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/air-quote-pop.zip?v=3d99f4e2dd55",
+      "use_when": "Set a quoted claim apart or reveal a contrasting label without obscuring who said it.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "timestamp-chip",
+      "name": "Timestamp chip",
+      "category": "Lower thirds and labels",
+      "page": "https://www.everestchris.com/components/timestamp-chip",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Date",
+          "page": "https://www.everestchris.com/components/timestamp-chip",
+          "page_sha256": "35e1816dfed64e925705199f9fc7a9418c24f291312d1f1dfd9b27b778e54975"
+        },
+        {
+          "id": 1,
+          "label": "Relative time",
+          "page": "https://www.everestchris.com/components/timestamp-chip/1",
+          "page_sha256": "6aae9228b095f713d1850322ba8e7b5545882a0592d3139bdf79bb8ac7b16fb8"
+        },
+        {
+          "id": 2,
+          "label": "Live clock",
+          "page": "https://www.everestchris.com/components/timestamp-chip/2",
+          "page_sha256": "4c5eb5e9d1d0ec6952bbaca180e81cabf89f502546337a3752e68c748b53e9c7"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/timestamp-chip.html.txt?v=e46b30940c07",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/timestamp-chip.zip?v=9709df140c50",
+      "use_when": "Clarify when an event or piece of footage belongs in the story.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "handle-credit",
+      "name": "Handle credit",
+      "category": "Lower thirds and labels",
+      "page": "https://www.everestchris.com/components/handle-credit",
+      "variants": [
+        {
+          "id": 0,
+          "label": "X",
+          "page": "https://www.everestchris.com/components/handle-credit",
+          "page_sha256": "9f34e3356399cc80165d4a242d8d1d59bd64542014fb02c61221dc281d9ce746"
+        },
+        {
+          "id": 1,
+          "label": "GitHub",
+          "page": "https://www.everestchris.com/components/handle-credit/1",
+          "page_sha256": "8520768f76aa1e95c6e8a5280808115279ce246839d366b20cf1ddb5a160226f"
+        },
+        {
+          "id": 2,
+          "label": "YouTube",
+          "page": "https://www.everestchris.com/components/handle-credit/2",
+          "page_sha256": "040ebdb081c8cfe153c12ea8a6d15b8ce2b8e0c6cb6e4b57e4b806972ddec78c"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/handle-credit.html.txt?v=4a865d39e74f",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/handle-credit.zip?v=976775bc794b",
+      "use_when": "Identify the creator, repository or channel behind an example.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "framed-broll",
+      "name": "Framed B-roll",
+      "category": "B-roll frames",
+      "page": "https://www.everestchris.com/components/framed-broll",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Rounded frame",
+          "page": "https://www.everestchris.com/components/framed-broll",
+          "page_sha256": "5db49ba9c7759d8b60934b69444aacdf7f459a0d4bfc695606d51bfd2497e7e3"
+        },
+        {
+          "id": 1,
+          "label": "Device bezel",
+          "page": "https://www.everestchris.com/components/framed-broll/1",
+          "page_sha256": "1652af1840d68fac497ca8b13d4a23e175d9e9b992b97a4cf33d9c69b0e8e1ce"
+        },
+        {
+          "id": 2,
+          "label": "Full-bleed + source",
+          "page": "https://www.everestchris.com/components/framed-broll/2",
+          "page_sha256": "a3019c7490ecf067c6a7480f5aaf18ebec3a4cc59ace084f95278a4f4039874e"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/framed-broll.html.txt?v=80a6accb02a2",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/framed-broll.zip?v=6e0b2ce1cd4b",
+      "use_when": "Present supporting footage with a deliberate frame and subordinate source credit.",
+      "inspection": "page_metadata_and_code"
+    },
+    {
+      "slug": "face-pip",
+      "name": "Face PiP",
+      "category": "B-roll frames",
+      "page": "https://www.everestchris.com/components/face-pip",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Corner circle",
+          "page": "https://www.everestchris.com/components/face-pip",
+          "page_sha256": "d4d4bdf64caa5a268af110c7148974c09fdf28ef962ccfe340d3181b8fd5710f"
+        },
+        {
+          "id": 1,
+          "label": "Corner rounded",
+          "page": "https://www.everestchris.com/components/face-pip/1",
+          "page_sha256": "4d1d941de62c8a1444e5bd6c3bbe73f2746a1be8d7c862806057fd1948fa0e22"
+        },
+        {
+          "id": 2,
+          "label": "Side strip",
+          "page": "https://www.everestchris.com/components/face-pip/2",
+          "page_sha256": "3576e55a49afc579cee16a2c5fae1d8e56746d710868fdbf1be3014ca3af0830"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/face-pip.html.txt?v=ee0d355d2760",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/face-pip.zip?v=9eaba87e088c",
+      "use_when": "Retain a presenter's reaction while the demonstration occupies the main frame.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "blurred-backdrop-insert",
+      "name": "Blurred-backdrop insert",
+      "category": "B-roll frames",
+      "page": "https://www.everestchris.com/components/blurred-backdrop-insert",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Clip",
+          "page": "https://www.everestchris.com/components/blurred-backdrop-insert",
+          "page_sha256": "5ce308a819bed130895527e5911a56806bb1f14d4f3313e8f1b4b5815f80070c"
+        },
+        {
+          "id": 1,
+          "label": "Screenshot",
+          "page": "https://www.everestchris.com/components/blurred-backdrop-insert/1",
+          "page_sha256": "c9a3c76e8faeb56d27a0c23d7d30f82abfd5ee943482c47a0c134fd71ec3cf9f"
+        },
+        {
+          "id": 2,
+          "label": "Vertical video",
+          "page": "https://www.everestchris.com/components/blurred-backdrop-insert/2",
+          "page_sha256": "01c544c7abe7abab5efa0441000dabb3e8f2a0fa42cf325e86ed12f9ff86d2cc"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/blurred-backdrop-insert.html.txt?v=2d9b78059d8d",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/blurred-backdrop-insert.zip?v=64cef8f03df9",
+      "use_when": "Give a differently shaped clip or screenshot context against a softened background.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "split-screen",
+      "name": "Split screen",
+      "category": "B-roll frames",
+      "page": "https://www.everestchris.com/components/split-screen",
+      "variants": [
+        {
+          "id": 0,
+          "label": "50/50",
+          "page": "https://www.everestchris.com/components/split-screen",
+          "page_sha256": "49db3fb6826f31a4d90f4b27e2ad1978eb080ce065b80936566d7a76212ff1f8"
+        },
+        {
+          "id": 1,
+          "label": "70/30",
+          "page": "https://www.everestchris.com/components/split-screen/1",
+          "page_sha256": "607100c61d2480caba97a3b86ff6f90ea7cac88422df3747c26832ef4c6f8ac0"
+        },
+        {
+          "id": 2,
+          "label": "Then/Now",
+          "page": "https://www.everestchris.com/components/split-screen/2",
+          "page_sha256": "5e3e8225e4e1805cac2166b48a73abd8c922ab25ba4275bd6ef86963cf10501e"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/split-screen.html.txt?v=0a4c03062273",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/split-screen.zip?v=7722cd358304",
+      "use_when": "Make two views or moments comparable while keeping their labels and separation clear.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "phone-recording-frame",
+      "name": "Phone recording frame",
+      "category": "B-roll frames",
+      "page": "https://www.everestchris.com/components/phone-recording-frame",
+      "variants": [
+        {
+          "id": 0,
+          "label": "iPhone",
+          "page": "https://www.everestchris.com/components/phone-recording-frame",
+          "page_sha256": "f4937008b7f121e5fb4197980dd64af1f06ef578bc204044426df6a8e6f5a438"
+        },
+        {
+          "id": 1,
+          "label": "Android",
+          "page": "https://www.everestchris.com/components/phone-recording-frame/1",
+          "page_sha256": "b4c7ff6cea2a5ed99575b88fdc8947a9f7298359996aa454a868f1df2fa4f9bc"
+        },
+        {
+          "id": 2,
+          "label": "Frameless",
+          "page": "https://www.everestchris.com/components/phone-recording-frame/2",
+          "page_sha256": "b8a258ab7a3f423d2e055cd36e7e0e7ed76677b586b1403f99f6e775faf403fb"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/phone-recording-frame.html.txt?v=1225c5d7ff30",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/phone-recording-frame.zip?v=f97d1b8e638c",
+      "use_when": "Present a vertical phone interaction with an appropriate device frame or minimal surround.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "screen-zoom",
+      "name": "Screen zoom",
+      "category": "B-roll frames",
+      "page": "https://www.everestchris.com/components/screen-zoom",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Punch-in",
+          "page": "https://www.everestchris.com/components/screen-zoom",
+          "page_sha256": "4f8c6b10312e78266b9631c73aee85abf2b7e78775eeacee2de4f1f423c40a0a"
+        },
+        {
+          "id": 1,
+          "label": "Spotlight dim",
+          "page": "https://www.everestchris.com/components/screen-zoom/1",
+          "page_sha256": "646cb2e4989a7ba787adf0ec59c6ab61f2c45b05b8970ba256832d586081befa"
+        },
+        {
+          "id": 2,
+          "label": "Cursor follow",
+          "page": "https://www.everestchris.com/components/screen-zoom/2",
+          "page_sha256": "9af855b066effa2ea910d39b5683a102887044f1769b1aee0816760bc8410b6d"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/screen-zoom.html.txt?v=e5d5c87051f9",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/screen-zoom.zip?v=25c67d984f01",
+      "use_when": "Guide attention from an interface overview to a meaningful target or cursor action.",
+      "inspection": "page_metadata_and_code"
+    },
+    {
+      "slug": "own-video-card",
+      "name": "Own-video card",
+      "category": "B-roll frames",
+      "page": "https://www.everestchris.com/components/own-video-card",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Thumbnail card",
+          "page": "https://www.everestchris.com/components/own-video-card",
+          "page_sha256": "eb2fcf929fcae5a495ad19e156af3995b35f4bf63c3925f8e5c6d2a7f22a3525"
+        },
+        {
+          "id": 1,
+          "label": "Channel card",
+          "page": "https://www.everestchris.com/components/own-video-card/1",
+          "page_sha256": "a78b31a0561b4eb121e3b67fc4fe83993fd909d6e050de3f020b539bfd0906d9"
+        },
+        {
+          "id": 2,
+          "label": "Playlist",
+          "page": "https://www.everestchris.com/components/own-video-card/2",
+          "page_sha256": "24bcfb78fa3092c296071a1f4393270ac90fd4848a73d33a5286c011644d38a0"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/own-video-card.html.txt?v=bfe7e38baf21",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/own-video-card.zip?v=739f22069d4c",
+      "use_when": "Refer to an earlier video or collection while preserving recognizable viewing context.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "post-card",
+      "name": "Post card",
+      "category": "Evidence and quotes",
+      "page": "https://www.everestchris.com/components/post-card",
+      "variants": [
+        {
+          "id": 0,
+          "label": "X",
+          "page": "https://www.everestchris.com/components/post-card",
+          "page_sha256": "2be0719b49375c01117796c789d929c2328ec2f0b3e7f24c7330fc792f661f27"
+        },
+        {
+          "id": 1,
+          "label": "Threads",
+          "page": "https://www.everestchris.com/components/post-card/1",
+          "page_sha256": "22ff78ff9e449c8acf6f5fea9b433170f1d084570eacca84eddcb8ca53197dd3"
+        },
+        {
+          "id": 2,
+          "label": "LinkedIn",
+          "page": "https://www.everestchris.com/components/post-card/2",
+          "page_sha256": "a3ec51400fcc8f177d8307e95914860f2c06e0e7f1a243c03c3b59ecb049f49b"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/post-card.html.txt?v=a94608cd6d5b",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/post-card.zip?v=382a58287e52",
+      "use_when": "Quote a social post with its identity, relevant phrase and supporting media.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "document-excerpt",
+      "name": "Document excerpt",
+      "category": "Evidence and quotes",
+      "page": "https://www.everestchris.com/components/document-excerpt",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Paper",
+          "page": "https://www.everestchris.com/components/document-excerpt",
+          "page_sha256": "63dffaba76bb2bfe3285f79fd65fcc3725a08a06b442d54ec928ddc25544476c"
+        },
+        {
+          "id": 1,
+          "label": "PDF",
+          "page": "https://www.everestchris.com/components/document-excerpt/1",
+          "page_sha256": "db33946f78be0394a0a3cab9b8247c9d2fa33dcc6d931d21e3b1fd84c2fb283e"
+        },
+        {
+          "id": 2,
+          "label": "Slide",
+          "page": "https://www.everestchris.com/components/document-excerpt/2",
+          "page_sha256": "54daf28ef3b8b875441ce77820c17fee69f0c2f49613e901c7f2cd1c3c7901e8"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/document-excerpt.html.txt?v=cf15861b00ca",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/document-excerpt.zip?v=9e3ec0d886f6",
+      "use_when": "Support a statement by highlighting the relevant passage within its document context.",
+      "inspection": "page_metadata_and_code"
+    },
+    {
+      "slug": "floating-screenshot",
+      "name": "Floating screenshot",
+      "category": "Evidence and quotes",
+      "page": "https://www.everestchris.com/components/floating-screenshot",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Single",
+          "page": "https://www.everestchris.com/components/floating-screenshot",
+          "page_sha256": "0041403d4b24b57ab062850d0dac42124266cee3aec2cf7abb65c749e922157f"
+        },
+        {
+          "id": 1,
+          "label": "Stacked pair",
+          "page": "https://www.everestchris.com/components/floating-screenshot/1",
+          "page_sha256": "16e5e91c1d67b221f8d0dbe7709876d9ebcfa8c00c102bc4cead38267e2cbebe"
+        },
+        {
+          "id": 2,
+          "label": "Cascade",
+          "page": "https://www.everestchris.com/components/floating-screenshot/2",
+          "page_sha256": "f62b61cc63a1ad5da2da5fe46d87a3f4b91c63129f04a27548ad3115780b200c"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/floating-screenshot.html.txt?v=dc51c706a53b",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/floating-screenshot.zip?v=18d96d387485",
+      "use_when": "Introduce one or several screenshots as evidence with clear hierarchy and attribution.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "email-card",
+      "name": "Email card",
+      "category": "Evidence and quotes",
+      "page": "https://www.everestchris.com/components/email-card",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Gmail",
+          "page": "https://www.everestchris.com/components/email-card",
+          "page_sha256": "ed92785adef595d3e890a72a9eeebe34a5bb98168770d7a0b55b0899d1e0a43b"
+        },
+        {
+          "id": 1,
+          "label": "Apple Mail",
+          "page": "https://www.everestchris.com/components/email-card/1",
+          "page_sha256": "6b1e37a9d0500347c2169c8a36606c5667b96359de7aa252c5e6a8821739ec81"
+        },
+        {
+          "id": 2,
+          "label": "Plain",
+          "page": "https://www.everestchris.com/components/email-card/2",
+          "page_sha256": "f3d972d41ac6bf273c1ac8b5adf0a23c394c89481f2d5d79143c5bc38cb91235"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/email-card.html.txt?v=7fedee7f0417",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/email-card.zip?v=a7fead96a35f",
+      "use_when": "Explain a message through its sender, subject and relevant passage.",
+      "inspection": "page_metadata"
+    },
+    {
+      "slug": "limit-reached",
+      "name": "Limit reached",
+      "category": "AI: usage and cost",
+      "page": "https://www.everestchris.com/components/limit-reached",
+      "variants": [
+        {
+          "id": 0,
+          "label": "Claude",
+          "page": "https://www.everestchris.com/components/limit-reached",
+          "page_sha256": "21080b2e61d2ee5f7ee760f29c1affa33c6cd30959d578bc3cb2f36ebe9dd069"
+        },
+        {
+          "id": 1,
+          "label": "ChatGPT",
+          "page": "https://www.everestchris.com/components/limit-reached/1",
+          "page_sha256": "94c443494abcb682fd888e337c112067441468d4e7184554ef6e2e82277c3c85"
+        },
+        {
+          "id": 2,
+          "label": "Codex",
+          "page": "https://www.everestchris.com/components/limit-reached/2",
+          "page_sha256": "d61a07cb6cc922f5bc19deceeca4c0450b15f6c727e4d6798fbeece3c0e7d79b"
+        }
+      ],
+      "code_url": "https://ai-component-library-dun.vercel.app/code/limit-reached.html.txt?v=7938b58f4a77",
+      "project_url": "https://ai-component-library-dun.vercel.app/projects/limit-reached.zip?v=bec541534aa9",
+      "use_when": "Explain a capacity limit and what happens next through the visible limit state.",
+      "inspection": "page_metadata"
+    }
+  ]
+}
