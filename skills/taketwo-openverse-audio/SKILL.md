@@ -5,6 +5,10 @@ description: Find and download recorded sound effects, ambience and music with O
 
 # Openverse audio
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 Find sounds that make the picture feel physical and support its meaning. Reuse a
 fitting accepted local asset first. For new library sounds, search Openverse before
 generating audio or browsing arbitrary downloads. Use another source or generation

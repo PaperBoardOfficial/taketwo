@@ -1,9 +1,9 @@
 """Stand-ins for listening: what an agent that cannot hear can still check about voices and takes.
 
-    python helpers/audio_view.py view a.wav b.wav --labels "Brad" "Designed" [--start 0 --end 3] [--words a.json b.json] --out cmp.png
-    python helpers/audio_view.py profile a.wav [b.wav ...] [--label NAME]      # numbers for one voice (several files = one voice)
-    python helpers/audio_view.py distinct-voices host=VOICE_ID goggles=VOICE_ID cap=VOICE_ID --out check/voices.wav --project projects/AD
-    python helpers/audio_view.py distinct host=h1.wav goggles=g1.wav cap=c1.wav --out reel.wav --project projects/AD   # same-route clips only
+    scripts/taketwo run audio_view view a.wav b.wav --labels "Brad" "Designed" [--start 0 --end 3] [--words a.json b.json] --out cmp.png
+    scripts/taketwo run audio_view profile a.wav [b.wav ...] [--label NAME]      # numbers for one voice (several files = one voice)
+    scripts/taketwo run audio_view distinct-voices host=VOICE_ID goggles=VOICE_ID cap=VOICE_ID --out check/voices.wav --project projects/AD
+    scripts/taketwo run audio_view distinct host=h1.wav goggles=g1.wav cap=c1.wav --out reel.wav --project projects/AD   # same-route clips only
 
 view   Stacked rows on one time and frequency scale, one per take: log-frequency spectrogram (50 Hz-5 kHz, each row
        normalised to its own peak) with the pitch contour drawn on it, then the waveform, word labels and audio events.

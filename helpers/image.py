@@ -1,8 +1,8 @@
 """Local image inspection and explicit look adjustment. Generation uses provider.py.
-    python helpers/image.py frame video.mp4 1.2 frame.png
-    python helpers/image.py sheet a.png b.png -o comparison.png
-    python helpers/image.py light frame.png
-    python helpers/image.py match-light input.png reference.png output.png
+    scripts/taketwo run image frame video.mp4 1.2 frame.png
+    scripts/taketwo run image sheet a.png b.png -o comparison.png
+    scripts/taketwo run image light frame.png
+    scripts/taketwo run image match-light input.png reference.png output.png
 """
 from pathlib import Path
 import argparse

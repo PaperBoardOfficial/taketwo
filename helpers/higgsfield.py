@@ -54,7 +54,7 @@ def _save_tokens(tok: dict) -> None:
 
 def hf_token(force: bool = False) -> str:
     if not TOK.exists():
-        raise TaketwoError("Higgsfield: not signed in. Run: python helpers/provider.py hf login   (or use provider.py kie)")
+        raise TaketwoError("Higgsfield: not signed in. Run: scripts/taketwo run provider hf login   (or use provider kie)")
     t = json.load(open(TOK))
     if force or t["expires_at"] - time.time() < 120:
         r = requests.post(HF_TOKEN, data={"grant_type": "refresh_token", "refresh_token": t["refresh_token"], "client_id": t.get("client_id", HF_CLIENT)}, headers={"Accept": "application/json", "User-Agent": UA}, timeout=30)

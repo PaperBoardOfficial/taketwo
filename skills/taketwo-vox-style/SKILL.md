@@ -5,6 +5,10 @@ description: Build Vox-inspired documentary explainers from still images and edi
 
 # Turn still images into an explanation
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 The useful grammar is **a visual argument unfolding in time**: isolate a subject,
 show its relationship to a place, document or quantity, then transform the layout
 as the explanation advances. Paper texture is a finish, not the mechanism.

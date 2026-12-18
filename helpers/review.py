@@ -1,9 +1,9 @@
 """Build evidence for reviewing the actual export. This does not grade or approve it.
 
-    python helpers/review.py out/final.mp4 --out check/review --words edit/words.json
-    python helpers/review.py out/final.mp4 --out check/detail --window 2:4 --window 9:10
-    python helpers/review.py out/final.mp4 --out check/review --source source/ad.mp4 --transcribe --project .
-    python helpers/review.py out/final.mp4 --out check/review --edl edit.json --events moments.json --audio-evidence compose-result.json
+    scripts/taketwo run review out/final.mp4 --out check/review --words edit/words.json
+    scripts/taketwo run review out/final.mp4 --out check/detail --window 2:4 --window 9:10
+    scripts/taketwo run review out/final.mp4 --out check/review --source source/ad.mp4 --transcribe --project .
+    scripts/taketwo run review out/final.mp4 --out check/review --edl edit.json --events moments.json --audio-evidence compose-result.json
 
 Local and free by default. --transcribe explicitly opts into the existing paid/cached
 Whisper transcription helper. Supplied --words are labelled as supplied, not as an independent

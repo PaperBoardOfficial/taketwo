@@ -1,7 +1,7 @@
 """Variants from one finished edit, cheaply: new hooks (the only paid part, one clip each), caption styles, supers,
 edit presets. Everything but the hook clip is a re-compose, which costs nothing.
 
-    python helpers/variants.py <edl.json> --out out/ [--hooks hooks.json] [--captions pill-karaoke,box,stroke]
+    scripts/taketwo run variants <edl.json> --out out/ [--hooks hooks.json] [--captions pill-karaoke,box,stroke]
                                [--supers supers.json] [--presets clean,punchy] [--max 12]
 
 hooks.json:  [{"name": "money", "src": "clips/hook_money.mp4", "words": "clips/hook_money.words.json"}, ...]

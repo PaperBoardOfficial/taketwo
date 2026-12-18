@@ -5,6 +5,10 @@ description: Direct live action and character animation with suitable reference 
 
 # Establish the shot, then direct change
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 Read the current reference analysis and unresolved feedback before designing new
 shots. For a close clone, new mechanism or previously failed mechanism, use the
 [technique-to-example guide](../taketwo-reference-analysis/references/directing-examples.md)

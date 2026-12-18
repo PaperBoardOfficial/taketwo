@@ -25,7 +25,9 @@ explainers, reference ad remakes and hook variants for A/B testing.
 - [Why Taketwo](#why-taketwo)
 - [Features](#features)
 - [Quick start](#quick-start)
+- [Install as a Claude Code plugin](#install-as-a-claude-code-plugin)
 - [Install as a Claude Code skill](#install-as-a-claude-code-skill)
+- [What Taketwo runs, sends and stores](#what-taketwo-runs-sends-and-stores)
 - [How it works](#how-it-works)
 - [Supported models and providers](#supported-models-and-providers)
 - [Included agent skills](#included-agent-skills)
@@ -95,11 +97,10 @@ Requirements: Python 3.10+, `ffmpeg` and `ffprobe`, and a coding agent
 ```bash
 git clone https://github.com/PaperBoardOfficial/taketwo.git
 cd taketwo
-python3 -m venv .venv
-.venv/bin/pip install -e '.[dev,sources]'
-cp .env.example .env      # add only the provider keys you plan to use
-bin/taketwo doctor        # checks local tools and configuration, no network calls
-bin/taketwo new my-ad     # creates projects/my-ad with brief.md, project.md, budget.json
+uv sync --all-extras       # or: python3 -m venv .venv && .venv/bin/pip install requests numpy pillow pytest yt-dlp
+cp .env.example .env       # add only the provider keys you plan to use
+scripts/taketwo doctor     # checks local tools and configuration, no network calls
+scripts/taketwo new my-ad  # creates projects/my-ad with brief.md, project.md, budget.json
 ```
 
 Then open the folder in your coding agent and describe the ad:
@@ -110,12 +111,32 @@ Then open the folder in your coding agent and describe the ad:
 Editing and analysis need no API keys. Generation uses the keys in `.env`
 (`KIE_API_KEY`, `ELEVENLABS_API_KEY`, `WHISPER_API_KEY` and others listed in
 [.env.example](.env.example)). Higgsfield uses its own sign-in:
-`bin/taketwo run provider hf login`.
+`scripts/taketwo run provider hf login`.
+
+## Install as a Claude Code plugin
+
+The repository is a Claude Code plugin and its own one-plugin marketplace:
+
+```
+/plugin install taketwo --marketplace PaperBoardOfficial/taketwo
+```
+
+On Claude Code versions before 2.1.275, run `/plugin marketplace add PaperBoardOfficial/taketwo`
+and then `/plugin install taketwo@taketwo`. The plugin needs `ffmpeg`, `ffprobe`,
+Python 3.10+ and [uv](https://docs.astral.sh/uv/) on your machine (without uv, install
+`requests`, `numpy`, `pillow` and `opencv-python-headless` into your `python3`).
+`yt-dlp` is optional, for downloading reference videos. Put provider keys in
+`~/.taketwo/.env` or export them in your shell.
+
+Projects are created in the folder you open Claude Code in, never inside the plugin;
+set `TAKETWO_WORKSPACE` to choose another folder and `TAKETWO_HOME` to move
+`~/.taketwo`. If you use Claude Code's Bash sandbox, the first run also needs write
+access to `~/.taketwo` and uv's cache folder.
 
 ## Install as a Claude Code skill
 
-The repository root is a skill named `taketwo`. Link it into your personal skills
-folder so every Claude Code session can use it:
+The repository root is also a plain skill named `taketwo`. Link it into your personal
+skills folder so every Claude Code session can use it:
 
 ```bash
 ln -s "$PWD" ~/.claude/skills/taketwo
@@ -130,11 +151,41 @@ npx skills add PaperBoardOfficial/taketwo
 
 Restart any open session so it picks up the new skill. Codex reads
 [AGENTS.md](AGENTS.md) in this folder, which points it to [SKILL.md](SKILL.md).
-A copied install still needs Python and ffmpeg; run `bin/taketwo doctor` inside it.
+A copied install has the same requirements as the plugin. Check it by running
+`/path/to/the/copy/scripts/taketwo doctor` from your own project folder, and keep keys in
+`~/.taketwo/.env`.
+
+## What Taketwo runs, sends and stores
+
+- **Runs** local Python helpers, `ffmpeg` and `ffprobe`. When the plugin or a copied
+  install has no `.venv`, `scripts/taketwo` uses `uv` to install the exact packages in
+  [uv.lock](uv.lock) from PyPI into `~/.taketwo/venv` on first use.
+- **Sends** requests only to the providers your agent chooses for a step, with that
+  provider's own key: Kie.ai (`api.kie.ai`), ElevenLabs (`api.elevenlabs.io`), OpenAI
+  Whisper (`api.openai.com`), ScrapeCreators (`api.scrapecreators.com`), Higgsfield
+  (`mcp.higgsfield.ai`) and, for public file links, your own Supabase Storage bucket.
+  Prompts, scripts and the media a step needs (for example a reference frame or a
+  voice line) go to that provider. Generation, voice and transcription helpers check
+  the project's `budget.json`, which starts at zero, before a paid call and log
+  estimated spend in `spend.jsonl`. Not budget-checked: ElevenLabs sound effects and
+  music (logged after the call), saving a designed ElevenLabs voice, and ScrapeCreators
+  Meta ad lookups (not logged).
+- **Fetches** generated media from the providers; free music and images from Openverse
+  and Wikimedia Commons; Meta Ad Library videos and Pinterest image results for ads you
+  study; and YouTube or other videos with `yt-dlp`, from links you give it or YouTube
+  searches the agent runs. When `YT_COOKIES_FILE` is set or `~/.yt-cookies.txt` exists,
+  `yt-dlp` sends those cookies to YouTube.
+- **Reads credentials** from your environment, a `.env` in the Taketwo folder, or
+  `~/.taketwo/.env`. The Higgsfield sign-in token is stored in `~/.taketwo/higgsfield.json`.
+  Nothing is sent anywhere else: there is no telemetry and no Taketwo server.
+- **Writes** projects, including renders, render caches and transcripts, under
+  `projects/` in your working folder. The Python environment, the optional `.env` and
+  the Higgsfield token live in `~/.taketwo`; uv keeps its download cache in its own
+  cache folder.
 
 ## How it works
 
-1. **Brief.** `bin/taketwo new SLUG` creates a project with the brief, a running
+1. **Brief.** `scripts/taketwo new SLUG` creates a project with the brief, a running
    project log and a budget. Zero means no paid calls.
 2. **Research and script.** The agent studies the audience and any reference ad,
    then writes one coherent spoken script.
@@ -214,7 +265,8 @@ TikTok, Meta, YouTube or any ad platform yourself.
 SKILL.md            main agent skill
 AGENTS.md           entrypoint for Codex and other agents
 tools.md            helper command reference
-bin/taketwo         CLI: new, doctor, skill, run HELPER
+scripts/taketwo     CLI: new, doctor, skill, run HELPER
+.claude-plugin/     Claude Code plugin and marketplace manifests
 helpers/            Python tools: provider, voice, transcribe, compose, review, ...
 skills/             focused skills and reference libraries
 tests/              local tests with synthetic media (no paid calls)

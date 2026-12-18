@@ -15,7 +15,7 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-STATE_DIR = Path(os.environ.get("TAKETWO_HOME", str(Path.home() / ".taketwo")))
+STATE_DIR = Path(os.environ.get("TAKETWO_HOME") or Path.home() / ".taketwo").expanduser().absolute()
 # Logical 1080x1920 coordinates used by the compositor, scaled to its actual canvas.
 SAFE_TOP, SAFE_BOTTOM = 270, 1450
 
@@ -106,18 +106,41 @@ def check_res_fields(value, allow_image_1k: bool = False) -> None:
     elif isinstance(value, list):
         for v in value:
             check_res_fields(v, allow_image_1k=allow_image_1k)
+def env_files() -> list[Path]:
+    """Credential files in priority order: a checkout's own .env, then ~/.taketwo/.env for installed copies."""
+    return [ROOT / ".env", STATE_DIR / ".env"]
+
+
 def load_env() -> None:
-    p = ROOT / ".env"
-    if not p.exists():
-        return
-    for line in p.read_text().splitlines():
-        line = line.strip()
-        if not line or line.startswith("#") or "=" not in line:
+    """Fill unset variables from env_files(); a variable already in the environment always wins."""
+    for p in env_files():
+        if not p.exists():
             continue
-        k, v = line.split("=", 1)
-        v = v.split("  #")[0].strip().strip('"').strip("'")
-        if k.strip() and v and not os.environ.get(k.strip()):
-            os.environ[k.strip()] = v
+        for line in p.read_text().splitlines():
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            v = v.split("  #")[0].strip().strip('"').strip("'")
+            if k.strip() and v and not os.environ.get(k.strip()):
+                os.environ[k.strip()] = v
+
+
+def workspace() -> Path:
+    """The folder whose projects/ receives new projects. TAKETWO_WORKSPACE when set; the checkout itself when run
+    inside a git checkout of Taketwo; the folder above projects/ when run inside a project; else the current folder.
+    Never an installed copy of Taketwo, such as a plugin or a copied skill."""
+    if os.environ.get("TAKETWO_WORKSPACE"):
+        return Path(os.environ["TAKETWO_WORKSPACE"]).expanduser().resolve()
+    cwd = Path.cwd().resolve()
+    if cwd == ROOT or ROOT in cwd.parents:
+        if (ROOT / ".git").exists():
+            return ROOT
+        raise TaketwoError(f"{ROOT} is an installed copy of Taketwo; run from your own working folder or set TAKETWO_WORKSPACE")
+    for p in (cwd, *cwd.parents):
+        if p.parent.name == "projects" and (p / "project.md").is_file():
+            return p.parent.parent
+    return cwd
 
 
 
@@ -130,7 +153,7 @@ def env(name: str, required: bool = True) -> str:
     load_env()
     v = os.environ.get(name, "")
     if required and not v:
-        raise TaketwoError(f"{name} is not set (see .env.example)")
+        raise TaketwoError(f"{name} is not set: export it, or add it to ~/.taketwo/.env or the Taketwo folder's .env (see .env.example)")
     return v
 
 

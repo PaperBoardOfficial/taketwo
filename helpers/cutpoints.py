@@ -1,7 +1,7 @@
 """Where to cut so a seam sounds clean: word edges from an accurate transcript, checked against the audio itself.
 
-    python helpers/cutpoints.py plan <clip.mp4> <words.json> [--keep 0:13] [--pre 0.05] [--post 0.08]
-    python helpers/cutpoints.py seams <video.mp4> <t1> <t2> ... [--words words.json]
+    scripts/taketwo run cutpoints plan <clip.mp4> <words.json> [--keep 0:13] [--pre 0.05] [--post 0.08]
+    scripts/taketwo run cutpoints seams <video.mp4> <t1> <t2> ... [--words words.json]
 
 Rules, taken from video-use (browser-use/video-use `SKILL.md`, read 2026-09-18) and measured here the same day:
 - Audio first. Cut candidates are word boundaries and silence gaps; never cut inside a word (video-use hard rule 6).

@@ -5,6 +5,10 @@ description: Edit a clear, engaging ad and inexpensive variants from existing pe
 
 # Make each element earn its screen time
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 Choose the strongest performance for each beat. A compact transcript can locate
 candidates; inspect the actual interval for voice, reaction, body motion and mouth
 quality. Assemble a coherent spoken argument before decorating it. Cut dead space

@@ -1,7 +1,7 @@
 """Find shudder in an export: frame-to-frame motion measured by phase correlation.
 
-    python helpers/motion.py out/final.mp4 --edl edit.json            # every segment of the spine
-    python helpers/motion.py out/final.mp4 --window 4.6:14.4 --window 60:68 [--patch 250,740]
+    scripts/taketwo run motion out/final.mp4 --edl edit.json            # every segment of the spine
+    scripts/taketwo run motion out/final.mp4 --window 4.6:14.4 --window 60:68 [--patch 250,740]
 
 A smooth push or pan moves a patch by a steady, slowly changing amount each frame. Shudder shows as an uneven step size
 (step jitter: robust spread, 1.4826 x MAD, of the frame-to-frame change in shift, px) and as direction reversals. One-off
@@ -35,7 +35,7 @@ def _cv2():
         import cv2
         return cv2
     except ImportError as exc:  # pragma: no cover
-        raise TaketwoError("motion checks need opencv-python-headless in the Taketwo venv") from exc
+        raise TaketwoError("motion checks need opencv-python-headless: run them through scripts/taketwo with uv, or install it into the Python that runs Taketwo") from exc
 
 
 def frames(video: str, t0: float, t1: float, w: int, h: int) -> np.ndarray:

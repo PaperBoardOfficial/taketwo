@@ -5,6 +5,10 @@ description: Research customer language and demand, choose evidence-informed ang
 
 # Write for someone hearing it once
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 Start with the viewer's situation, existing desire, vocabulary and likely objection.
 Use supplied research and verified product facts; label assumptions. A useful
 recognition detail can be a place, brand or familiar action. For example:

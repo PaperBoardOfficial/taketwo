@@ -1,12 +1,12 @@
 """Get source material: the ad to clone, real footage, real photos, any file.
 
-    python helpers/fetch.py ad <meta ad library url or id> [--out source/] [--index 0]   # video + copy + page via ScrapeCreators
-    python helpers/fetch.py pinterest "<person and capture context>" --out refs/people --project . --prepare
-    python helpers/fetch.py pinterest "<same query>" --out refs/people --project . [--mcp-result result.json] [-n 12] [--cursor ...]
-    python helpers/fetch.py youtube search "<query>" [-n 8] [--min 60]          # real videos: id, title, seconds, url
-    python helpers/fetch.py youtube slice <url or id> --start 420 --seconds 14 --out broll/walk.mp4 [--with-audio]
-    python helpers/fetch.py wikimedia "<query>" [-n 8]                          # real high-res place photos (curl-friendly API)
-    python helpers/fetch.py url <https://...> --out file
+    scripts/taketwo run fetch ad <meta ad library url or id> [--out source/] [--index 0]   # video + copy + page via ScrapeCreators
+    scripts/taketwo run fetch pinterest "<person and capture context>" --out refs/people --project . --prepare
+    scripts/taketwo run fetch pinterest "<same query>" --out refs/people --project . [--mcp-result result.json] [-n 12] [--cursor ...]
+    scripts/taketwo run fetch youtube search "<query>" [-n 8] [--min 60]          # real videos: id, title, seconds, url
+    scripts/taketwo run fetch youtube slice <url or id> --start 420 --seconds 14 --out broll/walk.mp4 [--with-audio]
+    scripts/taketwo run fetch wikimedia "<query>" [-n 8]                          # real high-res place photos (curl-friendly API)
+    scripts/taketwo run fetch url <https://...> --out file
 
 Pinterest search runs in the agent's ScrapeCreators MCP. Prepare once, call the returned tool/arguments,
 then import its saved result; see tools.md for the result envelope. Without --mcp-result, reuse a completed
@@ -241,7 +241,7 @@ def ytdlp() -> str:
     for c in (os.environ.get("YT_DLP_PATH"), shutil.which("yt-dlp"), str(Path.home() / ".local/bin/yt-dlp"), "/usr/local/bin/yt-dlp"):
         if c and Path(c).exists():
             return c
-    raise TaketwoError("yt-dlp not found (pip install yt-dlp)")
+    raise TaketwoError("yt-dlp not found: install it (pipx install yt-dlp, brew install yt-dlp) or set YT_DLP_PATH")
 
 
 def cookie_args() -> list[str]:

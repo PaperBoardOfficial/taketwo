@@ -1,20 +1,20 @@
 """Voices: ElevenLabs text to speech with word timings, re-voicing a clip, sound effects, music, measurement.
 
-    python helpers/voice.py voices [--search warm] [--shared]         # account voices; --shared searches the public library
-    python helpers/voice.py add <public_owner_id> <voice_id>          # a shared voice must be added before it can be used
-    python helpers/voice.py tts "<text>" --voice <id> --out line.mp3 --model <current-model-id>
+    scripts/taketwo run voice voices [--search warm] [--shared]         # account voices; --shared searches the public library
+    scripts/taketwo run voice add <public_owner_id> <voice_id>          # a shared voice must be added before it can be used
+    scripts/taketwo run voice tts "<text>" --voice <id> --out line.mp3 --model <current-model-id>
                                  [--stability 0.5 --similarity 0.75 --style 0 --speed 1.0]   # v3/v4 send only stability + similarity
                                  [--display "untagged script"]   # tags never reach the word timings; display restores spelling
-    python helpers/voice.py sts <clip.mp4|wav> --voice <id> --out voiced.wav [--no-align]   # keep the clip's timing, swap the voice
-    python helpers/voice.py sfx "<what it sounds like>" --seconds 1.0 --out whoosh.mp3
-    python helpers/voice.py music "<style, mood, tempo>" --seconds 30 --out bgm.mp3
-    python helpers/voice.py measure <audio> [--words words.json]     # seconds, words, wpm, syllables/s, pitch median/p10/p90, range, breaks/s
-    python helpers/voice.py design "<voice description>" --out dir/ --text "<in-character preview, 100-1000 chars>"
+    scripts/taketwo run voice sts <clip.mp4|wav> --voice <id> --out voiced.wav [--no-align]   # keep the clip's timing, swap the voice
+    scripts/taketwo run voice sfx "<what it sounds like>" --seconds 1.0 --out whoosh.mp3
+    scripts/taketwo run voice music "<style, mood, tempo>" --seconds 30 --out bgm.mp3
+    scripts/taketwo run voice measure <audio> [--words words.json]     # seconds, words, wpm, syllables/s, pitch median/p10/p90, range, breaks/s
+    scripts/taketwo run voice design "<voice description>" --out dir/ --text "<in-character preview, 100-1000 chars>"
                                  [--guidance 5] [--seed 11] [--prefix g5-s11] [--model eleven_ttv_v3]   # three previews; measure; then create-voice
-    python helpers/voice.py create-voice <generated_voice_id> --name "..." --description "..."
-    python helpers/voice.py isolate <audio> --out clean.mp3                        # remove background noise
-    python helpers/voice.py align <audio> "<script or file>" --out words.json        # forced alignment: the script's exact words on the audio's timings
-    python helpers/voice.py api <GET|POST> </v1/path> [--json '{}'] [--form k=v ...] [--file field=path ...] [--out file]   # any ElevenLabs endpoint
+    scripts/taketwo run voice create-voice <generated_voice_id> --name "..." --description "..."
+    scripts/taketwo run voice isolate <audio> --out clean.mp3                        # remove background noise
+    scripts/taketwo run voice align <audio> "<script or file>" --out words.json        # forced alignment: the script's exact words on the audio's timings
+    scripts/taketwo run voice api <GET|POST> </v1/path> [--json '{}'] [--form k=v ...] [--file field=path ...] [--out file]   # any ElevenLabs endpoint
     Common tts/sts/sfx/music settings are available as flags (--seed, --language, --previous-text, --next-text, --normalize,
     --format, --influence, --loop, --denoise ...); what has no flag goes through `api`. https://elevenlabs.io/docs/api-reference
 

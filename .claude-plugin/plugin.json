@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "taketwo",
+  "displayName": "Taketwo",
+  "version": "0.1.0",
+  "description": "Make 9:16 AI video ads and variants from a brief or reference ad: script, generated shots, ElevenLabs voices, FFmpeg editing, captions and review, directed by Claude.",
+  "author": {
+    "name": "PaperBoardOfficial",
+    "url": "https://github.com/PaperBoardOfficial"
+  },
+  "homepage": "https://github.com/PaperBoardOfficial/taketwo",
+  "repository": "https://github.com/PaperBoardOfficial/taketwo",
+  "documentationUrl": "https://github.com/PaperBoardOfficial/taketwo#readme",
+  "supportUrl": "https://github.com/PaperBoardOfficial/taketwo/issues",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "video-ads",
+    "ai-video",
+    "ugc-ads",
+    "ad-creative",
+    "video-editing",
+    "elevenlabs",
+    "ffmpeg",
+    "seedance",
+    "kling",
+    "short-form-video"
+  ],
+  "skills": [
+    "./"
+  ],
+  "network": {
+    "hosts": [
+      "api.kie.ai",
+      "*.kie.ai",
+      "api.elevenlabs.io",
+      "api.openai.com",
+      "api.scrapecreators.com",
+      "mcp.higgsfield.ai",
+      "*.supabase.co",
+      "api.openverse.org",
+      "commons.wikimedia.org",
+      "pypi.org",
+      "files.pythonhosted.org"
+    ]
+  }
+}

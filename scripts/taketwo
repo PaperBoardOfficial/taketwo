@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+TAKETWO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+# Python: a checkout's own .venv, else uv from the committed uv.lock (environment kept in
+# ~/.taketwo/venv so an installed copy stays read-only), else the system python3.
+if [[ -x "$TAKETWO_ROOT/.venv/bin/python" ]]; then
+  export PATH="$TAKETWO_ROOT/.venv/bin:$PATH"
+  PY=("$TAKETWO_ROOT/.venv/bin/python")
+elif command -v uv >/dev/null 2>&1; then
+  T2_HOME="${TAKETWO_HOME:-${HOME:?set HOME or TAKETWO_HOME}/.taketwo}"
+  [[ "$T2_HOME" == /* ]] || T2_HOME="$PWD/$T2_HOME"
+  export UV_PROJECT_ENVIRONMENT="$T2_HOME/venv" PYTHONDONTWRITEBYTECODE=1
+  PY=(uv run --project "$TAKETWO_ROOT" --frozen --no-dev --extra motion --no-build --no-config --no-python-downloads --quiet python)
+else
+  export PYTHONDONTWRITEBYTECODE=1
+  PY=(python3)
+fi
+
+case "${1:-}" in
+  new|doctor) exec "${PY[@]}" "$TAKETWO_ROOT/helpers/workspace.py" "$@" ;;
+  skill) cat "$TAKETWO_ROOT/SKILL.md" ;;
+  run)
+    shift
+    if [[ ! "${1:-}" =~ ^[a-z][a-z_]*$ || ! -f "$TAKETWO_ROOT/helpers/${1:-}.py" ]]; then
+      echo 'Choose a helper basename from tools.md.' >&2; exit 2
+    fi
+    exec "${PY[@]}" "$TAKETWO_ROOT/helpers/$1.py" "${@:2}" ;;
+  *) echo 'usage: scripts/taketwo new SLUG | doctor | skill | run HELPER [arguments]'; exit 1 ;;
+esac

@@ -61,7 +61,7 @@ Open the selected `foreign_landing_url` to check its license and description. Co
 the chosen `url` and use an unused filename; don't overwrite accepted media:
 
 ```bash
-bin/taketwo run fetch url 'SELECTED_AUDIO_URL' --out projects/AD/audio/rain.mp3
+scripts/taketwo run fetch url 'SELECTED_AUDIO_URL' --out projects/AD/audio/rain.mp3
 ffprobe -v error -show_entries format=duration,size:stream=codec_name,sample_rate,channels,bit_rate \
   -of json projects/AD/audio/rain.mp3
 ```

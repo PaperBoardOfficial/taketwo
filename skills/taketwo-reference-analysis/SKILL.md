@@ -5,6 +5,10 @@ description: Decode a supplied ad's creative techniques, find relevant directing
 
 # Reconstruct how the reference works
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 Obtain the actual reference video. Use browser-harness for pages requiring a real
 browser, a configured YouTube MCP for discovery/metadata, and `helpers/fetch.py`
 for selected downloads. A thumbnail and transcript cannot describe the performance.

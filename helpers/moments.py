@@ -1,7 +1,7 @@
 """Script markers resolved to seconds from the real performance, so graphics follow words, not clock time.
 
-    python helpers/moments.py <script.json> <words.json> --segment hook [--words-out captions.json]
-    python helpers/moments.py <script.txt> <words.json> [--edl edl.json --out edl.resolved.json] [--words-out words.marked.json]
+    scripts/taketwo run moments <script.json> <words.json> --segment hook [--words-out captions.json]
+    scripts/taketwo run moments <script.txt> <words.json> [--edl edl.json --out edl.resolved.json] [--words-out words.marked.json]
 
 Authoritative projections accept explicit spoken/display pairs. Exact ASR alternatives collapse to one
 caption with the real aggregate word extent. Canonical ASR display spellings qualify only when

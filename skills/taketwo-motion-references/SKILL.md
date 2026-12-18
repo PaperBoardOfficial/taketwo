@@ -5,6 +5,10 @@ description: Look up camera moves, graphic effects and composed editorial sequen
 
 # Motion and cinematography references
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 Use this collection to answer **what moves, how it moves, and what visible change
 proves the technique**. Choose the mechanism that serves the current shot. Naming
 a technique helps communicate it; a name or a detailed prompt is not output evidence.

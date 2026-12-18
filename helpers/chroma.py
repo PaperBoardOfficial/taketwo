@@ -1,8 +1,8 @@
 """Green screen: key a clip to transparency, or put a keyed presenter over b-roll.
 
-    python helpers/chroma.py key <in.mp4> --out cutout.mov [--color 0x00FF00] [--similarity 0.18] [--blend 0.08] [--despill auto|green|blue|none]
-    python helpers/chroma.py over <cutout.mov> <background.mp4|png> --out composite.mp4 [--scale 0.55] [--anchor bottom-right] [--margin 40]
-    python helpers/chroma.py sample <in.mp4> [--at 1.0]        # the dominant background colour, to pass as --color
+    scripts/taketwo run chroma key <in.mp4> --out cutout.mov [--color 0x00FF00] [--similarity 0.18] [--blend 0.08] [--despill auto|green|blue|none]
+    scripts/taketwo run chroma over <cutout.mov> <background.mp4|png> --out composite.mp4 [--scale 0.55] [--anchor bottom-right] [--margin 40]
+    scripts/taketwo run chroma sample <in.mp4> [--at 1.0]        # the dominant background colour, to pass as --color
 
 The keyed file is PNG-in-MOV (alpha kept, big but exact). compose.py can also key a segment inline with
 {"chroma": {"color": "0x00FF00"}} and place it as a pip layer, which is the usual path; these commands are for

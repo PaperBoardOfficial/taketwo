@@ -38,7 +38,7 @@ Verify new clips and the final mix again, especially after conversion or retimin
 After listening, freeze the reviewed files into a small local record:
 
 ```bash
-bin/taketwo run provider record-performance projects/AD/voice/read.wav --direction projects/AD/direction.md --findings projects/AD/check/listening.md --reviewer 'Person or audio-capable reviewer who actually listened' --verdict accepted --out projects/AD/check/performance.json
+scripts/taketwo run provider record-performance projects/AD/voice/read.wav --direction projects/AD/direction.md --findings projects/AD/check/listening.md --reviewer 'Person or audio-capable reviewer who actually listened' --verdict accepted --out projects/AD/check/performance.json
 ```
 
 The media can be audio or a pilot video with audio. The direction file should

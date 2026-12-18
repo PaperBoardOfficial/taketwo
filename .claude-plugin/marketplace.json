@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "taketwo",
+  "description": "Taketwo: an open-source AI video ad generator plugin for Claude Code.",
+  "owner": {
+    "name": "PaperBoardOfficial",
+    "url": "https://github.com/PaperBoardOfficial"
+  },
+  "plugins": [
+    {
+      "name": "taketwo",
+      "source": "./",
+      "description": "Make 9:16 AI video ads and variants from a brief or reference ad: script, generated shots, ElevenLabs voices, FFmpeg editing, captions and review, directed by Claude."
+    }
+  ]
+}

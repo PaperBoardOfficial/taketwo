@@ -5,6 +5,10 @@ description: Adapt Filmera prompt-and-take workflows for shared staging, multi-c
 
 # Filmera references
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 Choose an example that resolves the current scene's uncertainty. Inspect its prompt
 and actual input attachments; view its output when judging appearance or motion.
 These are external examples, not Taketwo-validated recipes. Load only what helps

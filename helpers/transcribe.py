@@ -1,13 +1,13 @@
 """Word-level transcription, packing and script comparison.
 
-    python helpers/transcribe.py <media> [--out words.json] [--engine scribe|whisper] [--language en] [--speakers N]
-    python helpers/transcribe.py pack <words.json> [--gap 0.5]          # phrase lines "[start-end] Sx text" for reading
-    python helpers/transcribe.py dossier manifest.json --out folder   # cached cross-take evidence, no ASR calls
-    python helpers/transcribe.py compare <words.json> "<the script>"    # transcript differences; pronunciation stays unverified
-    python helpers/transcribe.py shift <words.json> <seconds> [--out]   # move every timing (place a clip on the edit timeline)
-    python helpers/transcribe.py merge <out.json> <words1.json>@<at1> <words2.json>@<at2> ...  # one timeline for captions
-    python helpers/transcribe.py batch <dir> [--workers 4]              # every clip in a directory, cached, in parallel
-    python helpers/transcribe.py fix <words.json> "<the script>" [--out]  # keep the heard timings, replace the text with the script's words
+    scripts/taketwo run transcribe <media> [--out words.json] [--engine scribe|whisper] [--language en] [--speakers N]
+    scripts/taketwo run transcribe pack <words.json> [--gap 0.5]          # phrase lines "[start-end] Sx text" for reading
+    scripts/taketwo run transcribe dossier manifest.json --out folder   # cached cross-take evidence, no ASR calls
+    scripts/taketwo run transcribe compare <words.json> "<the script>"    # transcript differences; pronunciation stays unverified
+    scripts/taketwo run transcribe shift <words.json> <seconds> [--out]   # move every timing (place a clip on the edit timeline)
+    scripts/taketwo run transcribe merge <out.json> <words1.json>@<at1> <words2.json>@<at2> ...  # one timeline for captions
+    scripts/taketwo run transcribe batch <dir> [--workers 4]              # every clip in a directory, cached, in parallel
+    scripts/taketwo run transcribe fix <words.json> "<the script>" [--out]  # keep the heard timings, replace the text with the script's words
 
 Engines: OpenAI whisper-1 by default; ElevenLabs Scribe only when explicitly selected.
 No provider fallback. WHISPER_API_KEY is preferred over the legacy OPENAI_API_KEY.

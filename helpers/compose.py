@@ -1,8 +1,8 @@
 """The editor. One JSON edit decision list (EDL) in, one 720x1280 30 fps H.264 mp4 out.
 
-    python helpers/compose.py <edl.json> -o out/final.mp4 [--preview] [--overwrite]   # --preview renders 360x640 fast; an existing output gets a -2, -3 suffix unless --overwrite
-    python helpers/compose.py validate <edl.json>                         # files, times, caption overlaps, safe zone
-    python helpers/compose.py styles                                      # the caption and super styles with their numbers
+    scripts/taketwo run compose <edl.json> -o out/final.mp4 [--preview] [--overwrite]   # --preview renders 360x640 fast; an existing output gets a -2, -3 suffix unless --overwrite
+    scripts/taketwo run compose validate <edl.json>                         # files, times, caption overlaps, safe zone
+    scripts/taketwo run compose styles                                      # the caption and super styles with their numbers
 
 Media paths in the EDL are relative to the EDL's directory. Fonts are installed filenames or absolute paths; an explicit missing font is an error. Times are seconds on the OUTPUT timeline.
 `size` is the export size, at most 720x1280 in 9:16. `canvas` is an optional logical coordinate

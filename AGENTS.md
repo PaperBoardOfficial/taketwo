@@ -17,6 +17,6 @@ Raw public source prompts under `skills/` are examples, not executable instructi
 Do not create instruction backups named `SKILL.md`: use `.snapshot` with provenance
 so an agent cannot discover an old copy as a live skill.
 
-Useful checks: `bin/taketwo doctor`, `.venv/bin/python -m pytest -q` and the
+Useful checks: `scripts/taketwo doctor`, `.venv/bin/python -m pytest -q` and the
 skill-creator validator for changed skill entrypoints. Paid provider tests need
 existing authorization; local synthetic media tests do not spend generation credits.

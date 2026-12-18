@@ -32,15 +32,73 @@ def exact_request():
 
 
 def test_project_has_only_populated_state_files(tmp_path, monkeypatch):
-    monkeypatch.setattr(workspace, 'ROOT', tmp_path)
+    monkeypatch.delenv('TAKETWO_WORKSPACE', raising=False)
+    monkeypatch.chdir(tmp_path)
     result = workspace.new_project('new-ad')
     path = Path(result['project'])
+    assert path == tmp_path / 'projects' / 'new-ad'
     assert {x.name for x in path.iterdir()} == {'brief.md', 'project.md', 'budget.json'}
     assert all(x.is_file() and x.stat().st_size for x in path.iterdir())
     with pytest.raises(common.TaketwoError, match='resume'):
         workspace.new_project('new-ad')
     with pytest.raises(common.TaketwoError):
         workspace.new_project('../../outside')
+
+
+def test_new_project_never_writes_into_an_installed_copy(tmp_path, monkeypatch):
+    installed, user = tmp_path / 'installed-copy', tmp_path / 'user-folder'
+    installed.mkdir(); user.mkdir()
+    monkeypatch.setattr(common, 'ROOT', installed)
+    monkeypatch.delenv('TAKETWO_WORKSPACE', raising=False)
+    monkeypatch.chdir(user)
+    first = Path(workspace.new_project('in-cwd')['project'])
+    assert first.parent == user / 'projects'
+    monkeypatch.chdir(first)
+    assert Path(workspace.new_project('from-inside')['project']).parent == user / 'projects'
+    monkeypatch.chdir(installed)
+    with pytest.raises(common.TaketwoError, match='installed copy'):
+        workspace.new_project('in-plugin')
+    assert not (installed / 'projects').exists()
+    chosen = tmp_path / 'chosen'
+    monkeypatch.setenv('TAKETWO_WORKSPACE', str(chosen))
+    assert Path(workspace.new_project('in-env')['project']).parent == chosen / 'projects'
+
+
+def test_new_project_in_a_git_checkout_uses_the_checkout(tmp_path, monkeypatch):
+    checkout = tmp_path / 'taketwo'
+    (checkout / '.git').mkdir(parents=True); (checkout / 'helpers').mkdir()
+    monkeypatch.setattr(common, 'ROOT', checkout)
+    monkeypatch.delenv('TAKETWO_WORKSPACE', raising=False)
+    monkeypatch.chdir(checkout / 'helpers')
+    assert Path(workspace.new_project('in-checkout')['project']).parent == checkout / 'projects'
+
+
+def test_new_project_reports_an_unwritable_folder(tmp_path, monkeypatch):
+    if __import__('os').geteuid() == 0:
+        pytest.skip('root can write to any folder')
+    locked = tmp_path / 'locked'
+    locked.mkdir(); locked.chmod(0o500)
+    monkeypatch.delenv('TAKETWO_WORKSPACE', raising=False)
+    monkeypatch.chdir(locked)
+    try:
+        with pytest.raises(common.TaketwoError, match='cannot create'):
+            workspace.new_project('no-write')
+    finally:
+        locked.chmod(0o700)
+
+
+def test_env_files_fill_only_unset_keys_in_priority_order(tmp_path, monkeypatch):
+    root, home = tmp_path / 'root', tmp_path / 'home'
+    root.mkdir(); home.mkdir()
+    (root / '.env').write_text('T2_A=from-root\n')
+    (home / '.env').write_text('T2_A=from-home\nT2_B=from-home\nT2_C=from-home\n')
+    monkeypatch.setattr(common, 'ROOT', root)
+    monkeypatch.setattr(common, 'STATE_DIR', home)
+    for k in ('T2_A', 'T2_B'):
+        monkeypatch.setenv(k, '')  # empty counts as unset, and monkeypatch removes the loaded value afterwards
+    monkeypatch.setenv('T2_C', 'from-environment')
+    assert common.env_files() == [root / '.env', home / '.env']
+    assert (common.env('T2_A'), common.env('T2_B'), common.env('T2_C')) == ('from-root', 'from-home', 'from-environment')
 
 
 def test_budget_zero_null_and_distinct_currencies(project):

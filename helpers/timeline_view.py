@@ -1,7 +1,7 @@
 """Filmstrip + waveform + word labels for a time range, one PNG. The visual drill-down for a decision:
 an ambiguous pause, a cut point, a lip-sync check, a caption placement.
 
-    python helpers/timeline_view.py <video> <start> <end> [-o out.png] [--words words.json] [--n-frames 12]
+    scripts/taketwo run timeline_view <video> <start> <end> [-o out.png] [--words words.json] [--n-frames 12]
 
 Do not scan a whole ad with it; use measure.py's contact sheets for that.
 """

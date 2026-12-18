@@ -27,8 +27,8 @@ Use the selected performance direction. Keep the closing reaction.
 ```
 
 ```bash
-bin/taketwo run script project projects/AD/source/script.json --segment hook
-bin/taketwo run script bind projects/AD/source/script.json --segment hook --template projects/AD/prompt.txt --out projects/AD/bound.json
+scripts/taketwo run script project projects/AD/source/script.json --segment hook
+scripts/taketwo run script bind projects/AD/source/script.json --segment hook --template projects/AD/prompt.txt --out projects/AD/bound.json
 ```
 
 Place the resulting JSON object in the provider request's prompt field. The generic
@@ -40,7 +40,7 @@ Plain-text requests remain supported. Bindings are not approval records.
 After generation, independently transcribe the actual audio. Resolve its words:
 
 ```bash
-bin/taketwo run moments projects/AD/source/script.json projects/AD/actual-words.json --segment hook --words-out projects/AD/captions.json
+scripts/taketwo run moments projects/AD/source/script.json projects/AD/actual-words.json --segment hook --words-out projects/AD/captions.json
 ```
 
 Never fill missing spoken words from the authored script. Inferred substitutions

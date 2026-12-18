@@ -1,7 +1,7 @@
 """Measure a video the way an editor would, from pixels and samples. Nothing is guessed.
 
-    python helpers/measure.py <video> [--words words.json] [--out analysis/] [--sheets-fps 4]
-    python helpers/measure.py facts <measure.json> <start> <end>       # one part's numbers as a sentence
+    scripts/taketwo run measure <video> [--words words.json] [--out analysis/] [--sheets-fps 4]
+    scripts/taketwo run measure facts <measure.json> <start> <end>       # one part's numbers as a sentence
 
 Writes <out>/measure.json, <out>/report.md (readable numbers) and <out>/sheets/sheet_NN.png (timestamped
 contact sheets: 4 fps, 6 x 8 tiles = 12 s per sheet). Read the sheets yourself, tile by tile; the numbers tell

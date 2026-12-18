@@ -5,6 +5,10 @@ description: Cast and direct believable ElevenLabs voices that fit a character a
 
 # Voice
 
+Paths such as `scripts/taketwo` and `helpers/` are relative to the Taketwo folder:
+`${CLAUDE_PLUGIN_ROOT}` when Taketwo is installed as a plugin, otherwise two folders above
+this skill. Read Taketwo's main `SKILL.md` there first if it is not already loaded.
+
 ## Hear the performance before batching
 
 For every new or changed speaking performance, direct the intended emphasis,

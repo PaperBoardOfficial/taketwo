@@ -1,12 +1,13 @@
 # Tools, read as needed
 
-Run commands from the repository root, or use an absolute path to `bin/taketwo`.
-`bin/taketwo run NAME --help` opens the helper's detailed interface. Paths you pass
+Run `scripts/taketwo` by its full path in the Taketwo folder (`${CLAUDE_SKILL_DIR}` in the main
+skill), from the user's working folder; `scripts/taketwo new` creates `projects/` there.
+`scripts/taketwo run NAME --help` opens the helper's detailed interface. Paths you pass
 are relative to the current directory; EDL media paths are relative to the EDL.
 
 | Need | Helper |
 |---|---|
-| Create a project / inspect local setup | `bin/taketwo new SLUG`, `bin/taketwo doctor` |
+| Create a project / inspect local setup | `scripts/taketwo new SLUG`, `scripts/taketwo doctor` |
 | Meta reference, Pinterest people/photos, YouTube search/slices, public file | `fetch` |
 | Search free recorded SFX, ambience and music | [Openverse audio skill](skills/taketwo-openverse-audio/SKILL.md); public API + `fetch url` |
 | Local frames, sheets and light comparison | `image` |
@@ -32,7 +33,7 @@ Record existing search authorization in `budget.json` as `scrapecreators_credits
 Check that the MCP tool is available before reserving a search. Prepare one page:
 
 ```bash
-bin/taketwo run fetch pinterest 'woman car selfie daylight' --project projects/AD --out projects/AD/refs/people --prepare
+scripts/taketwo run fetch pinterest 'woman car selfie daylight' --project projects/AD --out projects/AD/refs/people --prepare
 ```
 
 Only when preparation returns `call_mcp: true`, call its `tool`
@@ -53,7 +54,7 @@ accepts `structuredContent` or the decoded provider JSON body. Copy `request_id`
 and `arguments` from preparation, including `cursor` when present. Import it:
 
 ```bash
-bin/taketwo run fetch pinterest 'woman car selfie daylight' --project projects/AD --out projects/AD/refs/people --mcp-result projects/AD/refs/people/mcp-result.json -n 12
+scripts/taketwo run fetch pinterest 'woman car selfie daylight' --project projects/AD --out projects/AD/refs/people --mcp-result projects/AD/refs/people/mcp-result.json -n 12
 ```
 
 Preparation reserves one ScrapeCreators credit before the agent's call; import
@@ -91,9 +92,9 @@ The same interface supports image and repair models. It does not invent a face
 swap or lip-sync API for a model that lacks one.
 
 ```bash
-bin/taketwo run provider hf tools
-bin/taketwo run provider hf models 'search phrase' --type video
-bin/taketwo run provider kie submit projects/AD/request.json --speech pilot --project projects/AD --receipt projects/AD/tasks/take.json --estimate 100 --out projects/AD/take.mp4 --dry-run
+scripts/taketwo run provider hf tools
+scripts/taketwo run provider hf models 'search phrase' --type video
+scripts/taketwo run provider kie submit projects/AD/request.json --speech pilot --project projects/AD --receipt projects/AD/tasks/take.json --estimate 100 --out projects/AD/take.mp4 --dry-run
 ```
 
 `100` is an example credit estimate, **not a price**. Inspect the resolved request
@@ -134,7 +135,7 @@ Submission reserves the estimate and writes a receipt before calling the provide
 Then it returns the job ID. Poll the same receipt:
 
 ```bash
-bin/taketwo run provider status projects/AD/tasks/take.json
+scripts/taketwo run provider status projects/AD/tasks/take.json
 ```
 
 Status checks do not resubmit. Finished downloads are verified; interrupted
@@ -146,7 +147,7 @@ otherwise the ledger remains an estimate. Reconcile unpriced refunds or differen
 against provider records. Higgsfield estimates are not verified bills.
 
 Upload only selected local assets when required:
-`bin/taketwo run provider upload projects/AD/frame.png`. This uses the configured
+`scripts/taketwo run provider upload projects/AD/frame.png`. This uses the configured
 upload store and returns a URL; keep receipts and signed URLs inside the ignored
 project. Kie uses its [current task API](https://docs.kie.ai/getting-started).
 
@@ -159,15 +160,15 @@ Use the generation commands when a suitable recording is unavailable or the brie
 calls for an original sound.
 
 ```bash
-bin/taketwo run voice api GET /v1/models
-bin/taketwo run voice design 'Native American English ... (identity only)' --text 'In-character preview, 100-1000 chars' --guidance 5 --seed 11 --prefix g5-s11 --project projects/AD --out projects/AD/voice/design
-bin/taketwo run voice measure projects/AD/voice/design/g5-s11-p1.mp3      # pitch median/range, breaks per second
-bin/taketwo run voice create-voice GENERATED_VOICE_ID --name 'AD character' --description 'same description'
-bin/taketwo run voice tts '[smug] It was ELEVEN.' --display 'It was eleven.' --voice VOICE_ID --model eleven_v4 --project projects/AD --out projects/AD/line.mp3
-bin/taketwo run voice sts projects/AD/performance.wav --voice VOICE_ID --project projects/AD --out projects/AD/converted.wav
-bin/taketwo run audio_view view a.wav b.wav --labels 'voice A' 'voice B' --out projects/AD/check/voices.png   # same line, stacked spectrogram + pitch + waveform
-bin/taketwo run audio_view profile a.wav                                   # brightness, body share, tilt, breaks, periodicity
-bin/taketwo run audio_view distinct-voices host=ID goggles=ID cap=ID --out projects/AD/check/voices.wav --project projects/AD   # same sentences per voice + Scribe diarization: merged characters
+scripts/taketwo run voice api GET /v1/models
+scripts/taketwo run voice design 'Native American English ... (identity only)' --text 'In-character preview, 100-1000 chars' --guidance 5 --seed 11 --prefix g5-s11 --project projects/AD --out projects/AD/voice/design
+scripts/taketwo run voice measure projects/AD/voice/design/g5-s11-p1.mp3      # pitch median/range, breaks per second
+scripts/taketwo run voice create-voice GENERATED_VOICE_ID --name 'AD character' --description 'same description'
+scripts/taketwo run voice tts '[smug] It was ELEVEN.' --display 'It was eleven.' --voice VOICE_ID --model eleven_v4 --project projects/AD --out projects/AD/line.mp3
+scripts/taketwo run voice sts projects/AD/performance.wav --voice VOICE_ID --project projects/AD --out projects/AD/converted.wav
+scripts/taketwo run audio_view view a.wav b.wav --labels 'voice A' 'voice B' --out projects/AD/check/voices.png   # same line, stacked spectrogram + pitch + waveform
+scripts/taketwo run audio_view profile a.wav                                   # brightness, body share, tilt, breaks, periodicity
+scripts/taketwo run audio_view distinct-voices host=ID goggles=ID cap=ID --out projects/AD/check/voices.wav --project projects/AD   # same sentences per voice + Scribe diarization: merged characters
 ```
 
 Use [the voice skill](skills/taketwo-voice/SKILL.md) for new speech, audio references
@@ -203,10 +204,10 @@ editable, not a required visual style. A minimal EDL is:
 ```
 
 ```bash
-bin/taketwo run compose validate projects/AD/edit.json
-bin/taketwo run compose projects/AD/edit.json --out projects/AD/final.mp4
-bin/taketwo run review projects/AD/final.mp4 --out projects/AD/check --edl projects/AD/edit.json --words projects/AD/final.words.json --audio-evidence projects/AD/compose-result.json   # + audio-balance.json: effects over speech, end card under dialogue, loud music-only
-bin/taketwo run motion projects/AD/final.mp4 --edl projects/AD/edit.json      # "check" = steps above 0.25 px; re-measure with --patch x,y on a fixed object
+scripts/taketwo run compose validate projects/AD/edit.json
+scripts/taketwo run compose projects/AD/edit.json --out projects/AD/final.mp4
+scripts/taketwo run review projects/AD/final.mp4 --out projects/AD/check --edl projects/AD/edit.json --words projects/AD/final.words.json --audio-evidence projects/AD/compose-result.json   # + audio-balance.json: effects over speech, end card under dialogue, loud music-only
+scripts/taketwo run motion projects/AD/final.mp4 --edl projects/AD/edit.json      # "check" = steps above 0.25 px; re-measure with --patch x,y on a fixed object
 ```
 
 A compose audio mix can stall: twice, ffmpeg 7.0's threaded filter scheduler livelocked on the mix graph (sidechain

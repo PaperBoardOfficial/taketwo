@@ -49,8 +49,15 @@ idea, source or generate the performances, edit, inspect, and improve the result
 Choose the tools and treatment that serve the brief. The helper catalog supplies
 capabilities; it does not select a style or enforce a production template.
 
+Taketwo's folder is `${CLAUDE_SKILL_DIR}`: the folder that holds this SKILL.md
+(an agent that leaves that placeholder unexpanded uses this file's folder). Every
+`scripts/taketwo` command in these skills means `"${CLAUDE_SKILL_DIR}/scripts/taketwo"`, run
+from the user's working folder, where `projects/` lives. Do not write into the
+Taketwo folder when it is an installed copy. Provider keys come from the environment,
+a `.env` in the Taketwo folder, or `~/.taketwo/.env`.
+
 Resume the project's `brief.md` and `project.md`. For new work,
-`bin/taketwo new <slug>` creates those files and a zero-spend `budget.json`.
+`scripts/taketwo new <slug>` creates those files and a zero-spend `budget.json`.
 Write assets and output under `projects/<slug>/`; create folders when they gain a
 file. Keep one current direction and selected script. Record relevant sources,
 accepted assets, decisions and the next action so another agent can continue.
